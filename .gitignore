@@ -1,0 +1,6 @@
+.venv/
+data/images/
+data/thumbs/
+data/gallery.html
+__pycache__/
+.DS_Store

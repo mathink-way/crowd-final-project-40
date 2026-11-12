@@ -1,0 +1,60 @@
+# crowd-final-project-40
+
+Финальный проект курса "Сбор и разметка данных для машинного обучения" (F26), команда 40.
+
+Задача: разметка бабочек рамками в Яндекс Заданиях (bbox + review), golden set, сравнение моделей Grounding DINO tiny, OWLv2 base, Qwen3-VL-2B-Instruct.
+
+Условие: [docs/task.md](docs/task.md), [docs/task.pdf](docs/task.pdf).
+
+## Структура
+
+```
+collect_inat.py     сбор датасета с iNaturalist
+requirements.txt    зависимости
+docs/               условие задания
+data/               результаты сбора (images/, thumbs/, gallery.html не коммитятся)
+```
+
+## Сбор датасета
+
+Окружение:
+
+```bash
+python3 -m venv .venv
+source .venv/bin/activate
+pip install -r requirements.txt
+```
+
+Запуск по шагам:
+
+```bash
+python collect_inat.py check        # названия таксонов и число доступных наблюдений по группам
+python collect_inat.py candidates   # кандидаты из API -> data/candidates.csv
+python collect_inat.py download     # скачивание, проверка, дедуп -> data/images/, data/thumbs/, data/downloaded.csv
+python collect_inat.py gallery      # data/gallery.html для ручного отбора
+python collect_inat.py finalize --review data/review.csv
+                                    # итоговый список -> data/manifest.csv, data/manifest.sha256, data/tasks.tsv
+```
+
+Ручной отбор: открыть `data/gallery.html` в браузере, проставить решения, нажать "Скачать review.csv", положить файл в `data/review.csv`.
+
+Если `finalize` сообщает о нехватке фото в группе: увеличить `n_candidates` в `GROUPS` и повторить `candidates`, `download`, `gallery`, `finalize`.
+
+`download` можно перезапускать: уже скачанные фото повторно не загружаются.
+
+Выходные файлы:
+
+| Файл | Содержимое |
+| --- | --- |
+| `data/candidates.csv` | кандидаты из API |
+| `data/downloaded.csv` | результат скачивания и проверки, причина отсева в колонке `reason` |
+| `data/review.csv` | решения ручного отбора |
+| `data/manifest.csv` | итоговый список фото: ссылки, автор, лицензия, группа источника, тег сложности, sha256 |
+| `data/manifest.sha256` | хеш `manifest.csv` |
+| `data/tasks.tsv` | задания для проекта bbox в Яндекс Заданиях |
+
+Группа источника (`source_group`) не является разметкой и моделям не передаётся.
+
+## Лицензия данных
+
+Используются только фотографии с лицензией CC0 (проверяется `license_code` каждой фотографии). Авторство и ссылки на наблюдения сохранены в `data/manifest.csv`.
