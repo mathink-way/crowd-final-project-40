@@ -366,14 +366,44 @@ def cmd_finalize(args):
         print(f"{name:<17} выбрано {len(chosen):>3} / {g['target']}  (из них сложных: {sum(bool(r['hard_tag']) for r in chosen)})")
         if len(chosen) < g["target"]:
             print(f"   ! не хватает {g['target'] - len(chosen)}: увеличьте n_candidates и перезапустите candidates/download")
+        for r in chosen:
+            r["source"] = "random"
         final += chosen
+
+    # Замена части small на multi из целевого поиска (data/exam): multi в случайной выборке редки,
+    # а small в избытке. Число бабочек и число сложных случаев при этом не меняется.
+    if args.swap_small_for_multi:
+        n = args.swap_small_for_multi
+        exam_dl = [r for r in read_csv(DATA / "exam" / "downloaded.csv") if r["status"] == "ok"]
+        exam_dec = {r["photo_id"]: r["decision"] for r in read_csv(args.exam_review)}
+        multi = sorted((r for r in exam_dl if exam_dec.get(r["photo_id"]) == "multi"),
+                       key=lambda r: int(r["photo_id"]))
+        small = sorted((r for r in final if r["source_group"] == "butterfly" and r["hard_tag"] == "small"),
+                       key=lambda r: int(r["photo_id"]))
+        if len(multi) < n or len(small) < n:
+            sys.exit(f"не хватает фото для замены: multi {len(multi)}, small {len(small)}, нужно {n}")
+        rng_swap = random.Random(SEED + 2)
+        drop_ids = {r["photo_id"] for r in rng_swap.sample(small, n)}
+        added = rng_swap.sample(multi, n)
+        final = [r for r in final if r["photo_id"] not in drop_ids]
+        queries = {name: g["params"].get("q", "random") for name, g in EXAM_GROUPS.items()}
+        for r in added:
+            final.append(dict(r, source_group="butterfly", hard_tag="multi",
+                              source=f"q={queries[r['source_group']]}" if queries[r["source_group"]] != "random" else "random_extra"))
+        print(f"замена: -{n} small, +{n} multi из {args.exam_review}")
+
     assert all(r["license_code"] == "cc0" for r in final)
     assert len({r["photo_id"] for r in final}) == len(final)
     final.sort(key=lambda r: int(r["photo_id"]))
     fields = ["photo_id", "observation_id", "observation_url", "image_url", "source_group", "hard_tag",
-              "taxon_id", "taxon_name", "user_login", "attribution", "license_code",
+              "source", "taxon_id", "taxon_name", "user_login", "attribution", "license_code",
               "width", "height", "sha256", "file"]
     write_csv(DATA / "manifest.csv", final, fields)
+    tags = {}
+    for r in final:
+        if r["source_group"] == "butterfly":
+            tags[r["hard_tag"] or "keep"] = tags.get(r["hard_tag"] or "keep", 0) + 1
+    print(f"бабочки по тегам: {tags}")
     # задания для Яндекс Заданий: перемешиваем, чтобы группы не шли подряд
     tasks = final[:]
     rng.shuffle(tasks)
@@ -420,6 +450,10 @@ def main():
     sub.add_parser("gallery")
     f = sub.add_parser("finalize")
     f.add_argument("--review", required=True, help="review.csv, скачанный из gallery.html")
+    f.add_argument("--swap-small-for-multi", type=int, default=0,
+                   help="заменить N фото small на N фото multi из data/exam (целевой поиск)")
+    f.add_argument("--exam-review", default="data/exam/review.csv",
+                   help="review.csv экзаменационной галереи (для --swap-small-for-multi)")
     pl = sub.add_parser("pool")
     pl.add_argument("--review", required=True, help="review.csv, скачанный из gallery.html")
     args = p.parse_args()
