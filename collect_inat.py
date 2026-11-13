@@ -62,6 +62,22 @@ GROUPS = {
                          "target": 35, "n_candidates": 100},
 }
 
+# Кандидаты для экзаменов и пилота (режим --exam): не пересекаются с data/candidates.csv,
+# поэтому не пересекаются и с датасетом. Нужны прежде всего сложные случаи для экзамена.
+EXAM_GROUPS = {
+    # спаривающиеся пары: поиск по описанию наблюдения
+    "exam_mating":    {"params": {"taxon_id": 47224, "q": "mating", "search_on": "description"},
+                       "target": 0, "n_candidates": 60},
+    # скопления на влажной земле
+    "exam_puddling":  {"params": {"taxon_id": 47224, "q": "puddling", "search_on": "description"},
+                       "target": 0, "n_candidates": 40},
+    # обычные бабочки-имаго: среди них ищем мелких, перекрытых и т.п.
+    "exam_butterfly": {"params": {"taxon_id": 47224, "term_id": 1, "term_value_id": 2},
+                       "target": 0, "n_candidates": 100},
+}
+ACTIVE_GROUPS = GROUPS
+EXAM = False
+
 CAND_FIELDS = ["photo_id", "observation_id", "observation_url", "api_url", "s3_url", "ext",
                "source_group", "taxon_id", "taxon_name", "user_login", "attribution",
                "license_code", "orig_width", "orig_height"]
@@ -106,7 +122,7 @@ def ext_of(url):
 # ----------------------------------------------------------------- check
 def cmd_check(_):
     ids = set()
-    for g in GROUPS.values():
+    for g in ACTIVE_GROUPS.values():
         for key in ("taxon_id", "without_taxon_id"):
             if key in g["params"]:
                 ids.update(str(g["params"][key]).split(","))
@@ -114,16 +130,20 @@ def cmd_check(_):
     for t in data["results"]:
         print(f"  {t['id']:>7}  {t['rank']:<10} {t['name']}  ({t.get('preferred_common_name', '')})")
     print()
-    for name, g in GROUPS.items():
+    for name, g in ACTIVE_GROUPS.items():
         total = api_get("observations", {**COMMON, **g["params"], "per_page": 0})["total_results"]
         print(f"  {name:<17} наблюдений с CC0-фото: {total:>8}   нужно кандидатов: {g['n_candidates']}")
 
 
 # ----------------------------------------------------------------- candidates
 def cmd_candidates(_):
-    rng = random.Random(SEED)
+    rng = random.Random(SEED + 1 if EXAM else SEED)
     rows, seen_photos = [], set()
-    for name, g in GROUPS.items():
+    if EXAM:  # исключаем всех кандидатов основного датасета
+        main = Path("data") / "candidates.csv"
+        seen_photos = {int(r["photo_id"]) for r in read_csv(main)}
+        print(f"исключаю {len(seen_photos)} фото из {main}")
+    for name, g in ACTIVE_GROUPS.items():
         params = {**COMMON, **g["params"]}
         total = api_get("observations", {**params, "per_page": 0})["total_results"]
         # API отдаёт не больше 10000 результатов на запрос, то есть не больше 50 страниц по 200
@@ -280,8 +300,9 @@ multi/small/occluded/camo/other_hard.
 const DATA = __DATA__;
 const OPTS = ["keep","drop","multi","small","occluded","camo","other_hard"];
 let state = {};
-try { state = JSON.parse(localStorage.getItem("inat_review") || "{}"); } catch(e) {}
-function save(){ try { localStorage.setItem("inat_review", JSON.stringify(state)); } catch(e) {} count(); }
+const KEY = "__KEY__";
+try { state = JSON.parse(localStorage.getItem(KEY) || "{}"); } catch(e) {}
+function save(){ try { localStorage.setItem(KEY, JSON.stringify(state)); } catch(e) {} count(); }
 function count(){
   const c = {}; DATA.forEach(r => { const d = state[r.photo_id] || "keep"; c[d] = (c[d]||0)+1; });
   document.getElementById("cnt").textContent = " " + JSON.stringify(c);
@@ -319,7 +340,8 @@ def cmd_gallery(_):
     items = [{"photo_id": r["photo_id"], "source_group": r["source_group"], "taxon_name": r["taxon_name"],
               "observation_url": r["observation_url"],
               "file": Path(r["file"]).relative_to(DATA).as_posix()} for r in rows]
-    html = GALLERY_HTML.replace("__DATA__", json.dumps(items, ensure_ascii=False))
+    key = "inat_review" if DATA == Path("data") else "inat_review_" + DATA.as_posix()
+    html = GALLERY_HTML.replace("__DATA__", json.dumps(items, ensure_ascii=False)).replace("__KEY__", key)
     (DATA / "gallery.html").write_text(html, encoding="utf-8")
     print(f"-> {DATA / 'gallery.html'}: {len(items)} фото. Откройте в браузере, отметьте, нажмите 'Скачать review.csv'.")
 
@@ -364,8 +386,33 @@ def cmd_finalize(args):
     print(f"-> {DATA / 'manifest.csv'} ({len(final)} фото), {DATA / 'tasks.tsv'}, sha256 {digest[:16]}...")
 
 
+def cmd_pool(args):
+    """Пул для экзаменов и пилота: всё, кроме drop, с тегами и ссылками -> <data>/pool.csv."""
+    rows = [r for r in read_csv(DATA / "downloaded.csv") if r["status"] == "ok"]
+    decisions = {r["photo_id"]: r["decision"] for r in read_csv(args.review)}
+    in_manifest = set()
+    if (Path("data") / "manifest.csv").exists():
+        in_manifest = {r["photo_id"] for r in read_csv(Path("data") / "manifest.csv")}
+    pool = []
+    for r in rows:
+        d = decisions.get(r["photo_id"], "keep")
+        if d == "drop" or r["photo_id"] in in_manifest:
+            continue
+        pool.append(dict(r, hard_tag="" if d == "keep" else d))
+    fields = ["photo_id", "observation_url", "image_url", "source_group", "hard_tag",
+              "taxon_name", "user_login", "attribution", "license_code", "width", "height", "sha256"]
+    write_csv(DATA / "pool.csv", pool, fields)
+    c = {}
+    for r in pool:
+        c[r["hard_tag"] or "keep"] = c.get(r["hard_tag"] or "keep", 0) + 1
+    print(f"-> {DATA / 'pool.csv'}: {len(pool)} фото {c}")
+
+
 def main():
+    global DATA, ACTIVE_GROUPS, EXAM
     p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    p.add_argument("--exam", action="store_true",
+                   help="кандидаты для экзаменов и пилота в data/exam/ (не пересекаются с датасетом)")
     sub = p.add_subparsers(dest="cmd", required=True)
     sub.add_parser("check")
     sub.add_parser("candidates")
@@ -373,9 +420,15 @@ def main():
     sub.add_parser("gallery")
     f = sub.add_parser("finalize")
     f.add_argument("--review", required=True, help="review.csv, скачанный из gallery.html")
+    pl = sub.add_parser("pool")
+    pl.add_argument("--review", required=True, help="review.csv, скачанный из gallery.html")
     args = p.parse_args()
+    if args.exam:
+        EXAM, ACTIVE_GROUPS, DATA = True, EXAM_GROUPS, Path("data") / "exam"
+        if args.cmd == "finalize":
+            sys.exit("finalize в режиме --exam не нужен: используйте pool")
     {"check": cmd_check, "candidates": cmd_candidates, "download": cmd_download,
-     "gallery": cmd_gallery, "finalize": cmd_finalize}[args.cmd](args)
+     "gallery": cmd_gallery, "finalize": cmd_finalize, "pool": cmd_pool}[args.cmd](args)
 
 
 if __name__ == "__main__":

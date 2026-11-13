@@ -55,6 +55,21 @@ python collect_inat.py finalize --review data/review.csv
 
 Группа источника (`source_group`) не является разметкой и моделям не передаётся.
 
+## Фото для экзаменов и пилота
+
+Отдельные кандидаты в `data/exam/`, не пересекаются с `data/candidates.csv` (а значит, и с датасетом). Группы: спаривающиеся пары, скопления на влажной земле, обычные бабочки.
+
+```bash
+python collect_inat.py --exam check
+python collect_inat.py --exam candidates
+python collect_inat.py --exam download
+python collect_inat.py --exam gallery          # data/exam/gallery.html -> data/exam/review.csv
+python collect_inat.py --exam pool --review data/exam/review.csv
+                                               # -> data/exam/pool.csv
+```
+
+Для негативов (моли, гусеницы, насекомые, растения) в экзамене используются фото из `data/candidates.csv`, не вошедшие в `data/manifest.csv`.
+
 ## Лицензия данных
 
 Используются только фотографии с лицензией CC0 (проверяется `license_code` каждой фотографии). Авторство и ссылки на наблюдения сохранены в `data/manifest.csv`.

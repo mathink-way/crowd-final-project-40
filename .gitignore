@@ -6,3 +6,6 @@ __pycache__/
 .DS_Store
 .env
 *.token
+data/exam/images/
+data/exam/thumbs/
+data/exam/gallery.html
