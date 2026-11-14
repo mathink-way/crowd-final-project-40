@@ -4,7 +4,7 @@
 
 Задача: разметка бабочек рамками в Яндекс Заданиях (bbox + review), golden set, сравнение моделей Grounding DINO tiny, OWLv2 base, Qwen3-VL-2B-Instruct.
 
-Условие: [docs/task.md](docs/task.md), [docs/task.pdf](docs/task.pdf).
+Условие: [docs/task.md](docs/task.md), [docs/task.pdf](docs/task.pdf) (обновлённая версия с уточнением: размечаются все взрослые чешуекрылые, включая молей).
 
 ## Структура
 
@@ -32,9 +32,11 @@ python collect_inat.py check        # названия таксонов и чи�
 python collect_inat.py candidates   # кандидаты из API -> data/candidates.csv
 python collect_inat.py download     # скачивание, проверка, дедуп -> data/images/, data/thumbs/, data/downloaded.csv
 python collect_inat.py gallery      # data/gallery.html для ручного отбора
-python collect_inat.py finalize --review data/review.csv --swap-small-for-multi 25
+python collect_inat.py finalize --review data/review.csv --moth-review data/moth_review.csv --swap-small-for-multi 25
                                     # итоговый список -> data/manifest.csv, data/manifest.sha256, data/tasks.tsv
 ```
+
+`--moth-review data/moth_review.csv`: по уточнению преподавателя размечаются все взрослые чешуекрылые, включая молей ("бабочки обывателя"), поэтому моли стали позитивами. Для 120 кандидатов-молей сложные случаи отмечены отдельно (`data/moth_review.csv`), и группа `moth` перевыбрана: сначала сложные, остальное из ранее выбранных. Остальные группы не меняются.
 
 `--swap-small-for-multi 25`: в случайной выборке фото с несколькими бабочками редки (18 из 250), а мелких бабочек много (100 из 250). Поэтому 25 случайных `small` заменяются на 25 случайных `multi` из целевого поиска (`data/exam`, запросы "mating" и "puddling"). Число бабочек и сложных случаев не меняется; происхождение фото записано в колонке `source` манифеста. Команду `finalize` нужно запускать после `--exam` шагов (см. ниже).
 

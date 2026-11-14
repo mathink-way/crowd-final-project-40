@@ -370,6 +370,28 @@ def cmd_finalize(args):
             r["source"] = "random"
         final += chosen
 
+    # Моли стали позитивами (уточнение преподавателя: размечаем всех взрослых чешуекрылых).
+    # Теги для молей ставились отдельно (--moth-review); перевыбираем только группу moth:
+    # сначала все сложные, остальное добираем из уже выбранных простых. Другие группы не трогаем.
+    if args.moth_review:
+        mdec = {r["photo_id"]: r["decision"] for r in read_csv(args.moth_review)}
+        target = GROUPS["moth"]["target"]
+        pool = sorted((r for r in rows if r["source_group"] == "moth" and mdec.get(r["photo_id"], "keep") != "drop"),
+                      key=lambda r: int(r["photo_id"]))
+        current = {r["photo_id"] for r in final if r["source_group"] == "moth"}
+        hard = [r for r in pool if mdec.get(r["photo_id"], "keep") != "keep"][:target]
+        easy_cur = [r for r in pool if mdec.get(r["photo_id"], "keep") == "keep" and r["photo_id"] in current]
+        easy_new = [r for r in pool if mdec.get(r["photo_id"], "keep") == "keep" and r["photo_id"] not in current]
+        rng_m = random.Random(SEED + 3)
+        need = target - len(hard)
+        easy = rng_m.sample(easy_cur, min(need, len(easy_cur)))
+        if len(easy) < need:
+            easy += rng_m.sample(easy_new, need - len(easy))
+        moths = [dict(r, hard_tag=mdec.get(r["photo_id"], "keep").replace("keep", ""), source="random")
+                 for r in hard + easy]
+        final = [r for r in final if r["source_group"] != "moth"] + moths
+        print(f"moth: перевыбор по {args.moth_review}: сложных {len(hard)}, простых {len(easy)}")
+
     # Замена части small на multi из целевого поиска (data/exam): multi в случайной выборке редки,
     # а small в избытке. Число бабочек и число сложных случаев при этом не меняется.
     if args.swap_small_for_multi:
@@ -399,11 +421,12 @@ def cmd_finalize(args):
               "source", "taxon_id", "taxon_name", "user_login", "attribution", "license_code",
               "width", "height", "sha256", "file"]
     write_csv(DATA / "manifest.csv", final, fields)
-    tags = {}
-    for r in final:
-        if r["source_group"] == "butterfly":
-            tags[r["hard_tag"] or "keep"] = tags.get(r["hard_tag"] or "keep", 0) + 1
-    print(f"бабочки по тегам: {tags}")
+    for g in ("butterfly", "moth"):
+        tags = {}
+        for r in final:
+            if r["source_group"] == g:
+                tags[r["hard_tag"] or "keep"] = tags.get(r["hard_tag"] or "keep", 0) + 1
+        print(f"{g} по тегам: {tags}")
     # задания для Яндекс Заданий: перемешиваем, чтобы группы не шли подряд
     tasks = final[:]
     rng.shuffle(tasks)
@@ -452,6 +475,8 @@ def main():
     f.add_argument("--review", required=True, help="review.csv, скачанный из gallery.html")
     f.add_argument("--swap-small-for-multi", type=int, default=0,
                    help="заменить N фото small на N фото multi из data/exam (целевой поиск)")
+    f.add_argument("--moth-review", default="",
+                   help="отдельные теги для молей (моли теперь позитивы); перевыбирает только группу moth")
     f.add_argument("--exam-review", default="data/exam/review.csv",
                    help="review.csv экзаменационной галереи (для --swap-small-for-multi)")
     pl = sub.add_parser("pool")
