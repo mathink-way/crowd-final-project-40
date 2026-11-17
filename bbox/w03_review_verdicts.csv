@@ -1,0 +1,19 @@
+photo_id,source_group,taxon_name,bbox_worker,bbox_status,bbox_n_boxes,review_verdicts,n_reviews,n_error,err_missed,err_extra,err_border,review_decision
+697824675,butterfly,Aglais io,W03,none,0,R1:error R4:error R5:error,3,3,3,0,0,отклонено (большинство error)
+698109197,butterfly,Papilio rutulus,W03,present,1,R1:error R4:ok R5:error,3,2,0,0,2,отклонено (большинство error)
+705770758,butterfly,Cithaerias pireta,W03,none,0,R1:error R5:error R6:error,3,3,3,0,0,отклонено (большинство error)
+707415462,butterfly,Papilio polyxenes,W03,none,0,R1:error R5:error R6:error,3,3,3,0,0,отклонено (большинство error)
+707812442,butterfly,Limenitis lorquini,W03,none,0,R1:error R5:error R6:error,3,3,3,0,0,отклонено (большинство error)
+708441166,butterfly,Danaus plexippus,W03,none,0,R1:error R4:error R5:ok,3,2,2,0,0,отклонено (большинство error)
+709008392,butterfly,Celastrina argiolus,W03,none,0,R3:error R4:error R6:error,3,3,3,0,0,отклонено (большинство error)
+709053647,butterfly,Epargyreus clarus,W03,none,0,R1:error R4:error R5:error,3,3,3,0,0,отклонено (большинство error)
+709174970,butterfly,Euphyes vestris,W03,none,0,R1:error R5:ok R6:error,3,2,2,0,0,отклонено (большинство error)
+709677080,butterfly,Aglais io,W03,none,0,R1:error R5:error R6:error,3,3,3,0,0,отклонено (большинство error)
+726229411,butterfly,Euthalia nais,W03,none,0,R3:error R4:error R6:error,3,3,3,0,0,отклонено (большинство error)
+728160826,butterfly,Euptoieta claudia,W03,none,0,R1:error R4:error R5:error,3,3,3,0,0,отклонено (большинство error)
+759073486,moth,Hymenia perspectalis,W03,none,0,R1:error R5:error R6:error,3,3,3,0,0,отклонено (большинство error)
+761107813,moth,Ophiusa tirhaca,W03,none,0,R1:error R4:error R5:error,3,3,3,0,0,отклонено (большинство error)
+762258433,moth,Rhodinia fugax fugax,W03,none,0,R3:error R4:error R6:error,3,3,3,0,0,отклонено (большинство error)
+706609067,butterfly,Nymphalis polychloros,W03,present,1,R3:ok R4:ok R6:ok,3,0,0,0,0,принято
+761828886,moth,Emmelina monodactyla,W03,none,0,R3:ok R4:ok R6:ok,3,0,0,0,0,принято
+758277717,plant,Caladenia variegata,W03,none,0,R1:ok R4:ok R5:ok,3,0,0,0,0,принято

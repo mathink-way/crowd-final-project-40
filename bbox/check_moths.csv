@@ -1,0 +1,106 @@
+photo_id,worker,source_group,hard_tag,taxon_name,bbox_status,n_boxes,is_moth,answered_none,priority,observation_url,bbox_assignment_id,submitted
+759073486,W03,moth,,Hymenia perspectalis,none,0,True,True,"1: моль, ответ нет бабочек",https://www.inaturalist.org/observations/412507552,000068bada--6af9d09d1a486a206369b1fe,2026-11-15T15:32:56.988
+761107813,W03,moth,camo,Ophiusa tirhaca,none,0,True,True,"1: моль, ответ нет бабочек",https://www.inaturalist.org/observations/413524719,000068bada--6af9d0aa354d690bb0ce1114,2026-11-15T15:33:10.485
+761828886,W03,moth,other_hard,Emmelina monodactyla,none,0,True,True,"1: моль, ответ нет бабочек",https://www.inaturalist.org/observations/413886527,000068bada--6af9d0881a486a206369afc8,2026-11-15T15:32:30.830
+762258433,W03,moth,,Rhodinia fugax fugax,none,0,True,True,"1: моль, ответ нет бабочек",https://www.inaturalist.org/observations/414099047,000068bada--6af9d0aa354d690bb0ce1114,2026-11-15T15:33:10.485
+759475465,W14,moth,small,Macroglossum pyrrhosticta,none,0,True,True,"1: моль, ответ нет бабочек",https://www.inaturalist.org/observations/412717256,000068bada--6afa07928771430f418e82cb,2026-11-15T19:27:56.078
+697824675,W03,butterfly,small,Aglais io,none,0,False,True,"2: бабочка, ответ нет бабочек",https://www.inaturalist.org/observations/381383865,000068bada--6af9d07d0e9fca0f8375afa2,2026-11-15T15:32:24.048
+705770758,W03,butterfly,camo,Cithaerias pireta,none,0,False,True,"2: бабочка, ответ нет бабочек",https://www.inaturalist.org/observations/385510911,000068bada--6af9d0921a486a206369b0bc,2026-11-15T15:32:44.312
+707415462,W03,butterfly,,Papilio polyxenes,none,0,False,True,"2: бабочка, ответ нет бабочек",https://www.inaturalist.org/observations/386369641,000068bada--6af9d063f03f3c0af99d5039,2026-11-15T15:32:12.831
+707812442,W03,butterfly,other_hard,Limenitis lorquini,none,0,False,True,"2: бабочка, ответ нет бабочек",https://www.inaturalist.org/observations/386451593,000068bada--6af9d0921a486a206369b0bc,2026-11-15T15:32:44.312
+708441166,W03,butterfly,small,Danaus plexippus,none,0,False,True,"2: бабочка, ответ нет бабочек",https://www.inaturalist.org/observations/386905874,000068bada--6af9d0921a486a206369b0bc,2026-11-15T15:32:44.312
+709008392,W03,butterfly,,Celastrina argiolus,none,0,False,True,"2: бабочка, ответ нет бабочек",https://www.inaturalist.org/observations/387201573,000068bada--6af9d07d0e9fca0f8375afa2,2026-11-15T15:32:24.048
+709053647,W03,butterfly,small,Epargyreus clarus,none,0,False,True,"2: бабочка, ответ нет бабочек",https://www.inaturalist.org/observations/387218565,000068bada--6af9d07d0e9fca0f8375afa2,2026-11-15T15:32:24.048
+709174970,W03,butterfly,,Euphyes vestris,none,0,False,True,"2: бабочка, ответ нет бабочек",https://www.inaturalist.org/observations/387290306,000068bada--6af9d0aa354d690bb0ce1114,2026-11-15T15:33:10.485
+709677080,W03,butterfly,,Aglais io,none,0,False,True,"2: бабочка, ответ нет бабочек",https://www.inaturalist.org/observations/387549702,000068bada--6af9d0881a486a206369afc8,2026-11-15T15:32:30.830
+726229411,W03,butterfly,,Euthalia nais,none,0,False,True,"2: бабочка, ответ нет бабочек",https://www.inaturalist.org/observations/396030041,000068bada--6af9d09d1a486a206369b1fe,2026-11-15T15:32:56.988
+728160826,W03,butterfly,,Euptoieta claudia,none,0,False,True,"2: бабочка, ответ нет бабочек",https://www.inaturalist.org/observations/397036251,000068bada--6af9d0881a486a206369afc8,2026-11-15T15:32:30.830
+686962860,W12,butterfly,other_hard,Vanessa cardui,none,0,False,True,"2: бабочка, ответ нет бабочек",https://www.inaturalist.org/observations/375752297,000068bada--6af9cf62f03f3c0af99d2e53,2026-11-15T15:32:37.397
+687705307,W14,butterfly,small,Papilio machaon,none,0,False,True,"2: бабочка, ответ нет бабочек",https://www.inaturalist.org/observations/376139390,000068bada--6afa068d4a59ec7bbd60f614,2026-11-15T19:24:05.121
+761473390,W09,moth,,Psamatodes abydata,present,1,True,False,2: моль,https://www.inaturalist.org/observations/413704929,000068bada--6afa4ae5f03f3c0af9ab3b85,2026-11-16T00:15:23.840
+744956721,W12,moth,occluded,Chiasmia clathrata,present,1,True,False,2: моль,https://www.inaturalist.org/observations/405560367,000068bada--6af9cf2d1a486a20636985ed,2026-11-15T15:27:29.599
+760795175,W12,moth,small,Macroglossum stellatarum,present,1,True,False,2: моль,https://www.inaturalist.org/observations/413377146,000068bada--6af9d3146975ca3af9f81a6d,2026-11-15T15:46:45.543
+761783794,W12,moth,,Dasypodia selenophora,present,1,True,False,2: моль,https://www.inaturalist.org/observations/413865652,000068bada--6af9d16af03f3c0af99d6d98,2026-11-15T15:38:08.054
+761816454,W12,moth,occluded,Alcides metaurus,present,1,True,False,2: моль,https://www.inaturalist.org/observations/413880903,000068bada--6af9d16af03f3c0af99d6d98,2026-11-15T15:38:08.054
+762538109,W12,moth,,Colotois pennaria,present,1,True,False,2: моль,https://www.inaturalist.org/observations/414236945,000068bada--6af9cf2d1a486a20636985ed,2026-11-15T15:27:29.599
+744396615,W14,moth,small,Anthophila fabriciana,present,1,True,False,2: моль,https://www.inaturalist.org/observations/405284763,000068bada--6afa07de1b9b340833e57374,2026-11-15T19:28:55.304
+744520346,W14,moth,small,Chrysodeixis includens,present,1,True,False,2: моль,https://www.inaturalist.org/observations/405343766,000068bada--6afa06d51a486a206370ca09,2026-11-15T19:25:00.246
+744912589,W14,moth,,Phyllonorycter messaniella,present,1,True,False,2: моль,https://www.inaturalist.org/observations/405575664,000068bada--6afa075a0e9fca0f837d9e1d,2026-11-15T19:26:51.922
+744961304,W14,moth,multi,Rachiplusia ou,present,1,True,False,2: моль,https://www.inaturalist.org/observations/405565094,000068bada--6afa07928771430f418e82cb,2026-11-15T19:27:56.078
+759519407,W14,moth,,Circopetes obtusata,present,1,True,False,2: моль,https://www.inaturalist.org/observations/412739037,000068bada--6afa075a0e9fca0f837d9e1d,2026-11-15T19:26:51.922
+698109197,W03,butterfly,small,Papilio rutulus,present,1,False,False,3,https://www.inaturalist.org/observations/381525202,000068bada--6af9d063f03f3c0af99d5039,2026-11-15T15:32:12.831
+706609067,W03,butterfly,small,Nymphalis polychloros,present,1,False,False,3,https://www.inaturalist.org/observations/386030580,000068bada--6af9d063f03f3c0af99d5039,2026-11-15T15:32:12.831
+758277717,W03,plant,,Caladenia variegata,none,0,False,True,3,https://www.inaturalist.org/observations/412127912,000068bada--6af9d09d1a486a206369b1fe,2026-11-15T15:32:56.988
+112872112,W09,butterfly,multi,Acraea andromacha,present,2,False,False,3,https://www.inaturalist.org/observations/69548953,000068bada--6afa4baa92971c05f7746217,2026-11-16T00:18:23.048
+22631844,W09,butterfly,multi,Danaus plexippus,present,2,False,False,3,https://www.inaturalist.org/observations/15141497,000068bada--6afa4a01f03f3c0af9ab2218,2026-11-16T00:11:55.196
+230316766,W09,butterfly,multi,Pontia occidentalis,present,3,False,False,3,https://www.inaturalist.org/observations/135063883,000068bada--6afa4a6d92971c05f7743580,2026-11-16T00:13:41.661
+247810961,W09,butterfly,multi,Catopsilia pyranthe,present,2,False,False,3,https://www.inaturalist.org/observations/144393202,000068bada--6afa4b1c752c30483b936093,2026-11-16T00:16:18.026
+553799877,W09,caterpillar_pupa,,Synchlora aerata,none,0,False,True,3,https://www.inaturalist.org/observations/307060557,000068bada--6afa4a6d92971c05f7743580,2026-11-16T00:13:41.661
+554020111,W09,caterpillar_pupa,,Eumorpha pandorus,none,0,False,True,3,https://www.inaturalist.org/observations/307173998,000068bada--6afa4bcfe0c94e36ef5d3a27,2026-11-16T00:18:51.950
+667490055,W09,butterfly,multi,Papilio canadensis,present,2,False,False,3,https://www.inaturalist.org/observations/365592878,000068bada--6afa4a6d92971c05f7743580,2026-11-16T00:13:41.661
+687230700,W09,butterfly,,Neptis rivularis,present,1,False,False,3,https://www.inaturalist.org/observations/375895409,000068bada--6afa4b8392971c05f7745ce0,2026-11-16T00:17:45.137
+687781725,W09,butterfly,,Maniola jurtina,present,1,False,False,3,https://www.inaturalist.org/observations/376181386,000068bada--6afa4bcfe0c94e36ef5d3a27,2026-11-16T00:18:51.950
+697258125,W09,butterfly,,Vanessa atalanta,present,1,False,False,3,https://www.inaturalist.org/observations/381085836,000068bada--6afa4ae5f03f3c0af9ab3b85,2026-11-16T00:15:23.840
+698448309,W09,butterfly,occluded,Papilio rutulus,present,1,False,False,3,https://www.inaturalist.org/observations/381699043,000068bada--6afa4b528771430f41947e42,2026-11-16T00:17:00.455
+705447938,W09,butterfly,,Asterocampa celtis,present,1,False,False,3,https://www.inaturalist.org/observations/385345717,000068bada--6afa4ab6752c30483b9355d6,2026-11-16T00:14:29.148
+705864417,W09,butterfly,small,Papilio rutulus,present,1,False,False,3,https://www.inaturalist.org/observations/385559124,000068bada--6afa4ab6752c30483b9355d6,2026-11-16T00:14:29.148
+705969775,W09,butterfly,,Argynnis paphia,present,1,False,False,3,https://www.inaturalist.org/observations/385607671,000068bada--6afa4b1c752c30483b936093,2026-11-16T00:16:18.026
+706316305,W09,butterfly,,Danaus plexippus,present,1,False,False,3,https://www.inaturalist.org/observations/385799413,000068bada--6afa4a01f03f3c0af9ab2218,2026-11-16T00:11:55.196
+706634475,W09,butterfly,,Celastrina argiolus,present,1,False,False,3,https://www.inaturalist.org/observations/385960403,000068bada--6afa4bcfe0c94e36ef5d3a27,2026-11-16T00:18:51.950
+706790608,W09,butterfly,occluded,Gonepteryx rhamni,present,1,False,False,3,https://www.inaturalist.org/observations/386067632,000068bada--6afa4b528771430f41947e42,2026-11-16T00:17:00.455
+707048947,W09,butterfly,,Battus philenor,present,1,False,False,3,https://www.inaturalist.org/observations/386175092,000068bada--6afa4baa92971c05f7746217,2026-11-16T00:18:23.048
+707175837,W09,butterfly,small,Aglais io,present,1,False,False,3,https://www.inaturalist.org/observations/386242048,000068bada--6afa4b528771430f41947e42,2026-11-16T00:17:00.455
+707286250,W09,butterfly,,Leptotes pirithous,present,1,False,False,3,https://www.inaturalist.org/observations/386300977,000068bada--6afa4a4c46986e0013dbb413,2026-11-16T00:12:28.989
+707352450,W09,butterfly,small,Aglais urticae,present,1,False,False,3,https://www.inaturalist.org/observations/386336858,000068bada--6afa4b1c752c30483b936093,2026-11-16T00:16:18.026
+707641918,W09,butterfly,,Danaus plexippus,present,1,False,False,3,https://www.inaturalist.org/observations/386488611,000068bada--6afa4ae5f03f3c0af9ab3b85,2026-11-16T00:15:23.840
+708389151,W09,butterfly,small,Celastrina argiolus,present,1,False,False,3,https://www.inaturalist.org/observations/386877965,000068bada--6afa4ab6752c30483b9355d6,2026-11-16T00:14:29.148
+708518815,W09,butterfly,occluded,Coenonympha pamphilus,present,1,False,False,3,https://www.inaturalist.org/observations/386947610,000068bada--6afa4b8392971c05f7745ce0,2026-11-16T00:17:45.137
+728026795,W09,butterfly,multi,Pieris napi,present,2,False,False,3,https://www.inaturalist.org/observations/396968829,000068bada--6afa4a01f03f3c0af9ab2218,2026-11-16T00:11:55.196
+744956401,W09,other_insect,,Diplolepis rosae,none,0,False,True,3,https://www.inaturalist.org/observations/405562894,000068bada--6afa4a4c46986e0013dbb413,2026-11-16T00:12:28.989
+745200232,W09,other_insect,,Apis mellifera,none,0,False,True,3,https://www.inaturalist.org/observations/405680739,000068bada--6afa4b8392971c05f7745ce0,2026-11-16T00:17:45.137
+745211398,W09,other_insect,,Bombus huntii,none,0,False,True,3,https://www.inaturalist.org/observations/405685643,000068bada--6afa4a4c46986e0013dbb413,2026-11-16T00:12:28.989
+758299754,W09,plant,,Monochasma savatieri,none,0,False,True,3,https://www.inaturalist.org/observations/412138366,000068bada--6afa4baa92971c05f7746217,2026-11-16T00:18:23.048
+552973945,W12,caterpillar_pupa,,Danaus gilippus,none,0,False,True,3,https://www.inaturalist.org/observations/306622669,000068bada--6af9d1e1f03f3c0af99d7ac1,2026-11-15T15:38:58.645
+553427341,W12,caterpillar_pupa,,Lophocampa caryae,none,0,False,True,3,https://www.inaturalist.org/observations/306862887,000068bada--6af9d0966975ca3af9f7d249,2026-11-15T15:33:53.333
+553837615,W12,caterpillar_pupa,,Orgyia antiqua,none,0,False,True,3,https://www.inaturalist.org/observations/307080127,000068bada--6af9d3146975ca3af9f81a6d,2026-11-15T15:46:45.543
+553887224,W12,caterpillar_pupa,,Acherontia atropos,none,0,False,True,3,https://www.inaturalist.org/observations/307105570,000068bada--6af9d3e646986e0013cfd678,2026-11-15T15:48:11.175
+553975971,W12,caterpillar_pupa,,Danaus plexippus,none,0,False,True,3,https://www.inaturalist.org/observations/307151067,000068bada--6af9d0966975ca3af9f7d249,2026-11-15T15:33:53.333
+687245880,W12,butterfly,small,Dione vanillae,present,1,False,False,3,https://www.inaturalist.org/observations/375903472,000068bada--6af9d0966975ca3af9f7d249,2026-11-15T15:33:53.333
+687696841,W12,butterfly,,Limenitis camilla,present,1,False,False,3,https://www.inaturalist.org/observations/376135282,000068bada--6af9d0e11b9b340833dd9c5c,2026-11-15T15:36:09.916
+697478342,W12,butterfly,other_hard,Pieris rapae,present,1,False,False,3,https://www.inaturalist.org/observations/381220883,000068bada--6af9d3e646986e0013cfd678,2026-11-15T15:48:11.175
+706793947,W12,butterfly,camo,Gonepteryx rhamni,present,1,False,False,3,https://www.inaturalist.org/observations/386067802,000068bada--6af9d1e1f03f3c0af99d7ac1,2026-11-15T15:38:58.645
+707039923,W12,butterfly,,Pieris rapae,present,1,False,False,3,https://www.inaturalist.org/observations/386170636,000068bada--6af9d1e1f03f3c0af99d7ac1,2026-11-15T15:38:58.645
+709380283,W12,butterfly,occluded,Dione vanillae,present,1,False,False,3,https://www.inaturalist.org/observations/387381243,000068bada--6af9cf2d1a486a20636985ed,2026-11-15T15:27:29.599
+727345692,W12,butterfly,,Strymon istapa,present,1,False,False,3,https://www.inaturalist.org/observations/396620189,000068bada--6af9d0e11b9b340833dd9c5c,2026-11-15T15:36:09.916
+727599396,W12,butterfly,,Argyraspodes argyraspis,present,1,False,False,3,https://www.inaturalist.org/observations/396750810,000068bada--6af9d3146975ca3af9f81a6d,2026-11-15T15:46:45.543
+727906492,W12,butterfly,,Mestra amymone,present,1,False,False,3,https://www.inaturalist.org/observations/396903930,000068bada--6af9cea192971c05f7650f5a,2026-11-15T15:26:36.393
+72920852,W12,butterfly,multi,Ypthima huebneri,present,2,False,False,3,https://www.inaturalist.org/observations/45976797,000068bada--6af9cea192971c05f7650f5a,2026-11-15T15:26:36.393
+745023678,W12,other_insect,,Libellula pulchella,none,0,False,True,3,https://www.inaturalist.org/observations/405596304,000068bada--6af9cf62f03f3c0af99d2e53,2026-11-15T15:32:37.397
+745079792,W12,other_insect,,Megacyllene robiniae,none,0,False,True,3,https://www.inaturalist.org/observations/405622877,000068bada--6af9cf62f03f3c0af99d2e53,2026-11-15T15:32:37.397
+758265529,W12,plant,,Pigea monopetala,none,0,False,True,3,https://www.inaturalist.org/observations/412122144,000068bada--6af9d0e11b9b340833dd9c5c,2026-11-15T15:36:09.916
+758373776,W12,plant,,Monarda fistulosa,none,0,False,True,3,https://www.inaturalist.org/observations/412174491,000068bada--6af9d16af03f3c0af99d6d98,2026-11-15T15:38:08.054
+758396567,W12,plant,,Kissenia capensis,none,0,False,True,3,https://www.inaturalist.org/observations/412206563,000068bada--6af9d3e646986e0013cfd678,2026-11-15T15:48:11.175
+758406422,W12,plant,,Lobelia siphilitica,none,0,False,True,3,https://www.inaturalist.org/observations/412192174,000068bada--6af9cea192971c05f7650f5a,2026-11-15T15:26:36.393
+116203672,W14,butterfly,multi,Danaus plexippus,present,1,False,False,3,https://www.inaturalist.org/observations/71377611,000068bada--6afa068d4a59ec7bbd60f614,2026-11-15T19:24:05.121
+417706775,W14,butterfly,multi,Limenitis arthemis arthemis,present,4,False,False,3,https://www.inaturalist.org/observations/234919255,000068bada--6afa068d4a59ec7bbd60f614,2026-11-15T19:24:05.121
+47871795,W14,butterfly,multi,Phoebis sennae,present,2,False,False,3,https://www.inaturalist.org/observations/30635634,000068bada--6afa07bc354d690bb0d6d6d0,2026-11-15T19:28:29.350
+553708104,W14,caterpillar_pupa,,Danaus plexippus,none,0,False,True,3,https://www.inaturalist.org/observations/307010304,000068bada--6afa070d6975ca3af9ff86b2,2026-11-15T19:25:35.635
+553761850,W14,caterpillar_pupa,,Macrothylacia rubi,none,0,False,True,3,https://www.inaturalist.org/observations/307039811,000068bada--6afa07de1b9b340833e57374,2026-11-15T19:28:55.304
+553787661,W14,caterpillar_pupa,,Danaus plexippus,none,0,False,True,3,https://www.inaturalist.org/observations/307053582,000068bada--6afa075a0e9fca0f837d9e1d,2026-11-15T19:26:51.922
+687117935,W14,butterfly,small,Aphantopus hyperantus,present,1,False,False,3,https://www.inaturalist.org/observations/375834333,000068bada--6afa07de1b9b340833e57374,2026-11-15T19:28:55.304
+687268196,W14,butterfly,multi,Pararge aegeria,present,2,False,False,3,https://www.inaturalist.org/observations/375915386,000068bada--6afa06d51a486a206370ca09,2026-11-15T19:25:00.246
+687304404,W14,butterfly,multi,Pieris rapae,present,2,False,False,3,https://www.inaturalist.org/observations/375935054,000068bada--6afa070d6975ca3af9ff86b2,2026-11-15T19:25:35.635
+687802069,W14,butterfly,,Anthanassa texana,present,1,False,False,3,https://www.inaturalist.org/observations/376191650,000068bada--6afa07f86975ca3af9ffa51d,2026-11-15T19:29:28.622
+697673000,W14,butterfly,,Aphantopus hyperantus,present,1,False,False,3,https://www.inaturalist.org/observations/381300397,000068bada--6afa07bc354d690bb0d6d6d0,2026-11-15T19:28:29.350
+698087130,W14,butterfly,small,Danaus plexippus,present,1,False,False,3,https://www.inaturalist.org/observations/381513553,000068bada--6afa07f86975ca3af9ffa51d,2026-11-15T19:29:28.622
+705165214,W14,butterfly,,Glaucopsyche lygdamus,present,1,False,False,3,https://www.inaturalist.org/observations/385191612,000068bada--6afa06d51a486a206370ca09,2026-11-15T19:25:00.246
+705302365,W14,butterfly,,Satyrium liparops,present,1,False,False,3,https://www.inaturalist.org/observations/385262801,000068bada--6afa0730e0c94e36ef5864d0,2026-11-15T19:26:18.070
+706361929,W14,butterfly,small,Eurema proterpia,present,1,False,False,3,https://www.inaturalist.org/observations/385820490,000068bada--6afa0730e0c94e36ef5864d0,2026-11-15T19:26:18.070
+709809103,W14,butterfly,small,Danaus plexippus,present,1,False,False,3,https://www.inaturalist.org/observations/387618079,000068bada--6afa0730e0c94e36ef5864d0,2026-11-15T19:26:18.070
+726677017,W14,butterfly,small,Ancyloxypha numitor,present,1,False,False,3,https://www.inaturalist.org/observations/396255971,000068bada--6afa07f86975ca3af9ffa51d,2026-11-15T19:29:28.622
+744975644,W14,other_insect,,Apis mellifera,none,0,False,True,3,https://www.inaturalist.org/observations/405572025,000068bada--6afa077c92971c05f76df2a0,2026-11-15T19:27:13.223
+745047567,W14,other_insect,,Celithemis eponina,none,0,False,True,3,https://www.inaturalist.org/observations/405608409,000068bada--6afa07bc354d690bb0d6d6d0,2026-11-15T19:28:29.350
+745190566,W14,other_insect,,Bombus impatiens,none,0,False,True,3,https://www.inaturalist.org/observations/405676182,000068bada--6afa07928771430f418e82cb,2026-11-15T19:27:56.078
+758244659,W14,plant,,Cyclospermum leptophyllum,none,0,False,True,3,https://www.inaturalist.org/observations/412111877,000068bada--6afa070d6975ca3af9ff86b2,2026-11-15T19:25:35.635
+758353894,W14,plant,,Ballota nigra,none,0,False,True,3,https://www.inaturalist.org/observations/412165425,000068bada--6afa077c92971c05f76df2a0,2026-11-15T19:27:13.223
+758429142,W14,plant,,Hamamelis virginiana,none,0,False,True,3,https://www.inaturalist.org/observations/412200191,000068bada--6afa077c92971c05f76df2a0,2026-11-15T19:27:13.223
