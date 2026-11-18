@@ -1,6 +1,16 @@
 // сгенерировано скриптом в review/, не править руками
 window.MANUAL_QUEUE = {
  "title": "Ручной разбор рамок",
+ "parts": {
+  "a": {
+   "title": "manual review 6867759, manual/rework второго review 6868998, моли",
+   "n": 50
+  },
+  "b": {
+   "title": "проверка ответов переразметки rework 6868999",
+   "n": 36
+  }
+ },
  "items": [
   {
    "photo_id": "153549711",
@@ -80,7 +90,8 @@ window.MANUAL_QUEUE = {
      "page_seconds": 31.7,
      "reviews": []
     }
-   ]
+   ],
+   "part": "b"
   },
   {
    "photo_id": "156266846",
@@ -145,7 +156,8 @@ window.MANUAL_QUEUE = {
       }
      ]
     }
-   ]
+   ],
+   "part": "a"
   },
   {
    "photo_id": "187379137",
@@ -230,7 +242,8 @@ window.MANUAL_QUEUE = {
      "page_seconds": 55.3,
      "reviews": []
     }
-   ]
+   ],
+   "part": "b"
   },
   {
    "photo_id": "253578529",
@@ -338,7 +351,8 @@ window.MANUAL_QUEUE = {
      "page_seconds": 55.3,
      "reviews": []
     }
-   ]
+   ],
+   "part": "b"
   },
   {
    "photo_id": "417706775",
@@ -447,7 +461,8 @@ window.MANUAL_QUEUE = {
      "page_seconds": 38.9,
      "reviews": []
     }
-   ]
+   ],
+   "part": "b"
   },
   {
    "photo_id": "533274338",
@@ -512,7 +527,8 @@ window.MANUAL_QUEUE = {
       }
      ]
     }
-   ]
+   ],
+   "part": "a"
   },
   {
    "photo_id": "667490055",
@@ -603,7 +619,8 @@ window.MANUAL_QUEUE = {
      "page_seconds": 31.7,
      "reviews": []
     }
-   ]
+   ],
+   "part": "b"
   },
   {
    "photo_id": "686856496",
@@ -674,7 +691,8 @@ window.MANUAL_QUEUE = {
       }
      ]
     }
-   ]
+   ],
+   "part": "a"
   },
   {
    "photo_id": "686962860",
@@ -739,7 +757,8 @@ window.MANUAL_QUEUE = {
      "page_seconds": 53.0,
      "reviews": []
     }
-   ]
+   ],
+   "part": "b"
   },
   {
    "photo_id": "687002841",
@@ -809,7 +828,8 @@ window.MANUAL_QUEUE = {
       }
      ]
     }
-   ]
+   ],
+   "part": "a"
   },
   {
    "photo_id": "687117935",
@@ -868,7 +888,8 @@ window.MANUAL_QUEUE = {
       }
      ]
     }
-   ]
+   ],
+   "part": "a"
   },
   {
    "photo_id": "687145519",
@@ -927,7 +948,8 @@ window.MANUAL_QUEUE = {
       }
      ]
     }
-   ]
+   ],
+   "part": "a"
   },
   {
    "photo_id": "687152440",
@@ -997,7 +1019,8 @@ window.MANUAL_QUEUE = {
       }
      ]
     }
-   ]
+   ],
+   "part": "a"
   },
   {
    "photo_id": "687153985",
@@ -1071,7 +1094,8 @@ window.MANUAL_QUEUE = {
      "page_seconds": 47.0,
      "reviews": []
     }
-   ]
+   ],
+   "part": "b"
   },
   {
    "photo_id": "687268196",
@@ -1136,7 +1160,8 @@ window.MANUAL_QUEUE = {
       }
      ]
     }
-   ]
+   ],
+   "part": "a"
   },
   {
    "photo_id": "687304404",
@@ -1201,7 +1226,8 @@ window.MANUAL_QUEUE = {
       }
      ]
     }
-   ]
+   ],
+   "part": "a"
   },
   {
    "photo_id": "687360974",
@@ -1281,7 +1307,8 @@ window.MANUAL_QUEUE = {
       }
      ]
     }
-   ]
+   ],
+   "part": "a"
   },
   {
    "photo_id": "687379062",
@@ -1366,7 +1393,8 @@ window.MANUAL_QUEUE = {
      "page_seconds": 134.5,
      "reviews": []
     }
-   ]
+   ],
+   "part": "b"
   },
   {
    "photo_id": "687525683",
@@ -1445,7 +1473,8 @@ window.MANUAL_QUEUE = {
      "page_seconds": 53.0,
      "reviews": []
     }
-   ]
+   ],
+   "part": "b"
   },
   {
    "photo_id": "687663038",
@@ -1504,7 +1533,8 @@ window.MANUAL_QUEUE = {
       }
      ]
     }
-   ]
+   ],
+   "part": "a"
   },
   {
    "photo_id": "687691322",
@@ -1563,7 +1593,8 @@ window.MANUAL_QUEUE = {
       }
      ]
     }
-   ]
+   ],
+   "part": "a"
   },
   {
    "photo_id": "687705307",
@@ -1615,7 +1646,8 @@ window.MANUAL_QUEUE = {
       }
      ]
     }
-   ]
+   ],
+   "part": "a"
   },
   {
    "photo_id": "687745244",
@@ -1674,7 +1706,8 @@ window.MANUAL_QUEUE = {
       }
      ]
     }
-   ]
+   ],
+   "part": "a"
   },
   {
    "photo_id": "687802069",
@@ -1753,7 +1786,8 @@ window.MANUAL_QUEUE = {
      "page_seconds": 81.4,
      "reviews": []
     }
-   ]
+   ],
+   "part": "b"
   },
   {
    "photo_id": "696969430",
@@ -1834,7 +1868,8 @@ window.MANUAL_QUEUE = {
      "page_seconds": 41.7,
      "reviews": []
     }
-   ]
+   ],
+   "part": "b"
   },
   {
    "photo_id": "696987853",
@@ -1893,7 +1928,8 @@ window.MANUAL_QUEUE = {
       }
      ]
     }
-   ]
+   ],
+   "part": "a"
   },
   {
    "photo_id": "697241503",
@@ -1952,7 +1988,8 @@ window.MANUAL_QUEUE = {
       }
      ]
     }
-   ]
+   ],
+   "part": "a"
   },
   {
    "photo_id": "697258125",
@@ -2011,7 +2048,8 @@ window.MANUAL_QUEUE = {
       }
      ]
     }
-   ]
+   ],
+   "part": "a"
   },
   {
    "photo_id": "697261121",
@@ -2070,7 +2108,8 @@ window.MANUAL_QUEUE = {
       }
      ]
     }
-   ]
+   ],
+   "part": "a"
   },
   {
    "photo_id": "697302799",
@@ -2122,7 +2161,8 @@ window.MANUAL_QUEUE = {
       }
      ]
     }
-   ]
+   ],
+   "part": "a"
   },
   {
    "photo_id": "697673000",
@@ -2201,7 +2241,8 @@ window.MANUAL_QUEUE = {
      "page_seconds": 44.3,
      "reviews": []
     }
-   ]
+   ],
+   "part": "b"
   },
   {
    "photo_id": "697893928",
@@ -2280,7 +2321,8 @@ window.MANUAL_QUEUE = {
      "page_seconds": 81.4,
      "reviews": []
     }
-   ]
+   ],
+   "part": "b"
   },
   {
    "photo_id": "697931105",
@@ -2361,7 +2403,8 @@ window.MANUAL_QUEUE = {
      "page_seconds": 47.0,
      "reviews": []
     }
-   ]
+   ],
+   "part": "b"
   },
   {
    "photo_id": "697993723",
@@ -2450,7 +2493,8 @@ window.MANUAL_QUEUE = {
       }
      ]
     }
-   ]
+   ],
+   "part": "a"
   },
   {
    "photo_id": "698087130",
@@ -2509,7 +2553,8 @@ window.MANUAL_QUEUE = {
       }
      ]
     }
-   ]
+   ],
+   "part": "a"
   },
   {
    "photo_id": "698117368",
@@ -2568,7 +2613,8 @@ window.MANUAL_QUEUE = {
       }
      ]
     }
-   ]
+   ],
+   "part": "a"
   },
   {
    "photo_id": "698448309",
@@ -2647,7 +2693,8 @@ window.MANUAL_QUEUE = {
      "page_seconds": 31.7,
      "reviews": []
     }
-   ]
+   ],
+   "part": "b"
   },
   {
    "photo_id": "698481931",
@@ -2723,7 +2770,8 @@ window.MANUAL_QUEUE = {
       }
      ]
     }
-   ]
+   ],
+   "part": "a"
   },
   {
    "photo_id": "705011854",
@@ -2802,7 +2850,8 @@ window.MANUAL_QUEUE = {
      "page_seconds": 44.3,
      "reviews": []
     }
-   ]
+   ],
+   "part": "b"
   },
   {
    "photo_id": "705165214",
@@ -2881,7 +2930,8 @@ window.MANUAL_QUEUE = {
      "page_seconds": 31.9,
      "reviews": []
     }
-   ]
+   ],
+   "part": "b"
   },
   {
    "photo_id": "705302365",
@@ -2960,7 +3010,8 @@ window.MANUAL_QUEUE = {
      "page_seconds": 134.5,
      "reviews": []
     }
-   ]
+   ],
+   "part": "b"
   },
   {
    "photo_id": "705520264",
@@ -3019,7 +3070,8 @@ window.MANUAL_QUEUE = {
       }
      ]
     }
-   ]
+   ],
+   "part": "a"
   },
   {
    "photo_id": "705866921",
@@ -3098,7 +3150,8 @@ window.MANUAL_QUEUE = {
      "page_seconds": 38.9,
      "reviews": []
     }
-   ]
+   ],
+   "part": "b"
   },
   {
    "photo_id": "706361929",
@@ -3177,7 +3230,8 @@ window.MANUAL_QUEUE = {
      "page_seconds": 41.7,
      "reviews": []
     }
-   ]
+   ],
+   "part": "b"
   },
   {
    "photo_id": "706684519",
@@ -3236,7 +3290,8 @@ window.MANUAL_QUEUE = {
       }
      ]
     }
-   ]
+   ],
+   "part": "a"
   },
   {
    "photo_id": "706752832",
@@ -3295,7 +3350,8 @@ window.MANUAL_QUEUE = {
       }
      ]
     }
-   ]
+   ],
+   "part": "a"
   },
   {
    "photo_id": "706783311",
@@ -3374,7 +3430,8 @@ window.MANUAL_QUEUE = {
      "page_seconds": 44.3,
      "reviews": []
     }
-   ]
+   ],
+   "part": "b"
   },
   {
    "photo_id": "706790608",
@@ -3433,7 +3490,8 @@ window.MANUAL_QUEUE = {
       }
      ]
     }
-   ]
+   ],
+   "part": "a"
   },
   {
    "photo_id": "706829272",
@@ -3514,7 +3572,8 @@ window.MANUAL_QUEUE = {
      "page_seconds": 87.8,
      "reviews": []
     }
-   ]
+   ],
+   "part": "b"
   },
   {
    "photo_id": "707115197",
@@ -3593,7 +3652,8 @@ window.MANUAL_QUEUE = {
      "page_seconds": 55.3,
      "reviews": []
     }
-   ]
+   ],
+   "part": "b"
   },
   {
    "photo_id": "707258914",
@@ -3667,7 +3727,8 @@ window.MANUAL_QUEUE = {
      "page_seconds": 134.5,
      "reviews": []
     }
-   ]
+   ],
+   "part": "b"
   },
   {
    "photo_id": "707352450",
@@ -3726,7 +3787,8 @@ window.MANUAL_QUEUE = {
       }
      ]
     }
-   ]
+   ],
+   "part": "a"
   },
   {
    "photo_id": "707725070",
@@ -3798,7 +3860,8 @@ window.MANUAL_QUEUE = {
       }
      ]
     }
-   ]
+   ],
+   "part": "a"
   },
   {
    "photo_id": "707872126",
@@ -3880,7 +3943,8 @@ window.MANUAL_QUEUE = {
      "page_seconds": 53.0,
      "reviews": []
     }
-   ]
+   ],
+   "part": "b"
   },
   {
    "photo_id": "708022412",
@@ -3959,7 +4023,8 @@ window.MANUAL_QUEUE = {
      "page_seconds": 58.6,
      "reviews": []
     }
-   ]
+   ],
+   "part": "b"
   },
   {
    "photo_id": "708493042",
@@ -4038,7 +4103,8 @@ window.MANUAL_QUEUE = {
      "page_seconds": 47.0,
      "reviews": []
     }
-   ]
+   ],
+   "part": "b"
   },
   {
    "photo_id": "708930887",
@@ -4112,7 +4178,8 @@ window.MANUAL_QUEUE = {
      "page_seconds": 31.9,
      "reviews": []
     }
-   ]
+   ],
+   "part": "b"
   },
   {
    "photo_id": "709054797",
@@ -4171,7 +4238,8 @@ window.MANUAL_QUEUE = {
       }
      ]
     }
-   ]
+   ],
+   "part": "a"
   },
   {
    "photo_id": "709416744",
@@ -4230,7 +4298,8 @@ window.MANUAL_QUEUE = {
       }
      ]
     }
-   ]
+   ],
+   "part": "a"
   },
   {
    "photo_id": "709809103",
@@ -4289,7 +4358,8 @@ window.MANUAL_QUEUE = {
       }
      ]
     }
-   ]
+   ],
+   "part": "a"
   },
   {
    "photo_id": "71253001",
@@ -4354,7 +4424,8 @@ window.MANUAL_QUEUE = {
       }
      ]
     }
-   ]
+   ],
+   "part": "a"
   },
   {
    "photo_id": "726497495",
@@ -4413,7 +4484,8 @@ window.MANUAL_QUEUE = {
       }
      ]
     }
-   ]
+   ],
+   "part": "a"
   },
   {
    "photo_id": "726677017",
@@ -4472,7 +4544,8 @@ window.MANUAL_QUEUE = {
       }
      ]
     }
-   ]
+   ],
+   "part": "a"
   },
   {
    "photo_id": "727376331",
@@ -4546,7 +4619,8 @@ window.MANUAL_QUEUE = {
      "page_seconds": 58.6,
      "reviews": []
     }
-   ]
+   ],
+   "part": "b"
   },
   {
    "photo_id": "727954657",
@@ -4691,7 +4765,8 @@ window.MANUAL_QUEUE = {
      "page_seconds": 58.6,
      "reviews": []
     }
-   ]
+   ],
+   "part": "b"
   },
   {
    "photo_id": "727965157",
@@ -4750,7 +4825,8 @@ window.MANUAL_QUEUE = {
       }
      ]
     }
-   ]
+   ],
+   "part": "a"
   },
   {
    "photo_id": "728160826",
@@ -4848,7 +4924,8 @@ window.MANUAL_QUEUE = {
       }
      ]
     }
-   ]
+   ],
+   "part": "a"
   },
   {
    "photo_id": "744396615",
@@ -4920,7 +4997,8 @@ window.MANUAL_QUEUE = {
      "page_seconds": 81.4,
      "reviews": []
     }
-   ]
+   ],
+   "part": "b"
   },
   {
    "photo_id": "744520346",
@@ -4979,7 +5057,8 @@ window.MANUAL_QUEUE = {
       }
      ]
     }
-   ]
+   ],
+   "part": "a"
   },
   {
    "photo_id": "744912589",
@@ -5038,7 +5117,8 @@ window.MANUAL_QUEUE = {
       }
      ]
     }
-   ]
+   ],
+   "part": "a"
   },
   {
    "photo_id": "744961304",
@@ -5117,7 +5197,8 @@ window.MANUAL_QUEUE = {
      "page_seconds": 38.9,
      "reviews": []
     }
-   ]
+   ],
+   "part": "b"
   },
   {
    "photo_id": "745188177",
@@ -5196,7 +5277,8 @@ window.MANUAL_QUEUE = {
      "page_seconds": 41.7,
      "reviews": []
     }
-   ]
+   ],
+   "part": "b"
   },
   {
    "photo_id": "745190566",
@@ -5248,7 +5330,8 @@ window.MANUAL_QUEUE = {
       }
      ]
     }
-   ]
+   ],
+   "part": "a"
   },
   {
    "photo_id": "758268658",
@@ -5307,7 +5390,8 @@ window.MANUAL_QUEUE = {
       }
      ]
     }
-   ]
+   ],
+   "part": "a"
   },
   {
    "photo_id": "758415684",
@@ -5357,7 +5441,8 @@ window.MANUAL_QUEUE = {
       }
      ]
     }
-   ]
+   ],
+   "part": "a"
   },
   {
    "photo_id": "759104703",
@@ -5416,7 +5501,8 @@ window.MANUAL_QUEUE = {
       }
      ]
     }
-   ]
+   ],
+   "part": "a"
   },
   {
    "photo_id": "759233860",
@@ -5490,7 +5576,8 @@ window.MANUAL_QUEUE = {
      "page_seconds": 87.8,
      "reviews": []
     }
-   ]
+   ],
+   "part": "b"
   },
   {
    "photo_id": "759475465",
@@ -5562,7 +5649,8 @@ window.MANUAL_QUEUE = {
      "page_seconds": 31.9,
      "reviews": []
     }
-   ]
+   ],
+   "part": "b"
   },
   {
    "photo_id": "759519407",
@@ -5621,7 +5709,8 @@ window.MANUAL_QUEUE = {
       }
      ]
     }
-   ]
+   ],
+   "part": "a"
   },
   {
    "photo_id": "759689017",
@@ -5692,7 +5781,8 @@ window.MANUAL_QUEUE = {
       }
      ]
     }
-   ]
+   ],
+   "part": "a"
   },
   {
    "photo_id": "760619774",
@@ -5751,7 +5841,8 @@ window.MANUAL_QUEUE = {
       }
      ]
     }
-   ]
+   ],
+   "part": "a"
   },
   {
    "photo_id": "760795175",
@@ -5810,7 +5901,8 @@ window.MANUAL_QUEUE = {
       }
      ]
     }
-   ]
+   ],
+   "part": "a"
   },
   {
    "photo_id": "761792971",
@@ -5869,7 +5961,8 @@ window.MANUAL_QUEUE = {
       }
      ]
     }
-   ]
+   ],
+   "part": "a"
   },
   {
    "photo_id": "761828886",
@@ -5954,7 +6047,8 @@ window.MANUAL_QUEUE = {
       }
      ]
     }
-   ]
+   ],
+   "part": "a"
   },
   {
    "photo_id": "762238129",
@@ -6033,7 +6127,8 @@ window.MANUAL_QUEUE = {
      "page_seconds": 87.8,
      "reviews": []
     }
-   ]
+   ],
+   "part": "b"
   },
   {
    "photo_id": "762680274",
@@ -6092,7 +6187,8 @@ window.MANUAL_QUEUE = {
       }
      ]
     }
-   ]
+   ],
+   "part": "a"
   }
  ]
 };

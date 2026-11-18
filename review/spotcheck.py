@@ -7,11 +7,11 @@
   python review/spotcheck.py queue
       пересобрать review/spotcheck_queue.js по существующей выборке (например, после новой выгрузки)
   python review/spotcheck.py score
-      сравнить review/spotcheck_decisions.csv с выборкой: сколько из 40 команда исправила
-      -> review/spotcheck_result.csv и сводка
+      склеить review/spotcheck_decisions_1.csv и _2.csv и сравнить с выборкой: сколько из 40 команда исправила
+      -> review/spotcheck_result.csv и сводка. Одно фото в двух файлах или посторонний файл — ошибка, отказ.
 
-Разбор: review/manual_tool.html?queue=spotcheck (отдельная очередь, отдельное хранилище в браузере,
-экспорт в spotcheck_decisions.csv). «Исправила» = решение не «принять как есть» для проверяемого ответа
+Разбор: review/manual_tool.html?queue=spotcheck&part=1 и &part=2 — по 20 фото (первая и вторая половина
+выборки), у каждой части своё хранилище в браузере и свой файл экспорта spotcheck_decisions_<часть>.csv. «Исправила» = решение не «принять как есть» для проверяемого ответа
 (другие рамки, «нет бабочек» или выбран другой ответ). Принятие как есть не меняет golden set;
 исправления попадают в golden set как team_fix (review/build_golden.py).
 """
@@ -24,7 +24,7 @@ import sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from golden_lib import ROOT, SPOT_DECISIONS, SPOT_SAMPLE, State, rd, read_tool_decisions, write_queue  # noqa: E402
+from golden_lib import ROOT, SPOT_PARTS, SPOT_SAMPLE, State, rd, read_part_decisions, spot_parts, write_queue  # noqa: E402
 
 SEED = 20261118
 N = 40
@@ -39,13 +39,14 @@ args = ap.parse_args()
 
 
 def build_queue(st, sample):
-    items = []
+    items, parts = [], spot_parts(sample)
     for r in sample:
         reason = (f"выборочная проверка (seed {SEED}): ответ {r['author']} принят review {r['review_pool']} "
                   f"({r['verdicts']}). Подтвердите или исправьте.")
-        items.append(st.queue_item(r["photo_id"], [reason], r["answer"]))
-    write_queue(QUEUE_JS, items, "Выборочная проверка принятых ответов")
-    print(f"{len(items)} фото -> {QUEUE_JS.relative_to(ROOT)}")
+        items.append(dict(st.queue_item(r["photo_id"], [reason], r["answer"]), part=parts[r["photo_id"]]))
+    write_queue(QUEUE_JS, items, "Выборочная проверка принятых ответов", SPOT_PARTS)
+    print(f"{len(items)} фото -> {QUEUE_JS.relative_to(ROOT)}; части:",
+          {p: sum(i["part"] == p for i in items) for p in SPOT_PARTS})
 
 
 if args.cmd == "sample":
@@ -85,7 +86,13 @@ else:
     sample = rd(SPOT_SAMPLE)
     if not sample:
         sys.exit("выборки нет: python review/spotcheck.py sample")
-    dec = read_tool_decisions(SPOT_DECISIONS)
+    dec, errors, warnings = read_part_decisions("spotcheck", SPOT_PARTS, spot_parts(sample))
+    for w in warnings:
+        print("предупреждение:", w)
+    for e in errors:
+        print("ОШИБКА:", e)
+    if errors:
+        sys.exit("оценка не посчитана: исправьте файлы решений")
     st = State()
     out, cnt = [], collections.Counter()
     for r in sample:

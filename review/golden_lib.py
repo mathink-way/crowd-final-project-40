@@ -25,11 +25,14 @@ ROOT = Path(__file__).resolve().parents[1]
 MAIN_REVIEW, REVIEW2 = "6867759", "6868998"
 RELABEL, REWORK = "6868447", "6868999"
 DECISIONS = {MAIN_REVIEW: ROOT / "review" / "decisions.csv", REVIEW2: ROOT / "review" / f"decisions_{REVIEW2}.csv"}
-MANUAL_DECISIONS = ROOT / "review" / "manual_decisions.csv"
-SPOT_DECISIONS = ROOT / "review" / "spotcheck_decisions.csv"
 SPOT_SAMPLE = ROOT / "review" / "spotcheck_sample.csv"
 MOTHS = ROOT / "bbox" / "manual_review.csv"
 POOL_KIND = {"6863578": "bbox", "6863867": "пилот", RELABEL: "переразметка W16/W03", REWORK: "переразметка rework"}
+# Очереди manual_tool.html делятся на части между участниками команды (manual_tool.html?part=a и т. д.).
+# Каждая часть экспортируется в свой файл review/<очередь>_decisions_<часть>.csv, скрипты склеивают все части.
+MANUAL_PARTS = {"a": "manual review 6867759, manual/rework второго review 6868998, моли",
+                "b": "проверка ответов переразметки rework 6868999"}
+SPOT_PARTS = {"1": "выборочная проверка, первая половина выборки", "2": "выборочная проверка, вторая половина выборки"}
 MIN_SIDE = 0.002   # рамка уже 0,2% кадра по любой стороне считается случайным кликом
 # Ревьюеры, чьи вердикты не учитываются при агрегации пула (review/aggregate.py). В очереди ручного
 # разбора их вердикты видны с пометкой "не учтён". Основание: bbox/admission.md, раздел про второй review.
@@ -152,6 +155,14 @@ class State:
         """photo_id -> (причины, ответ по умолчанию) для очереди ручного разбора."""
         return {pid: (st["team_reasons"], st["answer"]) for pid, st in self.photos.items() if st["team_reasons"]}
 
+    def manual_part(self, pid):
+        """Часть очереди ручного разбора: b — проверка ответа rework (без других причин), a — всё остальное."""
+        st = self.photos[pid]
+        return "b" if st["crowd"] == "rework_check" and len(st["team_reasons"]) == 1 else "a"
+
+    def manual_parts(self):
+        return {pid: self.manual_part(pid) for pid in self.team_queue()}
+
     def crowd_accepted(self):
         return sorted(pid for pid, st in self.photos.items() if st["crowd"] == "accepted" and not st["team_reasons"])
 
@@ -169,15 +180,64 @@ class State:
         }
 
 
-def write_queue(path, items, title):
+def spot_parts(sample):
+    """photo_id -> часть выборочной проверки: первая половина выборки (в порядке файла) — 1, вторая — 2."""
+    half = (len(sample) + 1) // 2
+    return {r["photo_id"]: "1" if i < half else "2" for i, r in enumerate(sample)}
+
+
+def write_queue(path, items, title, parts):
+    """items: у каждого есть поле part из parts (ключ -> описание части)."""
+    bad = [i["photo_id"] for i in items if i.get("part") not in parts]
+    assert not bad, f"фото без части: {bad}"
+    meta = {k: {"title": v, "n": sum(i["part"] == k for i in items)} for k, v in parts.items()}
     Path(path).write_text("// сгенерировано скриптом в review/, не править руками\nwindow.MANUAL_QUEUE = "
-                          + json.dumps({"title": title, "items": items}, ensure_ascii=False, indent=1) + ";\n", encoding="utf-8")
+                          + json.dumps({"title": title, "parts": meta, "items": items}, ensure_ascii=False, indent=1)
+                          + ";\n", encoding="utf-8")
+
+
+def decisions_path(queue, part):
+    return ROOT / "review" / f"{queue}_decisions_{part}.csv"
 
 
 def read_tool_decisions(path):
-    """Экспорт manual_tool.html -> photo_id -> решение (boxes разобраны)."""
-    out = {}
-    for r in rd(path):
-        r = dict(r, boxes=json.loads(r["boxes"] or "[]"))
-        out[r["photo_id"]] = r
-    return out
+    """Экспорт manual_tool.html -> [решения] в порядке файла (boxes разобраны)."""
+    return [dict(r, boxes=json.loads(r["boxes"] or "[]")) for r in rd(path)]
+
+
+def read_part_decisions(queue, part_names, parts):
+    """Склеить экспорты всех частей очереди queue ("manual" или "spotcheck").
+
+    part_names — все части очереди (MANUAL_PARTS или SPOT_PARTS), parts — photo_id -> часть для фото,
+    которые сейчас в очереди. Возвращает (photo_id -> решение, ошибки, предупреждения).
+    Ошибки: одно фото в двух файлах или дважды в одном, посторонний файл <queue>_decisions*.csv.
+    Предупреждения: нет файла части, нерешённые фото части, фото вне очереди, фото не из своей части."""
+    out, src, errors, warnings = {}, {}, [], []
+    expected = {decisions_path(queue, p).name: p for p in part_names}
+    for f in sorted((ROOT / "review").glob(f"{queue}_decisions*.csv")):
+        if f.name not in expected:
+            errors.append(f"посторонний файл review/{f.name}: ожидаются только {', '.join(sorted(expected))}")
+    for name, part in sorted(expected.items(), key=lambda x: x[1]):
+        todo = sorted(pid for pid, p in parts.items() if p == part)
+        path = ROOT / "review" / name
+        if not path.exists():
+            if todo:
+                warnings.append(f"часть {part}: нет файла review/{name} (решено 0 из {len(todo)})")
+            continue
+        for r in read_tool_decisions(path):
+            pid = r["photo_id"]
+            if pid in src:
+                errors.append(f"{pid}: дубль — решение есть и в review/{src[pid]}, и в review/{name}"
+                              + (", решения расходятся" if (out[pid]["status"], out[pid]["boxes"]) != (r["status"], r["boxes"]) else ""))
+                continue
+            src[pid] = name
+            out[pid] = dict(r, file=name)
+            if pid not in parts:
+                warnings.append(f"{pid}: решение в review/{name}, но фото не в очереди — не используется")
+            elif parts[pid] != part:
+                warnings.append(f"{pid}: решение в review/{name}, хотя фото из части {parts[pid]}")
+        left = [pid for pid in todo if pid not in out]
+        if left:
+            warnings.append(f"часть {part}: решено {len(todo) - len(left)} из {len(todo)}, пропущены: "
+                            + ", ".join(left[:15]) + (f" и ещё {len(left) - 15}" if len(left) > 15 else ""))
+    return {pid: d for pid, d in out.items() if pid in parts}, errors, warnings

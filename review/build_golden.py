@@ -14,8 +14,10 @@
   crowd_rework+team_check    ответ переразметки rework 6868999, команда проверила и приняла его как есть.
   team_fix                   итоговые рамки решила команда в review/manual_tool.html: manual, моли, исправленный
                              ответ rework, исправление при выборочной проверке.
-Откуда что берётся, описано в review/golden_lib.py. Решения команды: review/manual_decisions.csv (очередь
-ручного разбора) и review/spotcheck_decisions.csv (выборочная проверка).
+Откуда что берётся, описано в review/golden_lib.py. Решения команды: review/manual_decisions_a.csv и
+review/manual_decisions_b.csv (части очереди ручного разбора), review/spotcheck_decisions_1.csv и
+review/spotcheck_decisions_2.csv (части выборочной проверки). Файлы частей склеиваются; одно фото в двух
+файлах, посторонние файлы *_decisions*.csv — ошибка; нерешённые фото каждой части перечисляются в отчёте.
 
 Автоматическая правка: рамки уже MIN_SIDE (0,2% кадра) удаляются как случайный клик и записываются в журнал
 (kind = auto_degenerate). Если после этого у ответа "есть бабочки" не остаётся рамок, фото считается
@@ -33,8 +35,8 @@ import sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from golden_lib import (MANUAL_DECISIONS, ROOT, SPOT_DECISIONS, SPOT_SAMPLE, State, clean_boxes,  # noqa: E402
-                        rd, read_tool_decisions)
+from golden_lib import (MANUAL_PARTS, ROOT, SPOT_PARTS, SPOT_SAMPLE, State, clean_boxes, rd,  # noqa: E402
+                        read_part_decisions, spot_parts)
 
 OUT_DIR = ROOT / "data" / "golden"
 SOURCES = ("crowd_accepted", "crowd_rework+team_check", "team_fix")
@@ -47,12 +49,15 @@ args = ap.parse_args()
 OUT_DIR = Path(args.out_dir)
 
 st = State()
-manual = read_tool_decisions(MANUAL_DECISIONS)
-spot = read_tool_decisions(SPOT_DECISIONS)
-spot_sample = {r["photo_id"]: r for r in rd(SPOT_SAMPLE)}
+sample_rows = rd(SPOT_SAMPLE)
+spot_sample = {r["photo_id"]: r for r in sample_rows}
 queue = st.team_queue()
+manual, errors, warnings = read_part_decisions("manual", MANUAL_PARTS, st.manual_parts())
+spot, e2, w2 = read_part_decisions("spotcheck", SPOT_PARTS, spot_parts(sample_rows))
+errors += e2
+warnings += w2
 
-golden, log, missing, errors, warnings = {}, [], collections.OrderedDict(), [], []
+golden, log, missing = {}, [], collections.OrderedDict()
 
 
 def fmt_verdicts(pid, asg):
@@ -91,7 +96,7 @@ def put(pid, boxes, source, asg, lid):
 for pid in st.man:
     s = st.photos[pid]
     if pid in manual and pid in spot and manual[pid]["boxes"] != spot[pid]["boxes"]:
-        errors.append(f"{pid}: решения в manual_decisions.csv и spotcheck_decisions.csv расходятся")
+        errors.append(f"{pid}: решения в {manual[pid]['file']} и {spot[pid]['file']} расходятся")
     if pid in queue:
         team = manual.get(pid)
         if not team:
@@ -109,8 +114,6 @@ for pid in st.man:
         lid = log_entry(pid, kind, s["answer"], s["prior"], team, "present" if boxes else "none", boxes)
         put(pid, boxes, source, team["base_answer"] if source != "team_fix" else "team", lid)
         continue
-    if pid in manual:
-        warnings.append(f"{pid}: решение в manual_decisions.csv, но фото не в очереди ручного разбора — не используется")
     if s["crowd"] != "accepted":
         missing[pid] = s["missing"] or s["crowd"]
         continue
@@ -143,9 +146,6 @@ for pid in st.man:
         errors.append(f"{pid}: ответ 'нет бабочек' с рамками")
     put(pid, keep, "crowd_accepted", s["answer"], lid)
 
-for pid in spot:
-    if pid not in spot_sample:
-        warnings.append(f"{pid}: решение в spotcheck_decisions.csv вне выборки — не используется")
 pending_spot = [p for p in spot_sample if p not in spot]
 if spot_sample and pending_spot:
     warnings.append(f"выборочная проверка не завершена: решено {len(spot_sample) - len(pending_spot)} из {len(spot_sample)}")

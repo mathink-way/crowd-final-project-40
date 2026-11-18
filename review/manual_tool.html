@@ -70,6 +70,11 @@ main { display: grid; grid-template-columns: 220px minmax(0, 1fr) 360px; height:
 .decided { border-left: 3px solid var(--ok); padding: 6px 8px; background: var(--chip); border-radius: 4px; margin-top: 8px; font-size: 13px; }
 .hint { color: var(--muted); font-size: 12px; }
 .warn { color: var(--err); font-size: 13px; min-height: 18px; }
+#imgInfo.bad { color: var(--err); font-weight: 600; }
+#chooser { max-width: 640px; margin: 32px auto; padding: 0 16px; }
+#chooser a.part { display: block; padding: 12px 14px; margin: 8px 0; border: 1px solid var(--line); border-radius: 8px; background: var(--panel); color: var(--text); text-decoration: none; }
+#chooser a.part:hover { border-color: var(--accent); }
+#chooser a.part b { color: var(--accent); }
 kbd { font: 11px monospace; border: 1px solid var(--line); border-radius: 3px; padding: 0 4px; }
 @media (max-width: 900px) {
   main { grid-template-columns: 1fr; height: auto; }
@@ -82,6 +87,8 @@ kbd { font: 11px monospace; border: 1px solid var(--line); border-radius: 3px; p
 <header>
   <h1>Ручной разбор рамок</h1>
   <span id="progress" class="meta"></span>
+  <a id="partsLink" class="meta" href="?">другая часть</a>
+  <span id="imgInfo" class="meta"></span>
   <label class="meta"><input type="checkbox" id="onlyOpen"> только нерешённые</label>
   <span class="grow"></span>
   <label class="meta">Кто решает <input type="text" id="who" style="width:110px" placeholder="имя"></label>
@@ -95,23 +102,37 @@ kbd { font: 11px monospace; border: 1px solid var(--line); border-radius: 3px; p
   <aside id="side"></aside>
 </main>
 <script>
-// ?queue=spotcheck — выборочная проверка: своя очередь, своё хранилище, свой файл экспорта
-const QUEUE = new URLSearchParams(location.search).get("queue") === "spotcheck" ? "spotcheck" : "manual";
+// ?queue=spotcheck — выборочная проверка: своя очередь, своё хранилище, свой файл экспорта.
+// ?part=a|b (manual) или ?part=1|2 (spotcheck) — часть очереди: своё хранилище и свой файл экспорта.
+const PARAMS = new URLSearchParams(location.search);
+const QUEUE = PARAMS.get("queue") === "spotcheck" ? "spotcheck" : "manual";
+const PART = (PARAMS.get("part") || "").trim().toLowerCase();
 document.write('<script src="' + (QUEUE === "spotcheck" ? "spotcheck_queue.js" : "manual_queue.js") + '"><\/script>');
 </script>
 <script>
 "use strict";
-const ITEMS = (window.MANUAL_QUEUE && window.MANUAL_QUEUE.items) || [];
+const ALL_ITEMS = (window.MANUAL_QUEUE && window.MANUAL_QUEUE.items) || [];
+const PARTS = (window.MANUAL_QUEUE && window.MANUAL_QUEUE.parts) || {};
+const ITEMS = PARTS[PART] ? ALL_ITEMS.filter(it => it.part === PART) : [];
+const PART_IDS = new Set(ITEMS.map(it => it.photo_id));
 const COLORS = ["#2563eb", "#d97706", "#7c3aed", "#0891b2", "#db2777", "#65a30d", "#dc2626", "#4b5563"];
 const ERR_RU = { missed: "пропуск", extra: "лишняя", border: "граница" };
 const DEC_RU = { accept: "принят как есть", none: "нет бабочек", edit: "рамки исправлены" };
-const KEY = QUEUE + "_decisions_v1", WHO = "manual_who", OUT_NAME = QUEUE + "_decisions.csv";
+const KEY = `${QUEUE}_${PART}_decisions_v1`, WHO = "manual_who", OUT_NAME = `${QUEUE}_decisions_${PART}.csv`;
+const partUrl = p => "?" + new URLSearchParams(QUEUE === "spotcheck" ? { queue: QUEUE, part: p } : { part: p });
 
 const store = {
   get(k, d) { try { const v = localStorage.getItem(k); return v === null ? d : JSON.parse(v); } catch (e) { return d; } },
   set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) { /* без хранилища работаем в памяти */ } },
 };
-let decisions = store.get(KEY, {});
+let decisions = store.get(KEY, null);
+if (decisions === null) {
+  // перенос решений, принятых до разделения на части (общий ключ без части)
+  const old = store.get(QUEUE + "_decisions_v1", {});
+  decisions = {};
+  ITEMS.forEach(it => { if (old[it.photo_id]) decisions[it.photo_id] = old[it.photo_id]; });
+  if (Object.keys(decisions).length) store.set(KEY, decisions);
+}
 let idx = 0, base = {}, hidden = {}, edit = null, drag = null;
 const $ = id => document.getElementById(id);
 const esc = s => String(s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
@@ -140,11 +161,35 @@ function renderList() {
 $("list").addEventListener("click", e => { const r = e.target.closest(".row"); if (r) go(+r.dataset.i); });
 
 // ---------- картинка и рамки ----------
+// Сначала локальный файл (data/images), если его нет — оригинал с S3 iNaturalist (image_url из манифеста;
+// это те же байты, sha256 в data/manifest.csv). Пока картинка грузится, кадр скрыт, чтобы новые рамки
+// не легли на предыдущее фото.
+let imgToken = 0, usedRemote = false;
 function loadImage(it) {
-  const img = $("img");
-  img.onerror = () => { if (img.dataset.src !== it.image_url) { img.dataset.src = it.image_url; img.src = it.image_url; } };
-  img.dataset.src = it.image_local || it.image_url;
-  img.src = img.dataset.src;
+  const img = $("img"), frame = $("frame"), info = $("imgInfo"), tok = ++imgToken;
+  const srcs = [it.image_local, it.image_url].filter(Boolean);
+  let k = 0;
+  const say = (t, bad) => { info.textContent = t; info.classList.toggle("bad", !!bad); };
+  const next = () => {
+    if (tok !== imgToken) return;
+    if (k >= srcs.length) { say("картинка не загрузилась: нет локального файла и нет доступа к iNaturalist — откройте ссылку iNaturalist справа", true); return; }
+    const src = srcs[k++];
+    say(src === it.image_url ? "картинка: iNaturalist, загрузка…" : "картинка: локальный файл");
+    img.src = src;
+  };
+  img.onerror = next;
+  img.onload = () => {
+    if (tok !== imgToken) return;
+    frame.style.visibility = "";
+    usedRemote = img.getAttribute("src") === it.image_url;
+    const want = it.width / it.height, got = img.naturalWidth / img.naturalHeight;
+    if (Math.abs(got / want - 1) > 0.01) say(`размер картинки ${img.naturalWidth}×${img.naturalHeight} не совпадает с манифестом ${it.width}×${it.height}: рамки могут быть смещены`, true);
+    else say(usedRemote ? "картинка: iNaturalist" : "картинка: локальный файл");
+    const nx = ITEMS[idx + 1];   // если локальных файлов нет, заранее грузим следующую картинку
+    if (usedRemote && nx && nx.image_url) new Image().src = nx.image_url;
+  };
+  frame.style.visibility = "hidden";
+  next();
 }
 function boxDiv(b, cls, col, tag) {
   const d = document.createElement("div");
@@ -375,9 +420,10 @@ $("saveBtn").onclick = async () => {
 $("importFile").onchange = async e => {
   const file = e.target.files[0]; if (!file) return;
   const rows = parseCSV(await file.text());
-  let n = 0;
+  let n = 0, other = 0;
   rows.forEach(r => {
     if (!r.photo_id || !r.decision) return;
+    if (!PART_IDS.has(r.photo_id)) { other++; return; }
     let boxes = [];
     try { boxes = JSON.parse(r.boxes || "[]"); } catch (err) { return; }
     decisions[r.photo_id] = { photo_id: r.photo_id, decision: r.decision, base_answer: r.base_answer, base_worker: r.base_worker,
@@ -386,17 +432,32 @@ $("importFile").onchange = async e => {
   });
   store.set(KEY, decisions);
   e.target.value = "";
-  alert(`Загружено решений: ${n}`);
+  alert(`Загружено решений: ${n}` + (other ? `\nПропущено ${other}: фото не из части ${PART}` : ""));
   renderAll();
 };
 $("onlyOpen").onchange = renderList;
-{ const t = (window.MANUAL_QUEUE && window.MANUAL_QUEUE.title) || "Ручной разбор рамок";
+{ const t = ((window.MANUAL_QUEUE && window.MANUAL_QUEUE.title) || "Ручной разбор рамок") + (PARTS[PART] ? ` — часть ${PART}` : "");
   document.title = t; document.querySelector("header h1").textContent = t; }
+$("partsLink").href = QUEUE === "spotcheck" ? "?queue=spotcheck" : "?";
 $("who").value = store.get(WHO, "");
 $("who").oninput = e => store.set(WHO, e.target.value);
 
-if (!ITEMS.length) {
-  $("side").innerHTML = "<p>Очередь пуста или не найден файл очереди. Запустите <code>python review/build_manual_queue.py</code> (или <code>python review/spotcheck.py sample</code> для ?queue=spotcheck).</p>";
+const rebuild = QUEUE === "spotcheck" ? "python review/spotcheck.py queue" : "python review/build_manual_queue.py";
+if (!ALL_ITEMS.length || !Object.keys(PARTS).length || !PARTS[PART]) {
+  // нет файла очереди, старый файл без частей или часть не выбрана: экран выбора части
+  ["exportBtn", "saveBtn", "partsLink"].forEach(id => { $(id).hidden = true; });
+  document.querySelector("label.btn").hidden = true;
+  let h = `<div id="chooser">`;
+  if (!ALL_ITEMS.length) h += `<p>Очередь пуста или не найден файл очереди. Запустите <code>python review/build_manual_queue.py</code> (или <code>python review/spotcheck.py sample</code> для ?queue=spotcheck).</p>`;
+  else if (!Object.keys(PARTS).length) h += `<p>В файле очереди нет разбиения на части. Пересоберите его: <code>${rebuild}</code>.</p>`;
+  else {
+    h += (PART ? `<p class="warn">Нет части «${esc(PART)}».</p>` : "") + `<p>Выберите свою часть. У каждой части свой прогресс в браузере и свой файл экспорта.</p>`;
+    Object.entries(PARTS).forEach(([p, m]) => {
+      const n = ALL_ITEMS.filter(it => it.part === p).length;
+      h += `<a class="part" href="${partUrl(p)}"><b>Часть ${esc(p)}</b> · ${n} фото<br><span class="meta">${esc(m.title)} → review/${esc(QUEUE)}_decisions_${esc(p)}.csv</span></a>`;
+    });
+  }
+  document.querySelector("main").outerHTML = h + `</div>`;
 } else {
   const first = ITEMS.findIndex(it => !decisions[it.photo_id]);
   idx = first >= 0 ? first : 0;
