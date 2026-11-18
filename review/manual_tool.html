@@ -227,7 +227,8 @@ function verdictChips(a) {
   if (!a.reviews.length) return `<div class="chips"><span class="chip">review не было</span></div>`;
   return `<div class="chips">` + a.reviews.map(v => {
     const ok = v.verdict === "ok";
-    return `<span class="chip ${ok ? "ok" : "err"}">${esc(v.reviewer)} ${ok ? "✓" : "✗"}${v.errors.length ? " " + v.errors.map(x => ERR_RU[x] || x).join(", ") : ""}</span>`;
+    const ex = v.excluded ? ` style="opacity:.5" title="вердикт не учтён при агрегации"` : "";
+    return `<span class="chip ${ok ? "ok" : "err"}"${ex}>${esc(v.reviewer)} ${ok ? "✓" : "✗"}${v.errors.length ? " " + v.errors.map(x => ERR_RU[x] || x).join(", ") : ""}${v.excluded ? " (не учтён)" : ""}</span>`;
   }).join("") + `</div>`;
 }
 function renderSide() {

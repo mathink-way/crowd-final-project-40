@@ -31,6 +31,12 @@ SPOT_SAMPLE = ROOT / "review" / "spotcheck_sample.csv"
 MOTHS = ROOT / "bbox" / "manual_review.csv"
 POOL_KIND = {"6863578": "bbox", "6863867": "пилот", RELABEL: "переразметка W16/W03", REWORK: "переразметка rework"}
 MIN_SIDE = 0.002   # рамка уже 0,2% кадра по любой стороне считается случайным кликом
+# Ревьюеры, чьи вердикты не учитываются при агрегации пула (review/aggregate.py). В очереди ручного
+# разбора их вердикты видны с пометкой "не учтён". Основание: bbox/admission.md, раздел про второй review.
+EXCLUDED_REVIEWERS = {
+    REVIEW2: {"R23": "отмечает пропуск на любом ответе «нет бабочек»: 33 из 33; все 6 ошибок на контрольных "
+                     "с пустым ответом; порог бана (< 60%) не сработал, доля верных держалась ровно на 60%"},
+}
 
 
 def rd(path):
@@ -67,7 +73,8 @@ def load_reviews():
                 continue
             errs = [e[4:] for e in ("err_missed", "err_extra", "err_border") if r[e] == "1"]
             out.setdefault((r["photo_id"], r["bbox_assignment"]), []).append(
-                {"pool": r["pool_id"], "reviewer": r["reviewer"], "verdict": r["verdict"], "errors": errs})
+                {"pool": r["pool_id"], "reviewer": r["reviewer"], "verdict": r["verdict"], "errors": errs,
+                 "excluded": r["reviewer"] in EXCLUDED_REVIEWERS.get(r["pool_id"], {})})
     for v in out.values():
         v.sort(key=lambda x: (x["pool"], int(x["reviewer"][1:])))
     return out

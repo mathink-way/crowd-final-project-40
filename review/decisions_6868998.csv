@@ -1,0 +1,134 @@
+photo_id,bbox_author,bbox_assignment,bbox_status,bbox_n_boxes,verdicts,n_ok,n_error,error_types,rule_decision,decision,note,excluded_verdicts,rule_decision_all
+119457821,W08,6868447-005,present,2,R10:ok R22:ok,2,0,,accept,accept,,R23:ok,accept
+13846742,W18,6863867-002,present,2,R9:ok R10:ok,2,0,,accept,accept,,R23:ok,accept
+18488575,P02,6863867-006,present,2,R10:ok R22:ok,2,0,,accept,accept,,R23:ok,accept
+22370345,W08,6868447-003,present,2,R9:ok R10:ok R22:ok,3,0,,accept,accept,,,accept
+2319345,P03,6863867-005,present,3,R9:ok R10:ok,2,0,,accept,accept,,R23:ok,accept
+552934449,P03,6863867-005,none,0,R10:ok R22:ok,2,0,,accept,accept,,R23:error(missed),manual
+552934718,W06,6863867-010,none,0,R10:ok R22:ok,2,0,,accept,accept,,R23:error(missed),manual
+553448405,W14,6868447-027,none,0,R10:ok R22:ok,2,0,,accept,accept,,R23:error(missed),manual
+553474179,W08,6863578-104,none,0,R10:ok R22:ok,2,0,,accept,accept,,R23:error(missed),manual
+553558703,W07,6863578-112,none,0,R9:ok R22:ok,2,0,,accept,accept,,R23:error(missed),manual
+553558755,W08,6868447-005,none,0,R10:ok R22:ok,2,0,,accept,accept,,R23:error(missed),manual
+553590215,W09,6868447-025,none,0,R9:ok R22:ok,2,0,,accept,accept,,R23:error(missed),manual
+553700025,W08,6863578-124,none,0,R10:ok R22:ok,2,0,,accept,accept,,R23:error(missed),manual
+554051517,W08,6863578-115,none,0,R10:ok R22:ok,2,0,,accept,accept,,R23:error(missed),manual
+554072229,W07,6868447-017,none,0,R10:ok R22:ok,2,0,,accept,accept,,R23:error(missed),manual
+641929457,W07,6863578-122,present,11,R9:ok R10:ok,2,0,,accept,accept,,R23:ok,accept
+686536599,P02,6863867-006,present,1,R9:ok R22:ok,2,0,,accept,accept,,R23:ok,accept
+686642398,W18,6863867-002,present,1,R9:ok R10:ok,2,0,,accept,accept,,R23:ok,accept
+686643206,P01,6863867-001,present,1,R10:ok R22:ok,2,0,,accept,accept,,R23:ok,accept
+686845503,P04,6863867-003,present,1,R9:ok R10:ok,2,0,,accept,accept,,R23:ok,accept
+686856496,W07,6863578-110,present,3,R10:error R22:ok,1,1,extra:1,manual,manual,,R23:ok,manual
+686918889,P03,6863867-005,present,1,R10:ok R22:ok,2,0,,accept,accept,,R23:ok,accept
+686950147,W18,6863867-002,present,1,R9:ok R10:ok,2,0,,accept,accept,,R23:ok,accept
+687002841,W08,6868447-008,present,1,R9:ok R22:error,1,1,border:1,manual,manual,,R23:ok,manual
+687035048,W09,6868447-024,present,1,R9:ok R10:ok R22:ok,3,0,,accept,accept,,,accept
+687042851,P01,6863867-001,present,1,R9:ok R22:ok,2,0,,accept,accept,,R23:ok,accept
+687043817,W06,6863867-010,present,1,R9:ok R10:ok,2,0,,accept,accept,,R23:ok,accept
+687152440,W08,6868447-002,present,1,R9:error R10:ok R22:ok,2,1,border:1,manual,manual,,,manual
+687307110,W07,6868447-020,present,1,R9:ok R22:ok,2,0,,accept,accept,,R23:ok,accept
+687360974,W07,6868447-014,present,2,R9:error R10:error,0,2,extra:2,rework,rework,,R23:error(missed),rework
+687525687,W07,6863578-112,present,1,R9:ok R22:ok,2,0,,accept,accept,,R23:ok,accept
+687558188,W08,6868447-001,present,1,R10:ok R22:ok,2,0,,accept,accept,,R23:ok,accept
+687569473,W07,6863578-122,present,1,R9:ok R10:ok,2,0,,accept,accept,,R23:ok,accept
+687745244,W07,6863578-117,present,1,R10:ok R22:error,1,1,border:1,manual,manual,,R23:ok,manual
+696910374,W08,6868447-003,present,1,R10:ok R22:ok,2,0,,accept,accept,,R23:ok,accept
+697069214,W08,6863578-101,present,2,R9:ok R10:ok R22:ok,3,0,,accept,accept,,,accept
+697201881,W08,6863578-119,present,1,R9:ok R10:ok,2,0,,accept,accept,,R23:ok,accept
+697260331,W08,6863578-115,present,2,R9:ok R22:ok,2,0,,accept,accept,,R23:ok,accept
+697270098,W08,6863578-119,present,1,R10:ok R22:ok,2,0,,accept,accept,,R23:ok,accept
+697455814,W07,6863578-117,present,1,R10:ok R22:ok,2,0,,accept,accept,,R23:ok,accept
+697489683,W08,6868447-010,present,1,R9:ok R10:ok,2,0,,accept,accept,,R23:error(missed),manual
+697824675,W07,6868447-019,present,1,R9:ok R10:ok,2,0,,accept,accept,,R23:ok,accept
+697938776,W07,6863578-103,present,2,R9:ok R10:ok,2,0,,accept,accept,,R23:ok,accept
+697960246,W07,6863578-103,present,1,R10:ok R22:ok,2,0,,accept,accept,,R23:ok,accept
+697993723,W07,6868447-017,present,3,R10:ok R22:error,1,1,extra:1,manual,manual,,R23:ok,manual
+698109197,W07,6868447-011,present,1,R9:ok R10:ok,2,0,,accept,accept,,R23:ok,accept
+698117368,W08,6863578-101,present,1,R10:ok R22:error,1,1,border:1,manual,manual,,R23:ok,manual
+698328900,W08,6868447-010,present,1,R10:ok R22:ok,2,0,,accept,accept,,R23:ok,accept
+698347931,W07,6868447-015,present,1,R9:ok R10:ok,2,0,,accept,accept,,R23:ok,accept
+698416953,W08,6863578-104,present,1,R9:ok R10:ok R22:ok,3,0,,accept,accept,,,accept
+698481931,W08,6868447-003,present,2,R10:error R22:ok,1,1,border:1,manual,manual,,R23:ok,manual
+705187570,W07,6868447-016,present,1,R9:ok R10:ok,2,0,,accept,accept,,R23:ok,accept
+705303017,W14,6868447-027,present,1,R10:ok R22:ok,2,0,,accept,accept,,R23:ok,accept
+705331682,W08,6868447-005,present,1,R10:ok R22:ok,2,0,,accept,accept,,R23:ok,accept
+705406301,W08,6868447-009,present,1,R10:ok R22:ok,2,0,,accept,accept,,R23:ok,accept
+705770758,W08,6868447-006,present,1,R10:ok R22:ok,2,0,,accept,accept,,R23:ok,accept
+706345332,W08,6868447-002,present,1,R10:ok R22:ok,2,0,,accept,accept,,R23:ok,accept
+706609067,W07,6868447-019,present,1,R9:ok R10:ok R22:ok,3,0,,accept,accept,,,accept
+706788363,W08,6868447-004,present,1,R10:ok R22:ok,2,0,,accept,accept,,R23:ok,accept
+706837829,W08,6868447-009,present,1,R9:ok R22:ok,2,0,,accept,accept,,R23:ok,accept
+706991786,W07,6863578-122,present,1,R9:ok R10:ok,2,0,,accept,accept,,R23:ok,accept
+707179564,W07,6863578-100,present,1,R9:ok R10:ok,2,0,,accept,accept,,R23:ok,accept
+707208974,W08,6868447-006,present,1,R9:ok R22:ok,2,0,,accept,accept,,R23:ok,accept
+707415462,W07,6868447-014,present,1,R10:ok R22:ok,2,0,,accept,accept,,R23:ok,accept
+707421219,W08,6863578-106,present,2,R9:ok R10:ok R22:ok,3,0,,accept,accept,,,accept
+707579871,W08,6868447-010,present,1,R9:ok R10:ok,2,0,,accept,accept,,R23:ok,accept
+707618510,W08,6868447-007,present,1,R9:ok R10:ok,2,0,,accept,accept,,R23:ok,accept
+707725070,W08,6868447-009,present,1,R9:error R22:error,0,2,extra:1 border:1,rework,rework,,R23:ok,rework
+707812442,W07,6868447-011,present,1,R10:ok R22:ok,2,0,,accept,accept,,R23:ok,accept
+707979762,W08,6863578-127,present,1,R9:ok R22:ok,2,0,,accept,accept,,R23:ok,accept
+708005448,W08,6863578-106,present,1,R10:ok R22:ok,2,0,,accept,accept,,R23:ok,accept
+708265956,W08,6863578-109,present,1,R9:ok R22:ok,2,0,,accept,accept,,R23:ok,accept
+708324278,W08,6863578-124,present,1,R10:ok R22:ok,2,0,,accept,accept,,R23:ok,accept
+708441166,W07,6868447-020,present,1,R10:ok R22:ok,2,0,,accept,accept,,R23:ok,accept
+708789372,W08,6863578-127,present,1,R9:ok R10:ok,2,0,,accept,accept,,R23:ok,accept
+709008392,W07,6868447-015,present,1,R10:ok R22:ok,2,0,,accept,accept,,R23:ok,accept
+709018641,W07,6863578-112,present,1,R9:ok R10:ok R22:ok,3,0,,accept,accept,,,accept
+709053647,W07,6868447-012,present,1,R10:ok R22:ok,2,0,,accept,accept,,R23:ok,accept
+709174970,W07,6868447-016,present,1,R10:ok R22:ok,2,0,,accept,accept,,R23:ok,accept
+709242227,W07,6868447-020,present,1,R9:ok R10:ok,2,0,,accept,accept,,R23:ok,accept
+709524175,W08,6863578-127,present,1,R9:ok R10:ok,2,0,,accept,accept,,R23:ok,accept
+709627865,W08,6863578-130,present,1,R9:ok R22:ok,2,0,,accept,accept,,R23:ok,accept
+709677080,W09,6868447-025,present,1,R9:ok R10:ok R22:ok,3,0,,accept,accept,,,accept
+725931862,W07,6868447-018,present,1,R10:ok R22:ok,2,0,,accept,accept,,R23:ok,accept
+726011586,W07,6863578-100,present,1,R9:ok R10:ok,2,0,,accept,accept,,R23:error(missed),manual
+726142328,W07,6863578-103,present,7,R9:ok R10:ok,2,0,,accept,accept,,R23:ok,accept
+726229411,W08,6868447-007,present,1,R9:ok R22:ok,2,0,,accept,accept,,R23:ok,accept
+726952772,W07,6868447-012,present,1,R10:ok R22:ok,2,0,,accept,accept,,R23:ok,accept
+727110727,W07,6868447-018,present,2,R10:ok R22:ok,2,0,,accept,accept,,R23:ok,accept
+727596962,W08,6863578-119,present,1,R10:ok R22:ok,2,0,,accept,accept,,R23:ok,accept
+727818525,W07,6868447-015,present,1,R9:ok R10:ok,2,0,,accept,accept,,R23:ok,accept
+727904443,W07,6863578-110,present,1,R9:ok R10:ok,2,0,,accept,accept,,R23:ok,accept
+728050353,W07,6863578-117,present,1,R10:ok R22:ok,2,0,,accept,accept,,R23:ok,accept
+728160826,W14,6868447-027,present,1,R10:ok R22:error,1,1,border:1,manual,manual,,R23:ok,manual
+744273501,P04,6863867-003,present,1,R9:ok R10:ok R22:ok,3,0,,accept,accept,,,accept
+744304909,P01,6863867-001,present,1,R9:ok R22:ok,2,0,,accept,accept,,R23:ok,accept
+744449917,W08,6868447-006,present,1,R9:ok R22:ok,2,0,,accept,accept,,R23:ok,accept
+744847879,P02,6863867-006,none,0,R9:ok R10:ok R22:ok,3,0,,accept,accept,,,accept
+744907547,P04,6863867-003,none,0,R9:ok R10:ok,2,0,,accept,accept,,R23:error(missed),manual
+744911449,W07,6868447-017,none,0,R9:ok R10:ok,2,0,,accept,accept,,R23:error(missed),manual
+744914617,W08,6863578-109,none,0,R10:ok R22:ok,2,0,,accept,accept,,R23:error(missed),manual
+744947471,W09,6868447-025,present,1,R10:ok R22:ok,2,0,,accept,accept,,R23:ok,accept
+745018334,W07,6868447-013,none,0,R10:ok R22:ok,2,0,,accept,accept,,R23:error(missed),manual
+745022350,W08,6868447-008,none,0,R10:ok R22:ok,2,0,,accept,accept,,R23:error(missed),manual
+745022852,W07,6863578-100,none,0,R9:ok R22:ok,2,0,,accept,accept,,R23:error(missed),manual
+745034296,W08,6863578-130,none,0,R9:ok R22:ok,2,0,,accept,accept,,R23:error(missed)(extra),manual
+745079277,W07,6868447-016,none,0,R9:ok R22:ok,2,0,,accept,accept,,R23:error(missed),manual
+745088530,W08,6868447-004,none,0,R10:ok R22:ok,2,0,,accept,accept,,R23:error(missed),manual
+745088939,W08,6868447-007,none,0,R9:ok R10:ok R22:ok,3,0,,accept,accept,,,accept
+745113619,W09,6868447-024,none,0,R10:ok R22:ok,2,0,,accept,accept,,R23:error(missed),manual
+745129662,W07,6868447-018,none,0,R9:ok R22:ok,2,0,,accept,accept,,R23:error(missed),manual
+745200115,W08,6863578-115,none,0,R10:ok R22:ok,2,0,,accept,accept,,R23:error(missed),manual
+745207420,W08,6863578-106,none,0,R9:ok R10:ok,2,0,,accept,accept,,R23:error(missed),manual
+758234691,W02,6863867-004,none,0,R9:ok R22:ok,2,0,,accept,accept,,R23:error(missed),manual
+758239194,W06,6863867-010,none,0,R10:ok R22:ok,2,0,,accept,accept,,R23:error(missed),manual
+758239394,W07,6863578-110,none,0,R10:ok R22:ok,2,0,,accept,accept,,R23:error(missed),manual
+758277717,W08,6868447-001,none,0,R9:ok R22:ok,2,0,,accept,accept,,R23:error(missed),manual
+758327459,W08,6868447-001,none,0,R9:ok R10:ok,2,0,,accept,accept,,R23:error(missed),manual
+758336080,W08,6863578-124,none,0,R9:ok R22:ok,2,0,,accept,accept,,R23:error(missed),manual
+758358400,W07,6868447-013,none,0,R10:ok R22:ok,2,0,,accept,accept,,R23:error(missed),manual
+758373632,W08,6863578-101,none,0,R10:ok R22:ok,2,0,,accept,accept,,R23:error(missed),manual
+758392545,W07,6868447-014,none,0,R9:ok R10:ok,2,0,,accept,accept,,R23:error(missed),manual
+758404383,W07,6868447-019,none,0,R9:ok R10:ok R22:ok,3,0,,accept,accept,,,accept
+758412331,W07,6868447-011,none,0,R9:ok R10:ok R22:ok,3,0,,accept,accept,,,accept
+758415684,W08,6863578-109,none,0,R9:ok R10:not_loaded R22:ok,2,0,,manual,manual,,,manual
+758806801,W08,6863578-104,present,1,R9:ok R22:ok,2,0,,accept,accept,,R23:ok,accept
+759073486,W08,6868447-004,present,1,R9:ok R10:ok R22:ok,3,0,,accept,accept,,,accept
+759689017,W07,6868447-012,none,0,R9:ok R10:error R22:ok,2,1,missed:1,manual,manual,"в bbox/manual_review.csv: моль, похожая на осу: при переразметке ответ ""нет бабочек"", по правилу моль = бабочка",,manual
+761107813,W08,6868447-002,present,1,R9:ok R10:ok,2,0,,accept,accept,,R23:ok,accept
+761828886,W08,6868447-008,none,0,R9:ok R22:ok,2,0,,accept,accept,"в bbox/manual_review.csv: моль (пальцекрылка, похожа на травинку): все ответили ""нет бабочек"", по правилу моль = бабочка",R23:error(missed),manual
+761884777,W09,6868447-024,present,1,R9:ok R22:ok,2,0,,accept,accept,,R23:ok,accept
+762258433,W07,6868447-013,present,1,R9:ok R10:ok,2,0,,accept,accept,,R23:ok,accept
+9228775,W06,6863867-010,present,2,R9:ok R10:ok R22:ok,3,0,,accept,accept,,,accept
