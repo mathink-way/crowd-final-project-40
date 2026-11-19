@@ -1,0 +1,9 @@
+# Модели (Colab, GPU T4): evaluation/models_eval.ipynb, contest/exam_inference.ipynb, evaluation/rerun_qwen_failed.py.
+# Посылка в Контест сделана на transformers 5.23.0 и torch 2.14.1+cu130 (contest/contest_run_config.json).
+transformers==5.23.0
+torch>=2.4
+accelerate>=1.0
+pillow>=10.0
+requests>=2.31
+tqdm>=4.66
+pandas>=2.0

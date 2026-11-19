@@ -114,11 +114,6 @@
   "default_overlap_for_new_tasks": 1
  },
  "priority": 0,
- "owner": {
-  "id": "ef84035b0235fd2485234386f3d2708c",
-  "myself": true,
-  "company_id": "151"
- },
  "type": "REGULAR",
  "status": "CLOSED",
  "last_close_reason": "COMPLETED",

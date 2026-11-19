@@ -2,14 +2,14 @@
 
 Без флагов скрипт ничего не меняет: только GET и печать текущего mixer_config.
 С --apply: проверить, что токен принадлежит владельцу пула, сохранить настройки
-до и после (pool_main_before_p1.json / pool_main_after_p1.json в текущей папке),
+до и после (pool_main_before.json / pool_main_after.json в текущей папке),
 закрыть пул для изменения (если открыт), PUT с новым значением, открыть обратно.
 
 Токен: переменная окружения YANDEX_TASKS_TOKEN или строка YANDEX_TASKS_TOKEN=... в .env
 в корне репозитория. Токен никуда не печатается.
 
-  python bbox/p1.py            # dry-run
-  python bbox/p1.py --apply    # выполнено 17.11 в 10:04 UTC
+  python bbox/set_min_golden_0.py            # dry-run
+  python bbox/set_min_golden_0.py --apply    # выполнено 17.11 в 10:04 UTC
 """
 import copy
 import json
@@ -69,7 +69,7 @@ if "--apply" not in sys.argv:
     sys.exit(0)
 
 assert req["id"] == pool["owner"]["id"] and pool["owner"]["myself"] and pool["project_id"] == PROJECT
-json.dump(pool, open("pool_main_before_p1.json", "w"), ensure_ascii=False, indent=1)
+json.dump(pool, open("pool_main_before.json", "w"), ensure_ascii=False, indent=1)
 was_open = pool["status"] == "OPEN"
 if was_open:
     call("POST", f"/pools/{PID}/close-for-update")
@@ -91,5 +91,5 @@ if was_open:
         if get(f"/pools/{PID}")["status"] == "OPEN":
             break
 after = get(f"/pools/{PID}")
-json.dump(after, open("pool_main_after_p1.json", "w"), ensure_ascii=False, indent=1)
+json.dump(after, open("pool_main_after.json", "w"), ensure_ascii=False, indent=1)
 print("after: status", after["status"], "mixer", after["mixer_config"])

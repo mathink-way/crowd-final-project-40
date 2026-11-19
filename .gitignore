@@ -9,3 +9,4 @@ __pycache__/
 data/exam/images/
 data/exam/thumbs/
 data/exam/gallery.html
+.ipynb_checkpoints/
