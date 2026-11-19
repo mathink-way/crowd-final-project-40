@@ -1,0 +1,26 @@
+{
+ "model_id": "Qwen/Qwen3-VL-2B-Instruct",
+ "dtype": "torch.float16",
+ "prompt": "Find every adult butterfly and moth in this image. Ignore caterpillars, pupae and other insects. Return ONLY a JSON array of boxes in the format [[x1,y1,x2,y2], ...]. Coordinates are integers from 0 to 1000 relative to the full image width and height, origin at top left. Return [] if there are none.",
+ "retry_settings": [
+  {
+   "max_new_tokens": 256,
+   "do_sample": false
+  },
+  {
+   "max_new_tokens": 1024,
+   "do_sample": false
+  },
+  {
+   "max_new_tokens": 1024,
+   "do_sample": false,
+   "no_repeat_ngram_size": 20
+  }
+ ],
+ "nms_iou": 0.8,
+ "transformers": "5.23.0",
+ "torch": "2.14.1+cu130",
+ "python": "3.13.16",
+ "gpu": "Tesla T4",
+ "reruns": []
+}
