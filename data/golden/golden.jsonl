@@ -1,0 +1,400 @@
+{"photo_id": 2319345, "boxes": [{"left": 0.502608, "top": 0.291952, "width": 0.192004, "height": 0.205294}, {"left": 0.277712, "top": 0.236705, "width": 0.394197, "height": 0.37545}, {"left": 0.439296, "top": 0.54441, "width": 0.212829, "height": 0.19891}], "source": "team_fix", "answer": "team", "log_ref": "2319345:spotcheck"}
+{"photo_id": 9228775, "boxes": [{"left": 0.063807, "top": 0.020531, "width": 0.475704, "height": 0.836913}, {"left": 0.494839, "top": 0.076688, "width": 0.446727, "height": 0.778945}], "source": "crowd_accepted", "answer": "6863867-010", "log_ref": null}
+{"photo_id": 13846742, "boxes": [{"left": 0.385045, "top": 0.149895, "width": 0.419287, "height": 0.345912}, {"left": 0.181691, "top": 0.399895, "width": 0.647799, "height": 0.353774}], "source": "crowd_accepted", "answer": "6863867-002", "log_ref": null}
+{"photo_id": 18488575, "boxes": [{"left": 0.259259, "top": 0.073099, "width": 0.625731, "height": 0.425439}, {"left": 0.206628, "top": 0.399123, "width": 0.48538, "height": 0.421053}], "source": "crowd_accepted", "answer": "6863867-006", "log_ref": null}
+{"photo_id": 22370345, "boxes": [{"left": 0.488542, "top": 0.335882, "width": 0.174235, "height": 0.347478}, {"left": 0.300368, "top": 0.401275, "width": 0.19282, "height": 0.326963}], "source": "crowd_accepted", "answer": "6868447-003", "log_ref": null}
+{"photo_id": 22631844, "boxes": [{"left": 0.321023, "top": 0.351018, "width": 0.322799, "height": 0.212154}, {"left": 0.455015, "top": 0.526629, "width": 0.11166, "height": 0.181701}], "source": "crowd_accepted", "answer": "6863578-089", "log_ref": null}
+{"photo_id": 47871795, "boxes": [{"left": 0.11569, "top": 0.01398, "width": 0.508982, "height": 0.692156}, {"left": 0.32157, "top": 0.305716, "width": 0.512795, "height": 0.666415}], "source": "crowd_accepted", "answer": "6863578-076", "log_ref": null}
+{"photo_id": 71253001, "boxes": [{"left": 0.081952, "top": 0.178866, "width": 0.567743, "height": 0.664602}, {"left": 0.536043, "top": 0.106938, "width": 0.123993, "height": 0.281554}], "source": "team_fix", "answer": "team", "log_ref": "71253001:manual"}
+{"photo_id": 72920852, "boxes": [{"left": 0.370016, "top": 0.3736, "width": 0.143577, "height": 0.248483}, {"left": 0.480103, "top": 0.382318, "width": 0.136614, "height": 0.260592}], "source": "crowd_accepted", "answer": "6863578-004", "log_ref": null}
+{"photo_id": 86458483, "boxes": [{"left": 0.018151, "top": 0.169079, "width": 0.720233, "height": 0.418106}, {"left": 0.30492, "top": 0.546616, "width": 0.584884, "height": 0.234541}], "source": "crowd_accepted", "answer": "6863578-086", "log_ref": null}
+{"photo_id": 112872112, "boxes": [{"left": 0.185952, "top": 0.20136, "width": 0.347161, "height": 0.635447}, {"left": 0.503422, "top": 0.097821, "width": 0.303005, "height": 0.666915}], "source": "crowd_accepted", "answer": "6863578-097", "log_ref": null}
+{"photo_id": 116203672, "boxes": [{"left": 0.462393, "top": 0.280066, "width": 0.386659, "height": 0.34638}, {"left": 0.484144, "top": 0.575755, "width": 0.244101, "height": 0.199194}], "source": "team_fix", "answer": "team", "log_ref": "116203672:spotcheck"}
+{"photo_id": 119457821, "boxes": [{"left": 0.355131, "top": 0.197903, "width": 0.402317, "height": 0.348389}, {"left": 0.088184, "top": 0.375197, "width": 0.404847, "height": 0.303756}], "source": "crowd_accepted", "answer": "6868447-005", "log_ref": null}
+{"photo_id": 135845194, "boxes": [{"left": 0.222297, "top": 0.03561, "width": 0.509258, "height": 0.442663}, {"left": 0.377171, "top": 0.494127, "width": 0.485374, "height": 0.404788}], "source": "team_fix", "answer": "team", "log_ref": "135845194:spotcheck"}
+{"photo_id": 153549711, "boxes": [{"left": 0.364651, "top": 0.42845, "width": 0.17577, "height": 0.351043}, {"left": 0.424645, "top": 0.314195, "width": 0.283127, "height": 0.470266}], "source": "crowd_rework+team_check", "answer": "6868999-016", "log_ref": "153549711:rework_check"}
+{"photo_id": 156266846, "boxes": [{"left": 0.470083, "top": 0.344615, "width": 0.346995, "height": 0.319611}, {"left": 0.18575, "top": 0.284275, "width": 0.340329, "height": 0.347611}], "source": "team_fix", "answer": "team", "log_ref": "156266846:manual"}
+{"photo_id": 187379137, "boxes": [{"left": 0.430239, "top": 0.167739, "width": 0.320072, "height": 0.340206}, {"left": 0.216431, "top": 0.470353, "width": 0.336716, "height": 0.253745}], "source": "crowd_rework+team_check", "answer": "6868999-006", "log_ref": "187379137:rework_check"}
+{"photo_id": 230316766, "boxes": [{"left": 0.111125, "top": 0.152162, "width": 0.221236, "height": 0.443595}, {"left": 0.252527, "top": 0.124755, "width": 0.305806, "height": 0.468972}, {"left": 0.289082, "top": 0.476524, "width": 0.221887, "height": 0.372004}], "source": "crowd_accepted", "answer": "6863578-091", "log_ref": null}
+{"photo_id": 247810961, "boxes": [{"left": 0.013948, "top": 0.004805, "width": 0.590796, "height": 0.810043}, {"left": 0.459545, "top": 0.249386, "width": 0.476032, "height": 0.710819}], "source": "crowd_accepted", "answer": "6863578-094", "log_ref": null}
+{"photo_id": 251467722, "boxes": [{"left": 0.120972, "top": 0.427287, "width": 0.426588, "height": 0.48904}, {"left": 0.447086, "top": 0.085961, "width": 0.365834, "height": 0.583303}], "source": "crowd_accepted", "answer": "6863578-019", "log_ref": null}
+{"photo_id": 253578529, "boxes": [{"left": 0.039555, "top": 0.792304, "width": 0.038122, "height": 0.027064}, {"left": 0.077678, "top": 0.732762, "width": 0.047653, "height": 0.023005}, {"left": 0.044321, "top": 0.642098, "width": 0.041696, "height": 0.028417}, {"left": 0.081252, "top": 0.375515, "width": 0.032166, "height": 0.032477}, {"left": 0.091973, "top": 0.413405, "width": 0.034548, "height": 0.027064}, {"left": 0.121756, "top": 0.034507, "width": 0.039313, "height": 0.032477}, {"left": 0.268289, "top": 0.014209, "width": 0.040505, "height": 0.029771}, {"left": 0.264715, "top": 0.387694, "width": 0.0274, "height": 0.028417}, {"left": 0.181322, "top": 0.767946, "width": 0.036931, "height": 0.03383}, {"left": 0.265906, "top": 0.747648, "width": 0.029783, "height": 0.028417}, {"left": 0.22421, "top": 0.58391, "width": 0.040505, "height": 0.032477}, {"left": 0.261141, "top": 0.61774, "width": 0.039313, "height": 0.027064}, {"left": 0.410055, "top": 0.318681, "width": 0.03574, "height": 0.036537}, {"left": 0.369551, "top": 0.043979, "width": 0.034548, "height": 0.027064}, {"left": 0.49583, "top": 0.029094, "width": 0.04527, "height": 0.029771}, {"left": 0.692398, "top": 0.075103, "width": 0.032166, "height": 0.028417}, {"left": 0.737668, "top": 0.133291, "width": 0.03574, "height": 0.031124}, {"left": 0.83893, "top": 0.218543, "width": 0.042887, "height": 0.03383}, {"left": 0.810338, "top": 0.406639, "width": 0.053609, "height": 0.029771}, {"left": 0.699546, "top": 0.28485, "width": 0.028592, "height": 0.028417}, {"left": 0.42316, "top": 0.905973, "width": 0.051227, "height": 0.028417}, {"left": 0.903261, "top": 0.750354, "width": 0.046461, "height": 0.031124}, {"left": 0.73052, "top": 0.625859, "width": 0.042888, "height": 0.027064}, {"left": 0.958062, "top": 0.612327, "width": 0.041696, "height": 0.027064}, {"left": 0.946149, "top": 0.562258, "width": 0.052418, "height": 0.023005}, {"left": 0.773408, "top": 0.027741, "width": 0.028592, "height": 0.018945}, {"left": 0.780555, "top": 0.076456, "width": 0.025018, "height": 0.016239}, {"left": 0.852035, "top": 0.062924, "width": 0.03574, "height": 0.018945}, {"left": 0.643554, "top": 0.405286, "width": 0.042887, "height": 0.035183}, {"left": 0.674528, "top": 0.512189, "width": 0.038122, "height": 0.021651}, {"left": 0.456517, "top": 0.686753, "width": 0.040505, "height": 0.018945}, {"left": 0.516083, "top": 0.697579, "width": 0.03574, "height": 0.021651}, {"left": 0.324281, "top": 0.547373, "width": 0.034548, "height": 0.018945}, {"left": 0.547057, "top": 0.348451, "width": 0.022635, "height": 0.018945}, {"left": 0.506552, "top": 0.405286, "width": 0.025018, "height": 0.028417}, {"left": 0.593518, "top": 0.494598, "width": 0.034548, "height": 0.041949}, {"left": 0.629258, "top": 0.505423, "width": 0.021444, "height": 0.029771}, {"left": 0.575649, "top": 0.038566, "width": 0.03574, "height": 0.027064}, {"left": 0.537526, "top": 0.064277, "width": 0.026209, "height": 0.021651}, {"left": 0.706694, "top": 0.43641, "width": 0.026209, "height": 0.029771}, {"left": 0.981888, "top": 0.138704, "width": 0.01787, "height": 0.020298}, {"left": 0.964018, "top": 0.299736, "width": 0.035982, "height": 0.029771}, {"left": 0.944957, "top": 0.3268, "width": 0.023826, "height": 0.028417}], "source": "team_fix", "answer": "team", "log_ref": "253578529:rework_check"}
+{"photo_id": 417706775, "boxes": [{"left": 0.612022, "top": 0.523339, "width": 0.175355, "height": 0.205364}, {"left": 0.335839, "top": 0.386341, "width": 0.089137, "height": 0.122354}, {"left": 0.193328, "top": 0.352511, "width": 0.16223, "height": 0.153255}, {"left": 0.216723, "top": 0.422295, "width": 0.10144, "height": 0.227922}], "source": "team_fix", "answer": "team", "log_ref": "417706775:rework_check"}
+{"photo_id": 533274338, "boxes": [{"left": 0.270231, "top": 0.399285, "width": 0.194882, "height": 0.149}, {"left": 0.465336, "top": 0.579154, "width": 0.144395, "height": 0.160135}], "source": "team_fix", "answer": "team", "log_ref": "533274338:manual"}
+{"photo_id": 552934449, "boxes": [], "source": "crowd_accepted", "answer": "6863867-005", "log_ref": null}
+{"photo_id": 552934718, "boxes": [], "source": "crowd_accepted", "answer": "6863867-010", "log_ref": null}
+{"photo_id": 552954385, "boxes": [], "source": "crowd_accepted", "answer": "6863578-053", "log_ref": null}
+{"photo_id": 552973945, "boxes": [], "source": "crowd_accepted", "answer": "6863578-034", "log_ref": null}
+{"photo_id": 552982704, "boxes": [], "source": "crowd_accepted", "answer": "6863578-006", "log_ref": null}
+{"photo_id": 553248971, "boxes": [], "source": "crowd_accepted", "answer": "6863578-016", "log_ref": null}
+{"photo_id": 553389810, "boxes": [], "source": "crowd_accepted", "answer": "6863578-003", "log_ref": null}
+{"photo_id": 553427341, "boxes": [], "source": "crowd_accepted", "answer": "6863578-028", "log_ref": null}
+{"photo_id": 553448405, "boxes": [], "source": "crowd_accepted", "answer": "6868447-027", "log_ref": null}
+{"photo_id": 553462774, "boxes": [], "source": "crowd_accepted", "answer": "6863578-051", "log_ref": null}
+{"photo_id": 553474179, "boxes": [], "source": "crowd_accepted", "answer": "6863578-104", "log_ref": "553474179:spotcheck"}
+{"photo_id": 553489618, "boxes": [], "source": "crowd_accepted", "answer": "6863578-082", "log_ref": null}
+{"photo_id": 553558703, "boxes": [], "source": "crowd_accepted", "answer": "6863578-112", "log_ref": null}
+{"photo_id": 553558755, "boxes": [], "source": "crowd_accepted", "answer": "6868447-005", "log_ref": "553558755:spotcheck"}
+{"photo_id": 553590215, "boxes": [], "source": "crowd_accepted", "answer": "6868447-025", "log_ref": "553590215:spotcheck"}
+{"photo_id": 553608000, "boxes": [], "source": "crowd_accepted", "answer": "6863578-060", "log_ref": null}
+{"photo_id": 553700025, "boxes": [], "source": "crowd_accepted", "answer": "6863578-124", "log_ref": null}
+{"photo_id": 553707837, "boxes": [], "source": "crowd_accepted", "answer": "6863578-022", "log_ref": null}
+{"photo_id": 553708104, "boxes": [], "source": "crowd_accepted", "answer": "6863578-071", "log_ref": null}
+{"photo_id": 553761850, "boxes": [], "source": "crowd_accepted", "answer": "6863578-077", "log_ref": null}
+{"photo_id": 553787661, "boxes": [], "source": "crowd_accepted", "answer": "6863578-073", "log_ref": null}
+{"photo_id": 553799877, "boxes": [], "source": "crowd_accepted", "answer": "6863578-091", "log_ref": null}
+{"photo_id": 553836916, "boxes": [], "source": "crowd_accepted", "answer": "6863578-083", "log_ref": null}
+{"photo_id": 553837615, "boxes": [], "source": "crowd_accepted", "answer": "6863578-043", "log_ref": null}
+{"photo_id": 553887224, "boxes": [], "source": "crowd_accepted", "answer": "6863578-048", "log_ref": null}
+{"photo_id": 553900397, "boxes": [], "source": "crowd_accepted", "answer": "6863578-061", "log_ref": "553900397:spotcheck"}
+{"photo_id": 553975971, "boxes": [], "source": "crowd_accepted", "answer": "6863578-028", "log_ref": null}
+{"photo_id": 553988842, "boxes": [], "source": "crowd_accepted", "answer": "6863578-020", "log_ref": null}
+{"photo_id": 553992514, "boxes": [], "source": "crowd_accepted", "answer": "6863578-003", "log_ref": null}
+{"photo_id": 554020111, "boxes": [], "source": "crowd_accepted", "answer": "6863578-098", "log_ref": null}
+{"photo_id": 554023301, "boxes": [], "source": "crowd_accepted", "answer": "6863578-084", "log_ref": null}
+{"photo_id": 554029613, "boxes": [], "source": "crowd_accepted", "answer": "6863578-067", "log_ref": null}
+{"photo_id": 554051517, "boxes": [], "source": "crowd_accepted", "answer": "6863578-115", "log_ref": null}
+{"photo_id": 554072229, "boxes": [], "source": "crowd_accepted", "answer": "6868447-017", "log_ref": null}
+{"photo_id": 554180393, "boxes": [], "source": "crowd_accepted", "answer": "6863578-083", "log_ref": null}
+{"photo_id": 641929457, "boxes": [{"left": 0.145249, "top": 0.580826, "width": 0.104755, "height": 0.15647}, {"left": 0.420851, "top": 0.327407, "width": 0.050518, "height": 0.139452}, {"left": 0.41045, "top": 0.304684, "width": 0.081424, "height": 0.12965}, {"left": 0.492765, "top": 0.282408, "width": 0.062999, "height": 0.139897}, {"left": 0.53214, "top": 0.38165, "width": 0.060362, "height": 0.11556}, {"left": 0.421434, "top": 0.507469, "width": 0.088266, "height": 0.131725}, {"left": 0.470042, "top": 0.546956, "width": 0.069657, "height": 0.114345}, {"left": 0.528552, "top": 0.598804, "width": 0.092221, "height": 0.137663}, {"left": 0.397137, "top": 0.601653, "width": 0.037851, "height": 0.097843}, {"left": 0.350149, "top": 0.643139, "width": 0.092409, "height": 0.105671}, {"left": 0.366529, "top": 0.699888, "width": 0.052535, "height": 0.13747}], "source": "crowd_accepted", "answer": "6863578-122", "log_ref": null}
+{"photo_id": 667490055, "boxes": [{"left": 0.109783, "top": 0.205011, "width": 0.680991, "height": 0.677957}, {"left": 0.290433, "top": 0.000677, "width": 0.498311, "height": 0.621123}], "source": "team_fix", "answer": "team", "log_ref": "667490055:rework_check"}
+{"photo_id": 686536599, "boxes": [{"left": 0.101874, "top": 0.218942, "width": 0.84337, "height": 0.721506}], "source": "team_fix", "answer": "team", "log_ref": "686536599:spotcheck"}
+{"photo_id": 686642398, "boxes": [{"left": 0.122966, "top": 0.159329, "width": 0.654249, "height": 0.696541}], "source": "crowd_accepted", "answer": "6863867-002", "log_ref": null}
+{"photo_id": 686643206, "boxes": [{"left": 0.188604, "top": 0.182944, "width": 0.657637, "height": 0.758076}], "source": "crowd_accepted", "answer": "6863867-001", "log_ref": null}
+{"photo_id": 686720626, "boxes": [{"left": 0.527075, "top": 0.135323, "width": 0.400376, "height": 0.658769}], "source": "crowd_accepted", "answer": "6863578-057", "log_ref": null}
+{"photo_id": 686845503, "boxes": [{"left": 0.338083, "top": 0.095692, "width": 0.466622, "height": 0.487764}], "source": "crowd_accepted", "answer": "6863867-003", "log_ref": null}
+{"photo_id": 686856496, "boxes": [{"left": 0.175728, "top": 0.307365, "width": 0.146635, "height": 0.097559}, {"left": 0.397257, "top": 0.313869, "width": 0.125349, "height": 0.107611}], "source": "team_fix", "answer": "team", "log_ref": "686856496:review2"}
+{"photo_id": 686918889, "boxes": [{"left": 0.544835, "top": 0.10758, "width": 0.402573, "height": 0.495397}], "source": "crowd_accepted", "answer": "6863867-005", "log_ref": "686918889:spotcheck"}
+{"photo_id": 686950147, "boxes": [{"left": 0.413818, "top": 0.292305, "width": 0.24091, "height": 0.269045}], "source": "crowd_accepted", "answer": "6863867-002", "log_ref": null}
+{"photo_id": 686962860, "boxes": [], "source": "crowd_rework+team_check", "answer": "6868999-008", "log_ref": "686962860:rework_check"}
+{"photo_id": 686965579, "boxes": [{"left": 0.356646, "top": 0.382914, "width": 0.257374, "height": 0.246724}], "source": "crowd_accepted", "answer": "6863578-080", "log_ref": null}
+{"photo_id": 687002841, "boxes": [{"left": 0.468729, "top": 0.289696, "width": 0.436933, "height": 0.305693}], "source": "team_fix", "answer": "team", "log_ref": "687002841:review2"}
+{"photo_id": 687035048, "boxes": [{"left": 0.331161, "top": 0.170986, "width": 0.413412, "height": 0.37722}], "source": "crowd_accepted", "answer": "6868447-024", "log_ref": null}
+{"photo_id": 687042851, "boxes": [{"left": 0.45098, "top": 0.391151, "width": 0.224736, "height": 0.284565}], "source": "crowd_accepted", "answer": "6863867-001", "log_ref": null}
+{"photo_id": 687043817, "boxes": [{"left": 0.224405, "top": 0.390647, "width": 0.417739, "height": 0.210691}], "source": "crowd_accepted", "answer": "6863867-010", "log_ref": null}
+{"photo_id": 687074776, "boxes": [{"left": 0.273071, "top": 0.329837, "width": 0.371976, "height": 0.572406}], "source": "crowd_accepted", "answer": "6863578-052", "log_ref": null}
+{"photo_id": 687117935, "boxes": [{"left": 0.40686, "top": 0.468758, "width": 0.211145, "height": 0.179439}], "source": "team_fix", "answer": "team", "log_ref": "687117935:manual"}
+{"photo_id": 687145519, "boxes": [{"left": 0.398933, "top": 0.135838, "width": 0.46447, "height": 0.583692}], "source": "team_fix", "answer": "team", "log_ref": "687145519:manual"}
+{"photo_id": 687152440, "boxes": [{"left": 0.345106, "top": 0.359447, "width": 0.306795, "height": 0.318083}], "source": "team_fix", "answer": "team", "log_ref": "687152440:review2"}
+{"photo_id": 687153985, "boxes": [{"left": 0.371876, "top": 0.111724, "width": 0.257075, "height": 0.67433}], "source": "crowd_rework+team_check", "answer": "6868999-003", "log_ref": "687153985:rework_check"}
+{"photo_id": 687230700, "boxes": [{"left": 0.077276, "top": 0.143771, "width": 0.847973, "height": 0.649658}], "source": "crowd_accepted", "answer": "6863578-096", "log_ref": null}
+{"photo_id": 687245880, "boxes": [{"left": 0.711378, "top": 0.29967, "width": 0.125446, "height": 0.05418}], "source": "crowd_accepted", "answer": "6863578-028", "log_ref": null}
+{"photo_id": 687268196, "boxes": [{"left": 0.063989, "top": 0, "width": 0.454739, "height": 0.477953}, {"left": 0.38551, "top": 0.42825, "width": 0.575083, "height": 0.527591}], "source": "team_fix", "answer": "team", "log_ref": "687268196:manual"}
+{"photo_id": 687304404, "boxes": [{"left": 0.228294, "top": 0.162651, "width": 0.605176, "height": 0.418897}, {"left": 0.160169, "top": 0.275629, "width": 0.4453, "height": 0.482513}], "source": "team_fix", "answer": "team", "log_ref": "687304404:manual"}
+{"photo_id": 687307110, "boxes": [{"left": 0.200784, "top": 0.213027, "width": 0.599399, "height": 0.572567}], "source": "crowd_accepted", "answer": "6868447-020", "log_ref": null}
+{"photo_id": 687347709, "boxes": [{"left": 0.182682, "top": 0.180383, "width": 0.503908, "height": 0.445057}], "source": "crowd_accepted", "answer": "6863578-065", "log_ref": null}
+{"photo_id": 687360974, "boxes": [{"left": 0.199507, "top": 0.262233, "width": 0.491046, "height": 0.304357}], "source": "team_fix", "answer": "team", "log_ref": "687360974:review2"}
+{"photo_id": 687379062, "boxes": [{"left": 0.324877, "top": 0.208404, "width": 0.328226, "height": 0.29064}, {"left": 0.265935, "top": 0.43117, "width": 0.29471, "height": 0.249742}], "source": "crowd_rework+team_check", "answer": "6868999-001", "log_ref": "687379062:rework_check"}
+{"photo_id": 687525683, "boxes": [{"left": 0.160978, "top": 0.116628, "width": 0.572891, "height": 0.606897}], "source": "crowd_rework+team_check", "answer": "6868999-008", "log_ref": "687525683:rework_check"}
+{"photo_id": 687525687, "boxes": [{"left": 0.338488, "top": 0.248889, "width": 0.255025, "height": 0.432797}], "source": "crowd_accepted", "answer": "6863578-112", "log_ref": null}
+{"photo_id": 687558188, "boxes": [{"left": 0.248489, "top": 0.329844, "width": 0.385572, "height": 0.244863}], "source": "crowd_accepted", "answer": "6868447-001", "log_ref": null}
+{"photo_id": 687569473, "boxes": [{"left": 0.268545, "top": 0.277438, "width": 0.319965, "height": 0.449299}], "source": "crowd_accepted", "answer": "6863578-122", "log_ref": null}
+{"photo_id": 687603461, "boxes": [{"left": 0.138953, "top": 0.228199, "width": 0.536194, "height": 0.259923}], "source": "crowd_accepted", "answer": "6863578-062", "log_ref": null}
+{"photo_id": 687605723, "boxes": [{"left": 0.304595, "top": 0.306396, "width": 0.320196, "height": 0.247108}], "source": "crowd_accepted", "answer": "6863578-052", "log_ref": null}
+{"photo_id": 687663038, "boxes": [{"left": 0.363496, "top": 0.24546, "width": 0.244493, "height": 0.318439}], "source": "team_fix", "answer": "team", "log_ref": "687663038:manual"}
+{"photo_id": 687691301, "boxes": [{"left": 0.412645, "top": 0.376356, "width": 0.120999, "height": 0.226906}], "source": "crowd_accepted", "answer": "6863578-037", "log_ref": null}
+{"photo_id": 687691322, "boxes": [{"left": 0.354309, "top": 0.348467, "width": 0.290101, "height": 0.277261}], "source": "team_fix", "answer": "team", "log_ref": "687691322:manual"}
+{"photo_id": 687691334, "boxes": [{"left": 0.321605, "top": 0.357196, "width": 0.366204, "height": 0.385777}], "source": "crowd_accepted", "answer": "6863578-007", "log_ref": null}
+{"photo_id": 687696841, "boxes": [{"left": 0.263927, "top": 0.15641, "width": 0.491366, "height": 0.734893}], "source": "crowd_accepted", "answer": "6863578-031", "log_ref": null}
+{"photo_id": 687705307, "boxes": [{"left": 0.447036, "top": 0.44781, "width": 0.093501, "height": 0.115355}], "source": "team_fix", "answer": "team", "log_ref": "687705307:manual"}
+{"photo_id": 687705513, "boxes": [{"left": 0.404206, "top": 0.40003, "width": 0.213749, "height": 0.133759}], "source": "team_fix", "answer": "team", "log_ref": "687705513:spotcheck"}
+{"photo_id": 687744813, "boxes": [{"left": 0.374391, "top": 0.210861, "width": 0.398441, "height": 0.424744}], "source": "crowd_accepted", "answer": "6863578-011", "log_ref": null}
+{"photo_id": 687745244, "boxes": [{"left": 0.243985, "top": 0.307433, "width": 0.480613, "height": 0.440153}], "source": "team_fix", "answer": "team", "log_ref": "687745244:review2"}
+{"photo_id": 687764899, "boxes": [{"left": 0.412371, "top": 0.390901, "width": 0.181969, "height": 0.195811}], "source": "crowd_accepted", "answer": "6863578-001", "log_ref": null}
+{"photo_id": 687781725, "boxes": [{"left": 0.156578, "top": 0.346755, "width": 0.539013, "height": 0.469987}], "source": "crowd_accepted", "answer": "6863578-098", "log_ref": null}
+{"photo_id": 687793746, "boxes": [{"left": 0.104271, "top": 0.157716, "width": 0.650203, "height": 0.755902}], "source": "crowd_accepted", "answer": "6863578-087", "log_ref": null}
+{"photo_id": 687802069, "boxes": [{"left": 0.310177, "top": 0.481235, "width": 0.402737, "height": 0.235297}], "source": "crowd_rework+team_check", "answer": "6868999-007", "log_ref": "687802069:rework_check"}
+{"photo_id": 696910374, "boxes": [{"left": 0.258537, "top": 0.00308, "width": 0.741463, "height": 0.99692}], "source": "crowd_accepted", "answer": "6868447-003", "log_ref": "696910374:spotcheck"}
+{"photo_id": 696969430, "boxes": [{"left": 0.045545, "top": 0.025799, "width": 0.914969, "height": 0.784096}], "source": "team_fix", "answer": "team", "log_ref": "696969430:rework_check"}
+{"photo_id": 696987853, "boxes": [{"left": 0.27141, "top": 0.352724, "width": 0.074418, "height": 0.164765}], "source": "team_fix", "answer": "team", "log_ref": "696987853:manual"}
+{"photo_id": 697058281, "boxes": [{"left": 0.217957, "top": 0.125465, "width": 0.674165, "height": 0.525441}], "source": "crowd_accepted", "answer": "6863578-040", "log_ref": null}
+{"photo_id": 697069214, "boxes": [{"left": 0.182721, "top": 0.413132, "width": 0.289684, "height": 0.176392}, {"left": 0.411218, "top": 0.36258, "width": 0.31263, "height": 0.187685}], "source": "crowd_accepted", "answer": "6863578-101", "log_ref": null}
+{"photo_id": 697169471, "boxes": [{"left": 0.279752, "top": 0.420356, "width": 0.183762, "height": 0.131284}], "source": "crowd_accepted", "answer": "6863578-056", "log_ref": null}
+{"photo_id": 697171852, "boxes": [{"left": 0.39908, "top": 0.206897, "width": 0.274023, "height": 0.332261}], "source": "crowd_accepted", "answer": "6863578-060", "log_ref": null}
+{"photo_id": 697201881, "boxes": [{"left": 0.35085, "top": 0.424329, "width": 0.28108, "height": 0.146276}], "source": "crowd_accepted", "answer": "6863578-119", "log_ref": null}
+{"photo_id": 697241503, "boxes": [{"left": 0.369358, "top": 0.184755, "width": 0.273176, "height": 0.167961}], "source": "team_fix", "answer": "team", "log_ref": "697241503:manual"}
+{"photo_id": 697258125, "boxes": [{"left": 0.263754, "top": 0.218723, "width": 0.427933, "height": 0.594024}], "source": "team_fix", "answer": "team", "log_ref": "697258125:manual"}
+{"photo_id": 697260331, "boxes": [{"left": 0.273311, "top": 0.360323, "width": 0.443411, "height": 0.308275}, {"left": 0.073344, "top": 0.67663, "width": 0.118283, "height": 0.085287}], "source": "team_fix", "answer": "team", "log_ref": "697260331:spotcheck"}
+{"photo_id": 697261121, "boxes": [{"left": 0.477099, "top": 0.408991, "width": 0.096665, "height": 0.149777}], "source": "team_fix", "answer": "team", "log_ref": "697261121:manual"}
+{"photo_id": 697270098, "boxes": [{"left": 0.381663, "top": 0.45439, "width": 0.274003, "height": 0.091009}], "source": "crowd_accepted", "answer": "6863578-119", "log_ref": null}
+{"photo_id": 697302799, "boxes": [{"left": 0.344443, "top": 0.494593, "width": 0.270284, "height": 0.151994}], "source": "team_fix", "answer": "team", "log_ref": "697302799:manual"}
+{"photo_id": 697390046, "boxes": [{"left": 0.352502, "top": 0.178795, "width": 0.238466, "height": 0.522829}], "source": "crowd_accepted", "answer": "6863578-059", "log_ref": null}
+{"photo_id": 697390830, "boxes": [{"left": 0.361209, "top": 0.356403, "width": 0.294119, "height": 0.343459}], "source": "crowd_accepted", "answer": "6863578-049", "log_ref": null}
+{"photo_id": 697455814, "boxes": [{"left": 0.201073, "top": 0.13977, "width": 0.609349, "height": 0.635096}], "source": "crowd_accepted", "answer": "6863578-117", "log_ref": null}
+{"photo_id": 697470959, "boxes": [{"left": 0.149944, "top": 0.223566, "width": 0.340142, "height": 0.26759}], "source": "crowd_accepted", "answer": "6863578-036", "log_ref": null}
+{"photo_id": 697478342, "boxes": [{"left": 0.155454, "top": 0.238418, "width": 0.647724, "height": 0.725173}], "source": "crowd_accepted", "answer": "6863578-048", "log_ref": null}
+{"photo_id": 697489683, "boxes": [{"left": 0.324971, "top": 0.465144, "width": 0.269335, "height": 0.273039}], "source": "crowd_accepted", "answer": "6868447-010", "log_ref": null}
+{"photo_id": 697536507, "boxes": [{"left": 0.30813, "top": 0.310637, "width": 0.332289, "height": 0.433459}], "source": "team_fix", "answer": "team", "log_ref": "697536507:spotcheck"}
+{"photo_id": 697673000, "boxes": [{"left": 0.330136, "top": 0.349885, "width": 0.294998, "height": 0.242759}], "source": "crowd_rework+team_check", "answer": "6868999-010", "log_ref": "697673000:rework_check"}
+{"photo_id": 697721586, "boxes": [{"left": 0.435541, "top": 0.540018, "width": 0.281864, "height": 0.161715}], "source": "crowd_accepted", "answer": "6863578-011", "log_ref": null}
+{"photo_id": 697824675, "boxes": [{"left": 0.292387, "top": 0.473978, "width": 0.259597, "height": 0.124749}], "source": "crowd_accepted", "answer": "6868447-019", "log_ref": null}
+{"photo_id": 697893928, "boxes": [{"left": 0.168815, "top": 0.177778, "width": 0.742413, "height": 0.730902}], "source": "team_fix", "answer": "team", "log_ref": "697893928:rework_check"}
+{"photo_id": 697931105, "boxes": [{"left": 0.052005, "top": 0.073257, "width": 0.825032, "height": 0.743295}], "source": "crowd_rework+team_check", "answer": "6868999-003", "log_ref": "697931105:rework_check"}
+{"photo_id": 697938776, "boxes": [{"left": 0.245211, "top": 0.132107, "width": 0.41318, "height": 0.50636}, {"left": 0.176552, "top": 0.365057, "width": 0.736858, "height": 0.496552}], "source": "crowd_accepted", "answer": "6863578-103", "log_ref": null}
+{"photo_id": 697960246, "boxes": [{"left": 0.22455, "top": 0.210946, "width": 0.608013, "height": 0.653051}], "source": "crowd_accepted", "answer": "6863578-103", "log_ref": null}
+{"photo_id": 697993723, "boxes": [{"left": 0.441023, "top": 0.407321, "width": 0.110897, "height": 0.091683}], "source": "team_fix", "answer": "team", "log_ref": "697993723:review2"}
+{"photo_id": 698034639, "boxes": [{"left": 0.233764, "top": 0.190976, "width": 0.493758, "height": 0.59381}, {"left": 0.410333, "top": 0, "width": 0.204058, "height": 0.380942}], "source": "crowd_accepted", "answer": "6863578-005", "log_ref": null}
+{"photo_id": 698037687, "boxes": [{"left": 0.201142, "top": 0.185287, "width": 0.796391, "height": 0.703755}], "source": "crowd_accepted", "answer": "6863578-064", "log_ref": null}
+{"photo_id": 698083380, "boxes": [{"left": 0.432821, "top": 0.291344, "width": 0.094073, "height": 0.082793}], "source": "crowd_accepted", "answer": "6863578-079", "log_ref": null}
+{"photo_id": 698087130, "boxes": [{"left": 0.431151, "top": 0.378969, "width": 0.135769, "height": 0.049888}], "source": "team_fix", "answer": "team", "log_ref": "698087130:manual"}
+{"photo_id": 698109197, "boxes": [{"left": 0.327028, "top": 0.554122, "width": 0.338118, "height": 0.105936}], "source": "crowd_accepted", "answer": "6868447-011", "log_ref": null}
+{"photo_id": 698112103, "boxes": [{"left": 0.199882, "top": 0.354888, "width": 0.511893, "height": 0.36429}], "source": "crowd_accepted", "answer": "6863578-084", "log_ref": null}
+{"photo_id": 698117368, "boxes": [{"left": 0.383702, "top": 0.214378, "width": 0.358535, "height": 0.243237}], "source": "team_fix", "answer": "team", "log_ref": "698117368:review2"}
+{"photo_id": 698328900, "boxes": [{"left": 0.299752, "top": 0.450337, "width": 0.382147, "height": 0.365784}], "source": "crowd_accepted", "answer": "6868447-010", "log_ref": null}
+{"photo_id": 698347931, "boxes": [{"left": 0.258675, "top": 0.386394, "width": 0.382196, "height": 0.259685}], "source": "crowd_accepted", "answer": "6868447-015", "log_ref": null}
+{"photo_id": 698416953, "boxes": [{"left": 0.200831, "top": 0.16826, "width": 0.571995, "height": 0.810412}], "source": "crowd_accepted", "answer": "6863578-104", "log_ref": "698416953:spotcheck"}
+{"photo_id": 698448309, "boxes": [{"left": 0.328128, "top": 0.396528, "width": 0.320769, "height": 0.157339}], "source": "team_fix", "answer": "team", "log_ref": "698448309:rework_check"}
+{"photo_id": 698481931, "boxes": [{"left": 0.06967, "top": 0, "width": 0.93033, "height": 0.731349}, {"left": 0.167118, "top": 0.517961, "width": 0.822339, "height": 0.482039}], "source": "team_fix", "answer": "team", "log_ref": "698481931:review2"}
+{"photo_id": 698533478, "boxes": [{"left": 0.338611, "top": 0.147936, "width": 0.497863, "height": 0.304412}], "source": "crowd_accepted", "answer": "6863578-051", "log_ref": null}
+{"photo_id": 705011854, "boxes": [{"left": 0.340026, "top": 0.418084, "width": 0.264828, "height": 0.112797}], "source": "crowd_rework+team_check", "answer": "6868999-010", "log_ref": "705011854:rework_check"}
+{"photo_id": 705135894, "boxes": [{"left": 0.297598, "top": 0.15203, "width": 0.450339, "height": 0.709383}], "source": "crowd_accepted", "answer": "6863578-007", "log_ref": "705135894:spotcheck"}
+{"photo_id": 705165214, "boxes": [{"left": 0.271493, "top": 0.279438, "width": 0.374695, "height": 0.430509}], "source": "team_fix", "answer": "team", "log_ref": "705165214:rework_check"}
+{"photo_id": 705187570, "boxes": [{"left": 0.356097, "top": 0.499037, "width": 0.107554, "height": 0.09069}], "source": "crowd_accepted", "answer": "6868447-016", "log_ref": null}
+{"photo_id": 705281489, "boxes": [{"left": 0.247149, "top": 0.122319, "width": 0.406002, "height": 0.578888}], "source": "crowd_accepted", "answer": "6863578-057", "log_ref": null}
+{"photo_id": 705302365, "boxes": [{"left": 0.115814, "top": 0.054881, "width": 0.76329, "height": 0.828145}], "source": "crowd_rework+team_check", "answer": "6868999-001", "log_ref": "705302365:rework_check"}
+{"photo_id": 705303017, "boxes": [{"left": 0.321593, "top": 0.311304, "width": 0.131899, "height": 0.11525}], "source": "crowd_accepted", "answer": "6868447-027", "log_ref": "705303017:spotcheck"}
+{"photo_id": 705331682, "boxes": [{"left": 0.420882, "top": 0.466915, "width": 0.135317, "height": 0.132569}], "source": "team_fix", "answer": "team", "log_ref": "705331682:spotcheck"}
+{"photo_id": 705406301, "boxes": [{"left": 0.263055, "top": 0.310605, "width": 0.171898, "height": 0.253542}], "source": "team_fix", "answer": "team", "log_ref": "705406301:spotcheck"}
+{"photo_id": 705447938, "boxes": [{"left": 0.342762, "top": 0.360527, "width": 0.443933, "height": 0.342086}], "source": "crowd_accepted", "answer": "6863578-092", "log_ref": null}
+{"photo_id": 705493741, "boxes": [{"left": 0.403682, "top": 0.361686, "width": 0.193669, "height": 0.289349}], "source": "crowd_accepted", "answer": "6863578-063", "log_ref": null}
+{"photo_id": 705520264, "boxes": [{"left": 0.456114, "top": 0.360471, "width": 0.173652, "height": 0.177272}], "source": "team_fix", "answer": "team", "log_ref": "705520264:manual"}
+{"photo_id": 705523635, "boxes": [{"left": 0.425913, "top": 0.313464, "width": 0.327237, "height": 0.143805}], "source": "crowd_accepted", "answer": "6863578-014", "log_ref": null}
+{"photo_id": 705637799, "boxes": [{"left": 0.091393, "top": 0.082623, "width": 0.773084, "height": 0.765798}], "source": "crowd_accepted", "answer": "6863578-079", "log_ref": "705637799:spotcheck"}
+{"photo_id": 705770758, "boxes": [{"left": 0.388868, "top": 0.088604, "width": 0.467545, "height": 0.668416}], "source": "crowd_accepted", "answer": "6868447-006", "log_ref": null}
+{"photo_id": 705783915, "boxes": [{"left": 0.063024, "top": 0.184673, "width": 0.198608, "height": 0.528822}, {"left": 0.167844, "top": 0.361244, "width": 0.169325, "height": 0.440461}, {"left": 0.266297, "top": 0.318292, "width": 0.215496, "height": 0.302626}, {"left": 0.236504, "top": 0.18498, "width": 0.109745, "height": 0.360119}, {"left": 0.348133, "top": 0.124135, "width": 0.141455, "height": 0.248354}, {"left": 0.565475, "top": 0.161338, "width": 0.235526, "height": 0.341653}, {"left": 0.48705, "top": 0.344869, "width": 0.156936, "height": 0.402411}, {"left": 0.631709, "top": 0.403957, "width": 0.296359, "height": 0.269838}, {"left": 0.4139, "top": 0.449066, "width": 0.128402, "height": 0.424198}], "source": "team_fix", "answer": "team", "log_ref": "705783915:spotcheck"}
+{"photo_id": 705798326, "boxes": [{"left": 0.051771, "top": 0.053939, "width": 0.789049, "height": 0.860533}], "source": "team_fix", "answer": "team", "log_ref": "705798326:spotcheck"}
+{"photo_id": 705864417, "boxes": [{"left": 0.34874, "top": 0.361677, "width": 0.304978, "height": 0.142113}], "source": "crowd_accepted", "answer": "6863578-092", "log_ref": null}
+{"photo_id": 705866921, "boxes": [{"left": 0.296519, "top": 0.306392, "width": 0.362082, "height": 0.125018}], "source": "crowd_rework+team_check", "answer": "6868999-015", "log_ref": "705866921:rework_check"}
+{"photo_id": 705969775, "boxes": [{"left": 0.023256, "top": 0.163497, "width": 0.880367, "height": 0.746092}], "source": "crowd_accepted", "answer": "6863578-094", "log_ref": null}
+{"photo_id": 706110896, "boxes": [{"left": 0.275181, "top": 0.454435, "width": 0.345074, "height": 0.285835}], "source": "crowd_accepted", "answer": "6863578-054", "log_ref": null}
+{"photo_id": 706173181, "boxes": [{"left": 0.246359, "top": 0.320811, "width": 0.515066, "height": 0.230681}], "source": "crowd_accepted", "answer": "6863578-033", "log_ref": null}
+{"photo_id": 706262509, "boxes": [{"left": 0.25524, "top": 0.43875, "width": 0.218942, "height": 0.120955}], "source": "crowd_accepted", "answer": "6863578-053", "log_ref": null}
+{"photo_id": 706314492, "boxes": [{"left": 0.52848, "top": 0.382043, "width": 0.207501, "height": 0.188018}], "source": "crowd_accepted", "answer": "6863578-017", "log_ref": null}
+{"photo_id": 706316305, "boxes": [{"left": 0.261886, "top": 0.475502, "width": 0.407153, "height": 0.294376}], "source": "crowd_accepted", "answer": "6863578-089", "log_ref": null}
+{"photo_id": 706345332, "boxes": [{"left": 0.285577, "top": 0.530805, "width": 0.165404, "height": 0.082623}], "source": "crowd_accepted", "answer": "6868447-002", "log_ref": null}
+{"photo_id": 706361929, "boxes": [{"left": 0.326301, "top": 0.185211, "width": 0.142471, "height": 0.301939}], "source": "crowd_rework+team_check", "answer": "6868999-013", "log_ref": "706361929:rework_check"}
+{"photo_id": 706609067, "boxes": [{"left": 0.275158, "top": 0.291801, "width": 0.170932, "height": 0.381303}], "source": "crowd_accepted", "answer": "6868447-019", "log_ref": null}
+{"photo_id": 706634475, "boxes": [{"left": 0.2926, "top": 0.265751, "width": 0.425323, "height": 0.372538}], "source": "crowd_accepted", "answer": "6863578-098", "log_ref": null}
+{"photo_id": 706684519, "boxes": [{"left": 0.326009, "top": 0.346053, "width": 0.358892, "height": 0.263756}], "source": "team_fix", "answer": "team", "log_ref": "706684519:manual"}
+{"photo_id": 706752832, "boxes": [{"left": 0.315777, "top": 0.203696, "width": 0.311444, "height": 0.191855}], "source": "team_fix", "answer": "team", "log_ref": "706752832:manual"}
+{"photo_id": 706783311, "boxes": [{"left": 0.286418, "top": 0.112797, "width": 0.439229, "height": 0.761686}], "source": "crowd_rework+team_check", "answer": "6868999-010", "log_ref": "706783311:rework_check"}
+{"photo_id": 706788363, "boxes": [{"left": 0.238315, "top": 0.256241, "width": 0.302206, "height": 0.562653}], "source": "crowd_accepted", "answer": "6868447-004", "log_ref": null}
+{"photo_id": 706789431, "boxes": [{"left": 0.366838, "top": 0.447879, "width": 0.204981, "height": 0.197013}], "source": "crowd_accepted", "answer": "6863578-017", "log_ref": "706789431:spotcheck"}
+{"photo_id": 706790608, "boxes": [{"left": 0.068269, "top": 0.187243, "width": 0.903753, "height": 0.766714}], "source": "team_fix", "answer": "team", "log_ref": "706790608:manual"}
+{"photo_id": 706793947, "boxes": [{"left": 0.073164, "top": 0.236033, "width": 0.72274, "height": 0.488136}], "source": "crowd_accepted", "answer": "6863578-034", "log_ref": null}
+{"photo_id": 706829272, "boxes": [{"left": 0.403458, "top": 0.417861, "width": 0.139062, "height": 0.102651}], "source": "crowd_rework+team_check", "answer": "6868999-002", "log_ref": "706829272:rework_check"}
+{"photo_id": 706837829, "boxes": [{"left": 0.282437, "top": 0.372922, "width": 0.220755, "height": 0.132453}], "source": "crowd_accepted", "answer": "6868447-009", "log_ref": null}
+{"photo_id": 706991786, "boxes": [{"left": 0.212516, "top": 0.284904, "width": 0.671877, "height": 0.431571}], "source": "crowd_accepted", "answer": "6863578-122", "log_ref": null}
+{"photo_id": 707039923, "boxes": [{"left": 0.17359, "top": 0.050471, "width": 0.597117, "height": 0.943189}], "source": "crowd_accepted", "answer": "6863578-034", "log_ref": null}
+{"photo_id": 707048947, "boxes": [{"left": 0.160046, "top": 0.315693, "width": 0.683495, "height": 0.360357}], "source": "crowd_accepted", "answer": "6863578-097", "log_ref": null}
+{"photo_id": 707115197, "boxes": [{"left": 0.360429, "top": 0.369198, "width": 0.218769, "height": 0.192162}], "source": "crowd_rework+team_check", "answer": "6868999-006", "log_ref": "707115197:rework_check"}
+{"photo_id": 707175837, "boxes": [{"left": 0.405266, "top": 0.367531, "width": 0.244574, "height": 0.265954}], "source": "crowd_accepted", "answer": "6863578-095", "log_ref": null}
+{"photo_id": 707179564, "boxes": [{"left": 0.287714, "top": 0.352337, "width": 0.483883, "height": 0.351877}], "source": "crowd_accepted", "answer": "6863578-100", "log_ref": null}
+{"photo_id": 707208974, "boxes": [{"left": 0.429662, "top": 0.39047, "width": 0.127138, "height": 0.197843}], "source": "crowd_accepted", "answer": "6868447-006", "log_ref": null}
+{"photo_id": 707258914, "boxes": [{"left": 0.003269, "top": 0.004138, "width": 0.769962, "height": 0.625287}], "source": "crowd_rework+team_check", "answer": "6868999-001", "log_ref": "707258914:rework_check"}
+{"photo_id": 707286250, "boxes": [{"left": 0.321681, "top": 0.306354, "width": 0.292539, "height": 0.493334}], "source": "crowd_accepted", "answer": "6863578-090", "log_ref": null}
+{"photo_id": 707317132, "boxes": [{"left": 0.353697, "top": 0.406256, "width": 0.546375, "height": 0.284507}], "source": "crowd_accepted", "answer": "6863578-049", "log_ref": null}
+{"photo_id": 707352450, "boxes": [{"left": 0.320642, "top": 0.390033, "width": 0.081623, "height": 0.026956}], "source": "team_fix", "answer": "team", "log_ref": "707352450:manual"}
+{"photo_id": 707384153, "boxes": [{"left": 0.374335, "top": 0.407938, "width": 0.227046, "height": 0.209477}], "source": "crowd_accepted", "answer": "6863578-042", "log_ref": "707384153:spotcheck"}
+{"photo_id": 707399305, "boxes": [{"left": 0.329057, "top": 0.482384, "width": 0.295829, "height": 0.241962}], "source": "crowd_accepted", "answer": "6863578-050", "log_ref": null}
+{"photo_id": 707401119, "boxes": [{"left": 0.214961, "top": 0.082705, "width": 0.562025, "height": 0.809883}], "source": "crowd_accepted", "answer": "6863578-080", "log_ref": null}
+{"photo_id": 707415462, "boxes": [{"left": 0.140587, "top": 0.297625, "width": 0.519847, "height": 0.388659}], "source": "crowd_accepted", "answer": "6868447-014", "log_ref": null}
+{"photo_id": 707420474, "boxes": [{"left": 0.334744, "top": 0.321556, "width": 0.14001, "height": 0.120644}], "source": "crowd_accepted", "answer": "6863578-039", "log_ref": null}
+{"photo_id": 707421219, "boxes": [{"left": 0.685486, "top": 0.769423, "width": 0.089189, "height": 0.103295}, {"left": 0.244738, "top": 0.121881, "width": 0.114665, "height": 0.118434}], "source": "crowd_accepted", "answer": "6863578-106", "log_ref": null}
+{"photo_id": 707428431, "boxes": [{"left": 0.09645, "top": 0.004904, "width": 0.866411, "height": 0.747893}], "source": "crowd_accepted", "answer": "6863578-068", "log_ref": null}
+{"photo_id": 707566761, "boxes": [{"left": 0.463519, "top": 0.397889, "width": 0.086745, "height": 0.221874}], "source": "crowd_accepted", "answer": "6863578-047", "log_ref": null}
+{"photo_id": 707579871, "boxes": [{"left": 0.37504, "top": 0.344308, "width": 0.37504, "height": 0.235099}], "source": "crowd_accepted", "answer": "6868447-010", "log_ref": null}
+{"photo_id": 707587742, "boxes": [{"left": 0.399765, "top": 0.450628, "width": 0.2441, "height": 0.409185}], "source": "crowd_accepted", "answer": "6863578-055", "log_ref": null}
+{"photo_id": 707618510, "boxes": [{"left": 0.186713, "top": 0.093248, "width": 0.596851, "height": 0.786168}], "source": "crowd_accepted", "answer": "6868447-007", "log_ref": null}
+{"photo_id": 707641918, "boxes": [{"left": 0.356137, "top": 0.297929, "width": 0.294364, "height": 0.418218}], "source": "crowd_accepted", "answer": "6863578-093", "log_ref": null}
+{"photo_id": 707651268, "boxes": [{"left": 0.456537, "top": 0.399347, "width": 0.264982, "height": 0.073659}], "source": "crowd_accepted", "answer": "6863578-056", "log_ref": null}
+{"photo_id": 707697616, "boxes": [{"left": 0.514943, "top": 0.253027, "width": 0.294253, "height": 0.456092}, {"left": 0.651954, "top": 0.639234, "width": 0.228046, "height": 0.294253}], "source": "crowd_accepted", "answer": "6863578-059", "log_ref": null}
+{"photo_id": 707709412, "boxes": [{"left": 0.188902, "top": 0.153226, "width": 0.764631, "height": 0.510472}], "source": "crowd_accepted", "answer": "6863578-005", "log_ref": "707709412:auto_degenerate"}
+{"photo_id": 707717852, "boxes": [{"left": 0.124296, "top": 0.156735, "width": 0.615931, "height": 0.526723}], "source": "crowd_accepted", "answer": "6863578-041", "log_ref": null}
+{"photo_id": 707725070, "boxes": [{"left": 0.195883, "top": 0.271428, "width": 0.286713, "height": 0.231943}], "source": "team_fix", "answer": "team", "log_ref": "707725070:review2"}
+{"photo_id": 707812442, "boxes": [{"left": 0.100008, "top": 0.466207, "width": 0.827044, "height": 0.338442}], "source": "crowd_accepted", "answer": "6868447-011", "log_ref": null}
+{"photo_id": 707849012, "boxes": [{"left": 0.124002, "top": 0.262761, "width": 0.722498, "height": 0.420622}], "source": "crowd_accepted", "answer": "6863578-042", "log_ref": null}
+{"photo_id": 707872126, "boxes": [{"left": 0.250852, "top": 0.449942, "width": 0.177606, "height": 0.24899}, {"left": 0.462964, "top": 0.574437, "width": 0.183695, "height": 0.155619}, {"left": 0.63854, "top": 0.527075, "width": 0.173546, "height": 0.21516}, {"left": 0.817161, "top": 0.455355, "width": 0.116712, "height": 0.10555}, {"left": 0.55126, "top": 0.366043, "width": 0.111638, "height": 0.142087}, {"left": 0.404101, "top": 0.287557, "width": 0.079161, "height": 0.159679}, {"left": 0.557349, "top": 0.295676, "width": 0.193844, "height": 0.184036}, {"left": 0.351326, "top": 0.420171, "width": 0.121787, "height": 0.156972}, {"left": 0.437592, "top": 0.433703, "width": 0.108593, "height": 0.188096}], "source": "team_fix", "answer": "team", "log_ref": "707872126:rework_check"}
+{"photo_id": 707941243, "boxes": [{"left": 0.240215, "top": 0.2634, "width": 0.435386, "height": 0.497808}], "source": "crowd_accepted", "answer": "6863578-001", "log_ref": null}
+{"photo_id": 707970888, "boxes": [{"left": 0.182649, "top": 0.245601, "width": 0.300263, "height": 0.160619}], "source": "crowd_accepted", "answer": "6863578-081", "log_ref": null}
+{"photo_id": 707979762, "boxes": [{"left": 0.408736, "top": 0.393635, "width": 0.241073, "height": 0.173165}], "source": "crowd_accepted", "answer": "6863578-127", "log_ref": "707979762:spotcheck"}
+{"photo_id": 708005448, "boxes": [{"left": 0.161774, "top": 0.070922, "width": 0.674596, "height": 0.474416}], "source": "crowd_accepted", "answer": "6863578-106", "log_ref": null}
+{"photo_id": 708022412, "boxes": [{"left": 0.600346, "top": 0.281502, "width": 0.079053, "height": 0.035072}], "source": "crowd_rework+team_check", "answer": "6868999-005", "log_ref": "708022412:rework_check"}
+{"photo_id": 708054685, "boxes": [{"left": 0.374094, "top": 0.285176, "width": 0.278108, "height": 0.179157}], "source": "crowd_accepted", "answer": "6863578-040", "log_ref": null}
+{"photo_id": 708134010, "boxes": [{"left": 0.286033, "top": 0.124366, "width": 0.340554, "height": 0.50755}], "source": "crowd_accepted", "answer": "6863578-001", "log_ref": null}
+{"photo_id": 708265956, "boxes": [{"left": 0.199079, "top": 0.273628, "width": 0.636079, "height": 0.503091}], "source": "crowd_accepted", "answer": "6863578-109", "log_ref": null}
+{"photo_id": 708324278, "boxes": [{"left": 0.314156, "top": 0.172904, "width": 0.411571, "height": 0.594177}], "source": "crowd_accepted", "answer": "6863578-124", "log_ref": null}
+{"photo_id": 708389151, "boxes": [{"left": 0.2511, "top": 0.554037, "width": 0.213014, "height": 0.129932}], "source": "crowd_accepted", "answer": "6863578-092", "log_ref": null}
+{"photo_id": 708441166, "boxes": [{"left": 0.394952, "top": 0.466318, "width": 0.118346, "height": 0.073271}], "source": "crowd_accepted", "answer": "6868447-020", "log_ref": null}
+{"photo_id": 708449659, "boxes": [{"left": 0.287297, "top": 0.460863, "width": 0.381377, "height": 0.118394}], "source": "crowd_accepted", "answer": "6863578-087", "log_ref": null}
+{"photo_id": 708493042, "boxes": [{"left": 0.304767, "top": 0.212611, "width": 0.382667, "height": 0.601053}], "source": "team_fix", "answer": "team", "log_ref": "708493042:rework_check"}
+{"photo_id": 708518815, "boxes": [{"left": 0.169958, "top": 0.387562, "width": 0.675434, "height": 0.259863}], "source": "crowd_accepted", "answer": "6863578-096", "log_ref": null}
+{"photo_id": 708592295, "boxes": [{"left": 0.436642, "top": 0.409195, "width": 0.124623, "height": 0.136092}], "source": "crowd_accepted", "answer": "6863578-059", "log_ref": null}
+{"photo_id": 708789372, "boxes": [{"left": 0.306629, "top": 0.144532, "width": 0.539209, "height": 0.720899}], "source": "crowd_accepted", "answer": "6863578-127", "log_ref": null}
+{"photo_id": 708930887, "boxes": [{"left": 0.186964, "top": 0.364682, "width": 0.217571, "height": 0.149645}], "source": "team_fix", "answer": "team", "log_ref": "708930887:rework_check"}
+{"photo_id": 708967079, "boxes": [{"left": 0.032883, "top": 0.135762, "width": 0.809717, "height": 0.815227}], "source": "crowd_accepted", "answer": "6863578-055", "log_ref": null}
+{"photo_id": 709008392, "boxes": [{"left": 0.25398, "top": 0.401379, "width": 0.520183, "height": 0.229272}], "source": "crowd_accepted", "answer": "6868447-015", "log_ref": null}
+{"photo_id": 709018641, "boxes": [{"left": 0.010526, "top": 0.272031, "width": 0.310331, "height": 0.154278}], "source": "crowd_accepted", "answer": "6863578-112", "log_ref": "709018641:spotcheck"}
+{"photo_id": 709053647, "boxes": [{"left": 0.299826, "top": 0.387047, "width": 0.271195, "height": 0.155504}], "source": "crowd_accepted", "answer": "6868447-012", "log_ref": null}
+{"photo_id": 709054797, "boxes": [{"left": 0.336301, "top": 0.370043, "width": 0.181401, "height": 0.059965}], "source": "team_fix", "answer": "team", "log_ref": "709054797:manual"}
+{"photo_id": 709174970, "boxes": [{"left": 0.04052, "top": 0.083831, "width": 0.785952, "height": 0.768199}], "source": "crowd_accepted", "answer": "6868447-016", "log_ref": null}
+{"photo_id": 709242227, "boxes": [{"left": 0.489444, "top": 0.387842, "width": 0.077214, "height": 0.149577}], "source": "crowd_accepted", "answer": "6868447-020", "log_ref": null}
+{"photo_id": 709380283, "boxes": [{"left": 0.224984, "top": 0.296422, "width": 0.384423, "height": 0.244886}], "source": "crowd_accepted", "answer": "6863578-010", "log_ref": null}
+{"photo_id": 709416744, "boxes": [{"left": 0.28281, "top": 0.186441, "width": 0.32047, "height": 0.208837}], "source": "team_fix", "answer": "team", "log_ref": "709416744:manual"}
+{"photo_id": 709487708, "boxes": [{"left": 0.074899, "top": 0.439337, "width": 0.240139, "height": 0.288948}], "source": "crowd_accepted", "answer": "6863578-083", "log_ref": null}
+{"photo_id": 709524175, "boxes": [{"left": 0.330783, "top": 0.143224, "width": 0.38487, "height": 0.587562}], "source": "crowd_accepted", "answer": "6863578-127", "log_ref": null}
+{"photo_id": 709627865, "boxes": [{"left": 0.290626, "top": 0.127418, "width": 0.334369, "height": 0.597041}], "source": "team_fix", "answer": "team", "log_ref": "709627865:spotcheck"}
+{"photo_id": 709677080, "boxes": [{"left": 0.312777, "top": 0.285231, "width": 0.404793, "height": 0.491795}], "source": "crowd_accepted", "answer": "6868447-025", "log_ref": null}
+{"photo_id": 709759537, "boxes": [{"left": 0.255065, "top": 0.240899, "width": 0.53769, "height": 0.474548}], "source": "crowd_accepted", "answer": "6863578-055", "log_ref": null}
+{"photo_id": 709809103, "boxes": [{"left": 0.413328, "top": 0.445483, "width": 0.194131, "height": 0.102082}], "source": "team_fix", "answer": "team", "log_ref": "709809103:manual"}
+{"photo_id": 725719472, "boxes": [{"left": 0.510038, "top": 0.291034, "width": 0.489962, "height": 0.446284}], "source": "crowd_accepted", "answer": "6863578-066", "log_ref": null}
+{"photo_id": 725808732, "boxes": [{"left": 0.322718, "top": 0.460815, "width": 0.173536, "height": 0.124133}], "source": "crowd_accepted", "answer": "6863578-054", "log_ref": null}
+{"photo_id": 725902161, "boxes": [{"left": 0.396761, "top": 0.233259, "width": 0.345238, "height": 0.193542}], "source": "crowd_accepted", "answer": "6863578-041", "log_ref": null}
+{"photo_id": 725929249, "boxes": [{"left": 0.10772, "top": 0.210917, "width": 0.746661, "height": 0.713134}], "source": "crowd_accepted", "answer": "6863578-036", "log_ref": null}
+{"photo_id": 725931862, "boxes": [{"left": 0.26922, "top": 0.147161, "width": 0.454233, "height": 0.687037}], "source": "team_fix", "answer": "team", "log_ref": "725931862:spotcheck"}
+{"photo_id": 725958444, "boxes": [{"left": 0.166628, "top": 0.319278, "width": 0.35527, "height": 0.240442}], "source": "crowd_accepted", "answer": "6863578-067", "log_ref": null}
+{"photo_id": 726002925, "boxes": [{"left": 0.469778, "top": 0.512783, "width": 0.064927, "height": 0.081778}], "source": "crowd_accepted", "answer": "6863578-063", "log_ref": null}
+{"photo_id": 726011586, "boxes": [{"left": 0.26875, "top": 0.422682, "width": 0.287856, "height": 0.332261}], "source": "crowd_accepted", "answer": "6863578-100", "log_ref": null}
+{"photo_id": 726142328, "boxes": [{"left": 0.28893, "top": 0.273001, "width": 0.123166, "height": 0.200255}, {"left": 0.412777, "top": 0.180026, "width": 0.125208, "height": 0.265645}, {"left": 0.41822, "top": 0.363423, "width": 0.093565, "height": 0.206897}, {"left": 0.47436, "top": 0.349374, "width": 0.062093, "height": 0.075351}, {"left": 0.529475, "top": 0.233868, "width": 0.138537, "height": 0.275673}, {"left": 0.461924, "top": 0.445043, "width": 0.19084, "height": 0.222282}, {"left": 0.639663, "top": 0.427995, "width": 0.201758, "height": 0.276049}], "source": "crowd_accepted", "answer": "6863578-103", "log_ref": null}
+{"photo_id": 726229411, "boxes": [{"left": 0.144133, "top": 0.148921, "width": 0.557632, "height": 0.737016}], "source": "crowd_accepted", "answer": "6868447-007", "log_ref": null}
+{"photo_id": 726497495, "boxes": [{"left": 0.082664, "top": 0.166478, "width": 0.868171, "height": 0.703795}], "source": "team_fix", "answer": "team", "log_ref": "726497495:manual"}
+{"photo_id": 726509649, "boxes": [{"left": 0.353735, "top": 0.335727, "width": 0.224273, "height": 0.157449}], "source": "crowd_accepted", "answer": "6863578-022", "log_ref": "726509649:spotcheck"}
+{"photo_id": 726677017, "boxes": [{"left": 0.565992, "top": 0.388523, "width": 0.21455, "height": 0.281089}], "source": "team_fix", "answer": "team", "log_ref": "726677017:manual"}
+{"photo_id": 726763634, "boxes": [{"left": 0.375833, "top": 0.511843, "width": 0.243964, "height": 0.149028}], "source": "crowd_accepted", "answer": "6863578-087", "log_ref": null}
+{"photo_id": 726856815, "boxes": [{"left": 0.373895, "top": 0.353719, "width": 0.125431, "height": 0.107441}], "source": "crowd_accepted", "answer": "6863578-061", "log_ref": null}
+{"photo_id": 726941268, "boxes": [{"left": 0.379412, "top": 0.247918, "width": 0.389454, "height": 0.276884}], "source": "crowd_accepted", "answer": "6863578-067", "log_ref": null}
+{"photo_id": 726952772, "boxes": [{"left": 0.083372, "top": 0.248582, "width": 0.786309, "height": 0.479387}], "source": "crowd_accepted", "answer": "6868447-012", "log_ref": "726952772:spotcheck"}
+{"photo_id": 727067809, "boxes": [{"left": 0.177884, "top": 0.362588, "width": 0.543772, "height": 0.360005}], "source": "crowd_accepted", "answer": "6863578-014", "log_ref": null}
+{"photo_id": 727069013, "boxes": [{"left": 0.309537, "top": 0.064959, "width": 0.263398, "height": 0.87199}], "source": "crowd_accepted", "answer": "6863578-017", "log_ref": null}
+{"photo_id": 727110727, "boxes": [{"left": 0.351018, "top": 0.324351, "width": 0.077072, "height": 0.052352}, {"left": 0.655153, "top": 0.713308, "width": 0.082401, "height": 0.04517}], "source": "crowd_accepted", "answer": "6868447-018", "log_ref": null}
+{"photo_id": 727345692, "boxes": [{"left": 0.328437, "top": 0.252314, "width": 0.349656, "height": 0.455915}], "source": "crowd_accepted", "answer": "6863578-031", "log_ref": null}
+{"photo_id": 727367825, "boxes": [{"left": 0.43748, "top": 0.2514, "width": 0.213289, "height": 0.141819}], "source": "crowd_accepted", "answer": "6863578-047", "log_ref": null}
+{"photo_id": 727376331, "boxes": [{"left": 0.106666, "top": 0.12917, "width": 0.784728, "height": 0.668503}], "source": "crowd_rework+team_check", "answer": "6868999-005", "log_ref": "727376331:rework_check"}
+{"photo_id": 727539880, "boxes": [{"left": 0.492222, "top": 0.497247, "width": 0.369423, "height": 0.306294}], "source": "crowd_accepted", "answer": "6863578-050", "log_ref": "727539880:spotcheck"}
+{"photo_id": 727596962, "boxes": [{"left": 0.21527, "top": 0.093248, "width": 0.566682, "height": 0.670918}], "source": "crowd_accepted", "answer": "6863578-119", "log_ref": null}
+{"photo_id": 727599396, "boxes": [{"left": 0.293328, "top": 0.364595, "width": 0.374393, "height": 0.324168}], "source": "crowd_accepted", "answer": "6863578-043", "log_ref": null}
+{"photo_id": 727818525, "boxes": [{"left": 0.102947, "top": 0.313563, "width": 0.837557, "height": 0.487356}], "source": "crowd_accepted", "answer": "6868447-015", "log_ref": null}
+{"photo_id": 727866350, "boxes": [{"left": 0.472078, "top": 0.515726, "width": 0.132897, "height": 0.179811}], "source": "crowd_accepted", "answer": "6863578-038", "log_ref": null}
+{"photo_id": 727904443, "boxes": [{"left": 0.104057, "top": 0.173027, "width": 0.766157, "height": 0.597701}], "source": "crowd_accepted", "answer": "6863578-110", "log_ref": null}
+{"photo_id": 727906492, "boxes": [{"left": 0.35775, "top": 0.333752, "width": 0.100439, "height": 0.110204}], "source": "crowd_accepted", "answer": "6863578-004", "log_ref": null}
+{"photo_id": 727954657, "boxes": [{"left": 0.159451, "top": 0.13679, "width": 0.094138, "height": 0.178005}, {"left": 0.115478, "top": 0.278366, "width": 0.091042, "height": 0.120878}, {"left": 0.168741, "top": 0.294925, "width": 0.169078, "height": 0.161447}, {"left": 0.233151, "top": 0.052341, "width": 0.198186, "height": 0.185457}, {"left": 0.456111, "top": 0.006805, "width": 0.201283, "height": 0.032289}, {"left": 0.564494, "top": 0.017568, "width": 0.12077, "height": 0.26825}, {"left": 0.534147, "top": 0.28499, "width": 0.126963, "height": 0.163103}, {"left": 0.377456, "top": 0.425738, "width": 0.115815, "height": 0.149856}, {"left": 0.325648, "top": 0.599368, "width": 0.134484, "height": 0.307518}, {"left": 0.739716, "top": 0.660871, "width": 0.105286, "height": 0.150211}, {"left": 0.828192, "top": 0.618292, "width": 0.160142, "height": 0.1715}, {"left": 0.851196, "top": 0.737751, "width": 0.148804, "height": 0.209349}], "source": "team_fix", "answer": "team", "log_ref": "727954657:rework_check"}
+{"photo_id": 727965157, "boxes": [{"left": 0.177466, "top": 0.219157, "width": 0.608281, "height": 0.568889}], "source": "team_fix", "answer": "team", "log_ref": "727965157:manual"}
+{"photo_id": 728026795, "boxes": [{"left": 0.198519, "top": 0.402525, "width": 0.522007, "height": 0.415524}, {"left": 0.505749, "top": 0.528896, "width": 0.486448, "height": 0.209904}], "source": "crowd_accepted", "answer": "6863578-089", "log_ref": null}
+{"photo_id": 728050353, "boxes": [{"left": 0.151994, "top": 0.359693, "width": 0.294181, "height": 0.263602}], "source": "crowd_accepted", "answer": "6863578-117", "log_ref": null}
+{"photo_id": 728160823, "boxes": [{"left": 0.370952, "top": 0.298836, "width": 0.264913, "height": 0.323429}], "source": "crowd_accepted", "answer": "6863578-011", "log_ref": null}
+{"photo_id": 728160826, "boxes": [{"left": 0.146265, "top": 0.467395, "width": 0.73259, "height": 0.317656}], "source": "team_fix", "answer": "team", "log_ref": "728160826:review2"}
+{"photo_id": 744273501, "boxes": [{"left": 0.428763, "top": 0.390979, "width": 0.124036, "height": 0.095475}], "source": "team_fix", "answer": "team", "log_ref": "744273501:spotcheck"}
+{"photo_id": 744304909, "boxes": [{"left": 0.254964, "top": 0.282051, "width": 0.537946, "height": 0.507793}], "source": "crowd_accepted", "answer": "6863867-001", "log_ref": null}
+{"photo_id": 744396615, "boxes": [{"left": 0.345237, "top": 0.475653, "width": 0.152234, "height": 0.178624}], "source": "team_fix", "answer": "team", "log_ref": "744396615:rework_check"}
+{"photo_id": 744449917, "boxes": [{"left": 0.419981, "top": 0.452648, "width": 0.146241, "height": 0.129067}], "source": "crowd_accepted", "answer": "6868447-006", "log_ref": "744449917:spotcheck"}
+{"photo_id": 744520346, "boxes": [{"left": 0.211719, "top": 0.33548, "width": 0.539998, "height": 0.260587}], "source": "team_fix", "answer": "team", "log_ref": "744520346:manual"}
+{"photo_id": 744751017, "boxes": [{"left": 0, "top": 0.006075, "width": 0.817845, "height": 0.955425}], "source": "crowd_accepted", "answer": "6863578-068", "log_ref": null}
+{"photo_id": 744847879, "boxes": [], "source": "crowd_accepted", "answer": "6863867-006", "log_ref": null}
+{"photo_id": 744907547, "boxes": [], "source": "crowd_accepted", "answer": "6863867-003", "log_ref": null}
+{"photo_id": 744911449, "boxes": [], "source": "crowd_accepted", "answer": "6868447-017", "log_ref": null}
+{"photo_id": 744912589, "boxes": [{"left": 0.161334, "top": 0.255996, "width": 0.678182, "height": 0.472682}], "source": "team_fix", "answer": "team", "log_ref": "744912589:manual"}
+{"photo_id": 744914617, "boxes": [], "source": "crowd_accepted", "answer": "6863578-109", "log_ref": null}
+{"photo_id": 744921938, "boxes": [], "source": "crowd_accepted", "answer": "6863578-064", "log_ref": null}
+{"photo_id": 744928026, "boxes": [], "source": "crowd_accepted", "answer": "6863578-086", "log_ref": null}
+{"photo_id": 744947471, "boxes": [{"left": 0.303204, "top": 0.28945, "width": 0.440392, "height": 0.426153}], "source": "crowd_accepted", "answer": "6868447-025", "log_ref": null}
+{"photo_id": 744956323, "boxes": [{"left": 0.105321, "top": 0.417687, "width": 0.822275, "height": 0.134125}], "source": "crowd_accepted", "answer": "6863578-081", "log_ref": null}
+{"photo_id": 744956401, "boxes": [], "source": "crowd_accepted", "answer": "6863578-090", "log_ref": null}
+{"photo_id": 744956475, "boxes": [{"left": 0.255685, "top": 0.387528, "width": 0.471552, "height": 0.333965}], "source": "crowd_accepted", "answer": "6863578-039", "log_ref": null}
+{"photo_id": 744956721, "boxes": [{"left": 0.365599, "top": 0.353547, "width": 0.318393, "height": 0.2742}], "source": "crowd_accepted", "answer": "6863578-010", "log_ref": null}
+{"photo_id": 744961304, "boxes": [{"left": 0.264261, "top": 0.129897, "width": 0.470103, "height": 0.818991}], "source": "team_fix", "answer": "team", "log_ref": "744961304:rework_check"}
+{"photo_id": 744964047, "boxes": [], "source": "crowd_accepted", "answer": "6863578-019", "log_ref": null}
+{"photo_id": 744975644, "boxes": [], "source": "crowd_accepted", "answer": "6863578-074", "log_ref": null}
+{"photo_id": 745010992, "boxes": [], "source": "crowd_accepted", "answer": "6863578-046", "log_ref": null}
+{"photo_id": 745017333, "boxes": [], "source": "crowd_accepted", "answer": "6863578-085", "log_ref": null}
+{"photo_id": 745018334, "boxes": [], "source": "crowd_accepted", "answer": "6868447-013", "log_ref": null}
+{"photo_id": 745022350, "boxes": [], "source": "crowd_accepted", "answer": "6868447-008", "log_ref": null}
+{"photo_id": 745022852, "boxes": [], "source": "crowd_accepted", "answer": "6863578-100", "log_ref": null}
+{"photo_id": 745023678, "boxes": [], "source": "crowd_accepted", "answer": "6863578-013", "log_ref": "745023678:spotcheck"}
+{"photo_id": 745025165, "boxes": [], "source": "crowd_accepted", "answer": "6863578-063", "log_ref": null}
+{"photo_id": 745034296, "boxes": [], "source": "crowd_accepted", "answer": "6863578-130", "log_ref": null}
+{"photo_id": 745038409, "boxes": [], "source": "crowd_accepted", "answer": "6863578-054", "log_ref": null}
+{"photo_id": 745047567, "boxes": [], "source": "crowd_accepted", "answer": "6863578-076", "log_ref": null}
+{"photo_id": 745062594, "boxes": [], "source": "crowd_accepted", "answer": "6863578-023", "log_ref": null}
+{"photo_id": 745076294, "boxes": [], "source": "crowd_accepted", "answer": "6863578-037", "log_ref": null}
+{"photo_id": 745079277, "boxes": [], "source": "crowd_accepted", "answer": "6868447-016", "log_ref": null}
+{"photo_id": 745079792, "boxes": [], "source": "crowd_accepted", "answer": "6863578-013", "log_ref": null}
+{"photo_id": 745088530, "boxes": [], "source": "crowd_accepted", "answer": "6868447-004", "log_ref": null}
+{"photo_id": 745088939, "boxes": [], "source": "crowd_accepted", "answer": "6868447-007", "log_ref": null}
+{"photo_id": 745101406, "boxes": [{"left": 0.09364, "top": 0.053698, "width": 0.804822, "height": 0.713831}], "source": "crowd_accepted", "answer": "6863578-041", "log_ref": null}
+{"photo_id": 745110043, "boxes": [], "source": "crowd_accepted", "answer": "6863578-053", "log_ref": null}
+{"photo_id": 745113619, "boxes": [], "source": "crowd_accepted", "answer": "6868447-024", "log_ref": null}
+{"photo_id": 745123533, "boxes": [], "source": "crowd_accepted", "answer": "6863578-021", "log_ref": "745123533:spotcheck"}
+{"photo_id": 745129662, "boxes": [], "source": "crowd_accepted", "answer": "6868447-018", "log_ref": "745129662:spotcheck"}
+{"photo_id": 745134075, "boxes": [], "source": "crowd_accepted", "answer": "6863578-008", "log_ref": null}
+{"photo_id": 745188177, "boxes": [{"left": 0.215766, "top": 0.265326, "width": 0.538708, "height": 0.390784}], "source": "crowd_rework+team_check", "answer": "6868999-013", "log_ref": "745188177:rework_check"}
+{"photo_id": 745189855, "boxes": [{"left": 0.380677, "top": 0.349463, "width": 0.270959, "height": 0.27279}], "source": "crowd_accepted", "answer": "6863578-038", "log_ref": null}
+{"photo_id": 745190566, "boxes": [], "source": "team_fix", "answer": "team", "log_ref": "745190566:manual"}
+{"photo_id": 745200115, "boxes": [], "source": "crowd_accepted", "answer": "6863578-115", "log_ref": null}
+{"photo_id": 745200232, "boxes": [], "source": "crowd_accepted", "answer": "6863578-096", "log_ref": null}
+{"photo_id": 745207420, "boxes": [], "source": "crowd_accepted", "answer": "6863578-106", "log_ref": null}
+{"photo_id": 745211398, "boxes": [], "source": "crowd_accepted", "answer": "6863578-090", "log_ref": null}
+{"photo_id": 758234691, "boxes": [], "source": "crowd_accepted", "answer": "6863867-004", "log_ref": null}
+{"photo_id": 758239194, "boxes": [], "source": "crowd_accepted", "answer": "6863867-010", "log_ref": null}
+{"photo_id": 758239394, "boxes": [], "source": "crowd_accepted", "answer": "6863578-110", "log_ref": null}
+{"photo_id": 758244659, "boxes": [], "source": "crowd_accepted", "answer": "6863578-071", "log_ref": null}
+{"photo_id": 758248064, "boxes": [], "source": "crowd_accepted", "answer": "6863578-018", "log_ref": null}
+{"photo_id": 758249823, "boxes": [], "source": "crowd_accepted", "answer": "6863578-066", "log_ref": "758249823:spotcheck"}
+{"photo_id": 758265529, "boxes": [], "source": "crowd_accepted", "answer": "6863578-031", "log_ref": null}
+{"photo_id": 758268658, "boxes": [], "source": "team_fix", "answer": "team", "log_ref": "758268658:manual"}
+{"photo_id": 758277717, "boxes": [], "source": "crowd_accepted", "answer": "6868447-001", "log_ref": null}
+{"photo_id": 758299754, "boxes": [], "source": "crowd_accepted", "answer": "6863578-097", "log_ref": null}
+{"photo_id": 758312529, "boxes": [], "source": "crowd_accepted", "answer": "6863578-084", "log_ref": null}
+{"photo_id": 758312564, "boxes": [], "source": "crowd_accepted", "answer": "6863578-085", "log_ref": null}
+{"photo_id": 758327459, "boxes": [], "source": "crowd_accepted", "answer": "6868447-001", "log_ref": null}
+{"photo_id": 758332886, "boxes": [], "source": "crowd_accepted", "answer": "6863578-038", "log_ref": null}
+{"photo_id": 758336080, "boxes": [], "source": "crowd_accepted", "answer": "6863578-124", "log_ref": null}
+{"photo_id": 758340468, "boxes": [], "source": "crowd_accepted", "answer": "6863578-049", "log_ref": null}
+{"photo_id": 758353894, "boxes": [], "source": "crowd_accepted", "answer": "6863578-074", "log_ref": null}
+{"photo_id": 758358400, "boxes": [], "source": "crowd_accepted", "answer": "6868447-013", "log_ref": null}
+{"photo_id": 758373632, "boxes": [], "source": "crowd_accepted", "answer": "6863578-101", "log_ref": null}
+{"photo_id": 758373776, "boxes": [], "source": "crowd_accepted", "answer": "6863578-032", "log_ref": "758373776:spotcheck"}
+{"photo_id": 758378068, "boxes": [], "source": "crowd_accepted", "answer": "6863578-052", "log_ref": null}
+{"photo_id": 758379954, "boxes": [], "source": "crowd_accepted", "answer": "6863578-058", "log_ref": null}
+{"photo_id": 758384684, "boxes": [], "source": "crowd_accepted", "answer": "6863578-014", "log_ref": null}
+{"photo_id": 758392459, "boxes": [], "source": "crowd_accepted", "answer": "6863578-018", "log_ref": null}
+{"photo_id": 758392545, "boxes": [], "source": "crowd_accepted", "answer": "6868447-014", "log_ref": null}
+{"photo_id": 758396567, "boxes": [], "source": "crowd_accepted", "answer": "6863578-048", "log_ref": null}
+{"photo_id": 758404383, "boxes": [], "source": "crowd_accepted", "answer": "6868447-019", "log_ref": null}
+{"photo_id": 758404404, "boxes": [], "source": "crowd_accepted", "answer": "6863578-082", "log_ref": "758404404:spotcheck"}
+{"photo_id": 758405863, "boxes": [], "source": "crowd_accepted", "answer": "6863578-008", "log_ref": null}
+{"photo_id": 758406422, "boxes": [], "source": "crowd_accepted", "answer": "6863578-004", "log_ref": null}
+{"photo_id": 758412331, "boxes": [], "source": "crowd_accepted", "answer": "6868447-011", "log_ref": null}
+{"photo_id": 758415684, "boxes": [], "source": "team_fix", "answer": "team", "log_ref": "758415684:review2"}
+{"photo_id": 758429142, "boxes": [], "source": "crowd_accepted", "answer": "6863578-074", "log_ref": null}
+{"photo_id": 758429335, "boxes": [], "source": "crowd_accepted", "answer": "6863578-057", "log_ref": "758429335:spotcheck"}
+{"photo_id": 758519622, "boxes": [], "source": "crowd_accepted", "answer": "6863578-079", "log_ref": null}
+{"photo_id": 758806801, "boxes": [{"left": 0.199078, "top": 0.37391, "width": 0.215243, "height": 0.223717}], "source": "crowd_accepted", "answer": "6863578-104", "log_ref": null}
+{"photo_id": 759073486, "boxes": [{"left": 0.444404, "top": 0.289015, "width": 0.245484, "height": 0.381864}], "source": "crowd_accepted", "answer": "6868447-004", "log_ref": null}
+{"photo_id": 759104703, "boxes": [{"left": 0.51847, "top": 0.381293, "width": 0.081993, "height": 0.19485}], "source": "team_fix", "answer": "team", "log_ref": "759104703:manual"}
+{"photo_id": 759233860, "boxes": [{"left": 0.250128, "top": 0.447343, "width": 0.5483, "height": 0.386367}], "source": "crowd_rework+team_check", "answer": "6868999-002", "log_ref": "759233860:rework_check"}
+{"photo_id": 759387723, "boxes": [{"left": 0.413453, "top": 0.372119, "width": 0.226101, "height": 0.183057}], "source": "crowd_accepted", "answer": "6863578-061", "log_ref": null}
+{"photo_id": 759475465, "boxes": [{"left": 0.409498, "top": 0.426637, "width": 0.366602, "height": 0.15297}], "source": "crowd_rework+team_check", "answer": "6868999-014", "log_ref": "759475465:rework_check"}
+{"photo_id": 759485966, "boxes": [{"left": 0.355412, "top": 0.398412, "width": 0.325593, "height": 0.195521}], "source": "crowd_accepted", "answer": "6863578-050", "log_ref": null}
+{"photo_id": 759519407, "boxes": [{"left": 0.22987, "top": 0.051254, "width": 0.6466, "height": 0.933156}], "source": "team_fix", "answer": "team", "log_ref": "759519407:manual"}
+{"photo_id": 759689017, "boxes": [{"left": 0.472742, "top": 0.27569, "width": 0.244042, "height": 0.310711}], "source": "team_fix", "answer": "team", "log_ref": "759689017:moth"}
+{"photo_id": 759777673, "boxes": [{"left": 0.356531, "top": 0.141713, "width": 0.454908, "height": 0.514367}], "source": "crowd_accepted", "answer": "6863578-058", "log_ref": null}
+{"photo_id": 759975921, "boxes": [{"left": 0.172038, "top": 0.235792, "width": 0.779414, "height": 0.644225}], "source": "team_fix", "answer": "team", "log_ref": "759975921:spotcheck"}
+{"photo_id": 760589148, "boxes": [{"left": 0.368749, "top": 0.229144, "width": 0.480159, "height": 0.315265}], "source": "crowd_accepted", "answer": "6863578-040", "log_ref": null}
+{"photo_id": 760619774, "boxes": [{"left": 0.14112, "top": 0.209106, "width": 0.601627, "height": 0.655048}], "source": "team_fix", "answer": "team", "log_ref": "760619774:manual"}
+{"photo_id": 760792039, "boxes": [{"left": 0.224346, "top": 0.277607, "width": 0.509856, "height": 0.438547}], "source": "crowd_accepted", "answer": "6863578-019", "log_ref": null}
+{"photo_id": 760795175, "boxes": [{"left": 0.392338, "top": 0.278789, "width": 0.305329, "height": 0.380596}], "source": "team_fix", "answer": "team", "log_ref": "760795175:manual"}
+{"photo_id": 761107813, "boxes": [{"left": 0.269402, "top": 0.459335, "width": 0.44204, "height": 0.432912}], "source": "crowd_accepted", "answer": "6868447-002", "log_ref": null}
+{"photo_id": 761473390, "boxes": [{"left": 0.177634, "top": 0.182446, "width": 0.633867, "height": 0.619206}], "source": "crowd_accepted", "answer": "6863578-093", "log_ref": null}
+{"photo_id": 761589438, "boxes": [{"left": 0.300769, "top": 0.071144, "width": 0.315467, "height": 0.858381}], "source": "crowd_accepted", "answer": "6863578-037", "log_ref": null}
+{"photo_id": 761770863, "boxes": [{"left": 0.394789, "top": 0.350345, "width": 0.196169, "height": 0.304061}], "source": "crowd_accepted", "answer": "6863578-062", "log_ref": null}
+{"photo_id": 761783794, "boxes": [{"left": 0.010723, "top": 0.325173, "width": 0.96863, "height": 0.289266}], "source": "crowd_accepted", "answer": "6863578-032", "log_ref": null}
+{"photo_id": 761792971, "boxes": [{"left": 0.298861, "top": 0.223534, "width": 0.272378, "height": 0.30755}], "source": "team_fix", "answer": "team", "log_ref": "761792971:manual"}
+{"photo_id": 761816454, "boxes": [{"left": 0.034766, "top": 0.148592, "width": 0.933037, "height": 0.731902}], "source": "crowd_accepted", "answer": "6863578-032", "log_ref": null}
+{"photo_id": 761828886, "boxes": [{"left": 0.20461, "top": 0.351167, "width": 0.586191, "height": 0.406756}], "source": "team_fix", "answer": "team", "log_ref": "761828886:moth"}
+{"photo_id": 761884777, "boxes": [{"left": 0.069399, "top": 0.003339, "width": 0.886436, "height": 0.966697}], "source": "crowd_accepted", "answer": "6868447-024", "log_ref": null}
+{"photo_id": 762169549, "boxes": [{"left": 0.36681, "top": 0.364598, "width": 0.320748, "height": 0.444624}], "source": "crowd_accepted", "answer": "6863578-033", "log_ref": null}
+{"photo_id": 762238129, "boxes": [{"left": 0.123549, "top": 0.249343, "width": 0.755752, "height": 0.559961}], "source": "crowd_rework+team_check", "answer": "6868999-002", "log_ref": "762238129:rework_check"}
+{"photo_id": 762258433, "boxes": [{"left": 0.008172, "top": 0.150498, "width": 0.985781, "height": 0.650651}], "source": "crowd_accepted", "answer": "6868447-013", "log_ref": null}
+{"photo_id": 762392674, "boxes": [{"left": 0.358872, "top": 0.381734, "width": 0.245896, "height": 0.202015}], "source": "crowd_accepted", "answer": "6863578-088", "log_ref": null}
+{"photo_id": 762538109, "boxes": [{"left": 0.261142, "top": 0.265913, "width": 0.401758, "height": 0.371626}], "source": "crowd_accepted", "answer": "6863578-010", "log_ref": null}
+{"photo_id": 762680274, "boxes": [{"left": 0.393355, "top": 0.292101, "width": 0.366032, "height": 0.253367}], "source": "team_fix", "answer": "team", "log_ref": "762680274:manual"}
