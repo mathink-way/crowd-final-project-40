@@ -1,0 +1,23 @@
+{
+ "id": "6863787",
+ "project_id": "11746",
+ "private_name": "Обучение: разметка бабочек и молей",
+ "inherited_instructions": true,
+ "public_instructions": "",
+ "may_contain_adult_content": false,
+ "may_contain_nda": false,
+ "assignment_max_duration_seconds": 600,
+ "mix_tasks_in_creation_order": false,
+ "shuffle_tasks_in_task_suite": true,
+ "training_tasks_in_task_suite_count": 5,
+ "task_suites_required_to_pass": 1,
+ "price": 0.0,
+ "dependencies": [],
+ "cascade": false,
+ "training_type": "TRAINING",
+ "display_as_regular": false,
+ "status": "OPEN",
+ "created": "2026-11-14T10:10:13.908",
+ "last_started": "2026-11-15T09:35:00.619",
+ "skill_id": 21332
+}

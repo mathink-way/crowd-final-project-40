@@ -1,0 +1,98 @@
+{
+ "id": "6863654",
+ "project_id": "11746",
+ "private_name": "Экзамен: разметка бабочек и молей",
+ "private_comment": "Экзамен без обязательных категорий. 6 случайных из 11 фото; оценивание IoU и выдача навыка ещё не реализованы и не проверены; не запускать. Файл ручных эталонов хранится локально, не загружен как контрольная разметка.",
+ "may_contain_adult_content": false,
+ "may_contain_nda": false,
+ "will_expire": "2027-11-13T00:00:00",
+ "auto_close_after_complete_delay_seconds": 0,
+ "reward_per_assignment": 1.6,
+ "metadata": {},
+ "assignment_max_duration_seconds": 1200,
+ "auto_accept_solutions": true,
+ "auto_accept_period_day": 21,
+ "assignments_issuing_config": {
+  "issue_task_suites_in_creation_order": false
+ },
+ "filter": {
+  "and": [
+   {
+    "category": "skill",
+    "key": "21333",
+    "operator": "EQ"
+   },
+   {
+    "or": [
+     {
+      "category": "skill",
+      "key": "21335",
+      "operator": "EQ"
+     },
+     {
+      "category": "skill",
+      "key": "21335",
+      "value": 1,
+      "operator": "GTE"
+     }
+    ]
+   }
+  ]
+ },
+ "quality_control": {
+  "training_requirement": {
+   "training_passing_skill_value": 80,
+   "training_pool_id": "6863787"
+  },
+  "configs": [
+   {
+    "collector_config": {
+     "type": "ANSWER_COUNT",
+     "uuid": "a9214111-1f7e-405d-8dce-d2f1d4b6f46e",
+     "parameters": {}
+    },
+    "rules": [
+     {
+      "conditions": [
+       {
+        "key": "assignments_accepted_count",
+        "operator": "GTE",
+        "value": 1
+       }
+      ],
+      "action": {
+       "type": "SET_SKILL",
+       "parameters": {
+        "skill_id": "21333",
+        "skill_value": 1
+       }
+      }
+     }
+    ]
+   }
+  ]
+ },
+ "mixer_config": {
+  "real_tasks_count": 6,
+  "golden_tasks_count": 0,
+  "training_tasks_count": 0,
+  "min_real_tasks_count": 6,
+  "force_last_assignment": true,
+  "shuffle_tasks_in_task_suite": true
+ },
+ "defaults": {
+  "default_overlap_for_new_task_suites": 2
+ },
+ "priority": 0,
+ "eligible_audience": "ANY",
+ "type": "REGULAR",
+ "status": "CLOSED",
+ "last_close_reason": "COMPLETED",
+ "created": "2026-11-14T08:44:03.684",
+ "last_started": "2026-11-15T10:39:24.961",
+ "last_stopped": "2026-11-15T10:47:00.043",
+ "speed_quality_balance": {
+  "percent": 100,
+  "type": "TOP_PERCENTAGE_BY_QUALITY"
+ }
+}

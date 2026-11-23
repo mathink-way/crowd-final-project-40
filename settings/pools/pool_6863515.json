@@ -1,0 +1,110 @@
+{
+ "id": "6863515",
+ "project_id": "11746",
+ "private_name": "УСТАРЕЛ / НЕ ЗАПУСКАТЬ: ЧЕРНОВИК НЕ ЗАПУСКАТЬ: bbox 3+1 контроль, 0,67 ₽",
+ "private_comment": "Черновик: 3 основных + 1 контроль на страницу. Контрольные эталоны и оценка bbox не настроены; НЕ ОТКРЫВАТЬ. Предыдущий пул сохранён закрытым.",
+ "may_contain_adult_content": true,
+ "may_contain_nda": false,
+ "will_expire": "2027-11-13T00:00:00",
+ "auto_close_after_complete_delay_seconds": 0,
+ "reward_per_assignment": 0.67,
+ "assignment_max_duration_seconds": 600,
+ "auto_accept_solutions": true,
+ "auto_accept_period_day": 21,
+ "assignments_issuing_config": {
+  "issue_task_suites_in_creation_order": false
+ },
+ "filter": {
+  "and": [
+   {
+    "category": "skill",
+    "key": "21328",
+    "operator": "GTE",
+    "value": 1
+   }
+  ]
+ },
+ "quality_control": {
+  "configs": [
+   {
+    "collector_config": {
+     "type": "ASSIGNMENT_SUBMIT_TIME",
+     "uuid": "1d3f908e-16cf-4cce-93ef-37610a3f5d94",
+     "parameters": {
+      "fast_submit_threshold_seconds": 8,
+      "history_size": 10
+     }
+    },
+    "rules": [
+     {
+      "conditions": [
+       {
+        "key": "fast_submitted_count",
+        "operator": "GTE",
+        "value": 3
+       }
+      ],
+      "action": {
+       "type": "RESTRICTION_V2",
+       "parameters": {
+        "duration": 1,
+        "private_comment": "3 страницы быстрее 8 секунд среди последних 10: временная проверка; порог предварительный",
+        "scope": "POOL",
+        "duration_unit": "HOURS"
+       }
+      }
+     }
+    ]
+   },
+   {
+    "collector_config": {
+     "type": "GOLDEN_SET",
+     "uuid": "dae25784-4208-4c04-9343-d2aa5aaa8038",
+     "parameters": {
+      "history_size": 10
+     }
+    },
+    "rules": [
+     {
+      "conditions": [
+       {
+        "key": "golden_set_answers_count",
+        "operator": "GTE",
+        "value": 5
+       },
+       {
+        "key": "golden_set_correct_answers_rate",
+        "operator": "LT",
+        "value": 60.0
+       }
+      ],
+      "action": {
+       "type": "RESTRICTION_V2",
+       "parameters": {
+        "duration": 1,
+        "private_comment": "Менее 60% верных контрольных ответов при минимум 5 проверках; перепроверить после пилота",
+        "scope": "POOL",
+        "duration_unit": "DAYS"
+       }
+      }
+     }
+    ]
+   }
+  ]
+ },
+ "mixer_config": {
+  "real_tasks_count": 3,
+  "golden_tasks_count": 1,
+  "training_tasks_count": 0,
+  "min_real_tasks_count": 1,
+  "min_golden_tasks_count": 1,
+  "shuffle_tasks_in_task_suite": true
+ },
+ "defaults": {
+  "default_overlap_for_new_task_suites": 1
+ },
+ "priority": 0,
+ "type": "REGULAR",
+ "status": "ARCHIVED",
+ "created": "2026-11-14T06:58:19.824"
+}

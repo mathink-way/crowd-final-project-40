@@ -1,0 +1,123 @@
+{
+ "id": "6868999",
+ "project_id": "11746",
+ "private_name": "Переразметка rework: 36 фото после review 6867759",
+ "private_comment": "36 фото с решением rework (2+ вердикта error из 3) в review/decisions.csv. unavailable_for = исходный автор; весь пул закрыт для W16,W03. 10 контрольных: фото экзамена со статусом из bbox/exam_reference.json (745052045 исключено), по одному на каждой странице. Навыки не выставляются.",
+ "may_contain_adult_content": true,
+ "may_contain_nda": false,
+ "will_expire": "2027-11-13T00:00:00",
+ "auto_close_after_complete_delay_seconds": 0,
+ "reward_per_assignment": 0.67,
+ "assignment_max_duration_seconds": 600,
+ "auto_accept_solutions": true,
+ "auto_accept_period_day": 21,
+ "assignments_issuing_config": {
+  "issue_task_suites_in_creation_order": false
+ },
+ "filter": {
+  "and": [
+   {
+    "category": "skill",
+    "key": "21328",
+    "operator": "GTE",
+    "value": 1
+   },
+   {
+    "category": "skill",
+    "key": "21335",
+    "operator": "GTE",
+    "value": 1
+   }
+  ]
+ },
+ "quality_control": {
+  "training_requirement": {
+   "training_passing_skill_value": 80,
+   "training_pool_id": "6863787"
+  },
+  "configs": [
+   {
+    "collector_config": {
+     "type": "GOLDEN_SET",
+     "uuid": "d89a30b8-038e-4f20-b932-ea7df78c246b",
+     "parameters": {
+      "history_size": 5
+     }
+    },
+    "rules": [
+     {
+      "conditions": [
+       {
+        "key": "golden_set_answers_count",
+        "operator": "GTE",
+        "value": 2
+       },
+       {
+        "key": "golden_set_correct_answers_rate",
+        "operator": "LT",
+        "value": 75.0
+       }
+      ],
+      "action": {
+       "type": "RESTRICTION_V2",
+       "parameters": {
+        "private_comment": "переразметка rework: ошибки на контрольных",
+        "scope": "POOL",
+        "duration_unit": "PERMANENT"
+       }
+      }
+     }
+    ]
+   },
+   {
+    "collector_config": {
+     "type": "ASSIGNMENT_SUBMIT_TIME",
+     "uuid": "a1855872-9a0e-4327-a229-113edbf3a673",
+     "parameters": {
+      "fast_submit_threshold_seconds": 15,
+      "history_size": 5
+     }
+    },
+    "rules": [
+     {
+      "conditions": [
+       {
+        "key": "fast_submitted_count",
+        "operator": "GTE",
+        "value": 2
+       }
+      ],
+      "action": {
+       "type": "RESTRICTION_V2",
+       "parameters": {
+        "private_comment": "переразметка rework: слишком быстрые страницы",
+        "scope": "POOL",
+        "duration_unit": "PERMANENT"
+       }
+      }
+     }
+    ]
+   }
+  ]
+ },
+ "mixer_config": {
+  "real_tasks_count": 3,
+  "golden_tasks_count": 1,
+  "training_tasks_count": 0,
+  "min_real_tasks_count": 1,
+  "min_golden_tasks_count": 1,
+  "force_last_assignment": true,
+  "shuffle_tasks_in_task_suite": true
+ },
+ "defaults": {
+  "default_overlap_for_new_task_suites": 1,
+  "default_overlap_for_new_tasks": 1
+ },
+ "priority": 0,
+ "type": "REGULAR",
+ "status": "CLOSED",
+ "last_close_reason": "COMPLETED",
+ "created": "2026-11-17T22:33:50.025",
+ "last_started": "2026-11-17T22:34:23.978",
+ "last_stopped": "2026-11-18T04:23:00.034"
+}

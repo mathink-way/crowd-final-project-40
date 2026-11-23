@@ -1,0 +1,112 @@
+{
+ "id": "6863163",
+ "project_id": "11746",
+ "private_name": "ЧЕРНОВИК: 20 размеченных фото пилота — НЕ ЗАПУСКАТЬ",
+ "may_contain_adult_content": true,
+ "may_contain_nda": false,
+ "will_expire": "2027-11-14T00:49:33.417",
+ "auto_close_after_complete_delay_seconds": 0,
+ "reward_per_assignment": 0.0,
+ "metadata": {},
+ "assignment_max_duration_seconds": 600,
+ "auto_accept_solutions": true,
+ "auto_accept_period_day": 21,
+ "assignments_issuing_config": {
+  "issue_task_suites_in_creation_order": false
+ },
+ "filter": {
+  "and": [
+   {
+    "category": "skill",
+    "key": "21335",
+    "operator": "GTE",
+    "value": 1
+   }
+  ]
+ },
+ "quality_control": {
+  "training_requirement": {
+   "training_passing_skill_value": 80,
+   "training_pool_id": "6863787"
+  },
+  "configs": [
+   {
+    "collector_config": {
+     "type": "ASSIGNMENT_SUBMIT_TIME",
+     "uuid": "2ec3ebd0-475d-4800-b359-7f7ff8e91aa3",
+     "parameters": {
+      "fast_submit_threshold_seconds": 15,
+      "history_size": 5
+     }
+    },
+    "rules": [
+     {
+      "conditions": [
+       {
+        "key": "fast_submitted_count",
+        "operator": "GTE",
+        "value": 4
+       }
+      ],
+      "action": {
+       "type": "RESTRICTION_V2",
+       "parameters": {
+        "duration": 1,
+        "scope": "PROJECT",
+        "duration_unit": "DAYS"
+       }
+      }
+     }
+    ]
+   },
+   {
+    "collector_config": {
+     "type": "MAJORITY_VOTE",
+     "uuid": "75e58f06-0658-407e-8af0-528496d61e4f",
+     "parameters": {
+      "history_size": 5,
+      "answer_threshold": 2
+     }
+    },
+    "rules": [
+     {
+      "conditions": [
+       {
+        "key": "correct_answers_rate",
+        "operator": "LTE",
+        "value": 40.0
+       }
+      ],
+      "action": {
+       "type": "RESTRICTION_V2",
+       "parameters": {
+        "duration": 1,
+        "scope": "PROJECT",
+        "duration_unit": "DAYS"
+       }
+      }
+     }
+    ]
+   }
+  ]
+ },
+ "mixer_config": {
+  "real_tasks_count": 0,
+  "golden_tasks_count": 20,
+  "training_tasks_count": 0,
+  "force_last_assignment": true
+ },
+ "defaults": {
+  "default_overlap_for_new_task_suites": 3
+ },
+ "priority": 0,
+ "eligible_audience": "ANY",
+ "regular_subtype": "SELF_TEST",
+ "type": "REGULAR",
+ "status": "ARCHIVED",
+ "created": "2026-11-14T00:51:14.712",
+ "speed_quality_balance": {
+  "percent": 91,
+  "type": "TOP_PERCENTAGE_BY_QUALITY"
+ }
+}

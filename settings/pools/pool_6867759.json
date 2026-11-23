@@ -1,0 +1,115 @@
+{
+ "id": "6867759",
+ "project_id": "11840",
+ "private_name": "Основной пул: проверка рамок бабочек и молей",
+ "private_comment": "380 ответов основного пула bbox, перекрытие 3; 9 обычных + 1 контрольное на странице; допуск по навыку экзамена от 80.",
+ "may_contain_adult_content": false,
+ "may_contain_nda": false,
+ "will_expire": "2027-11-13T00:00:00",
+ "auto_close_after_complete_delay_seconds": 0,
+ "reward_per_assignment": 0.9,
+ "assignment_max_duration_seconds": 600,
+ "auto_accept_solutions": true,
+ "auto_accept_period_day": 21,
+ "assignments_issuing_config": {
+  "issue_task_suites_in_creation_order": false
+ },
+ "filter": {
+  "and": [
+   {
+    "category": "skill",
+    "key": "21504",
+    "operator": "GTE",
+    "value": 80
+   }
+  ]
+ },
+ "quality_control": {
+  "configs": [
+   {
+    "collector_config": {
+     "type": "GOLDEN_SET",
+     "uuid": "80fb0671-837f-4827-a679-c009d3a5025f",
+     "parameters": {
+      "history_size": 10
+     }
+    },
+    "rules": [
+     {
+      "conditions": [
+       {
+        "key": "golden_set_answers_count",
+        "operator": "GTE",
+        "value": 5
+       },
+       {
+        "key": "golden_set_correct_answers_rate",
+        "operator": "LT",
+        "value": 60.0
+       }
+      ],
+      "action": {
+       "type": "RESTRICTION_V2",
+       "parameters": {
+        "duration": 7,
+        "private_comment": "review: мало верных контрольных",
+        "scope": "PROJECT",
+        "duration_unit": "DAYS"
+       }
+      }
+     }
+    ]
+   },
+   {
+    "collector_config": {
+     "type": "ASSIGNMENT_SUBMIT_TIME",
+     "uuid": "0d943c4f-bd58-4311-ac09-89f99f2d557b",
+     "parameters": {
+      "fast_submit_threshold_seconds": 20,
+      "history_size": 5
+     }
+    },
+    "rules": [
+     {
+      "conditions": [
+       {
+        "key": "fast_submitted_count",
+        "operator": "GTE",
+        "value": 2
+       }
+      ],
+      "action": {
+       "type": "RESTRICTION_V2",
+       "parameters": {
+        "duration": 12,
+        "private_comment": "review: слишком быстрые страницы",
+        "scope": "POOL",
+        "duration_unit": "HOURS"
+       }
+      }
+     }
+    ]
+   }
+  ]
+ },
+ "mixer_config": {
+  "real_tasks_count": 9,
+  "golden_tasks_count": 1,
+  "training_tasks_count": 0,
+  "min_real_tasks_count": 1,
+  "min_golden_tasks_count": 1,
+  "force_last_assignment": true,
+  "shuffle_tasks_in_task_suite": true
+ },
+ "defaults": {
+  "default_overlap_for_new_task_suites": 1,
+  "default_overlap_for_new_tasks": 3
+ },
+ "priority": 0,
+ "type": "REGULAR",
+ "status": "CLOSED",
+ "last_close_reason": "COMPLETED",
+ "created": "2026-11-16T18:54:21.155",
+ "last_started": "2026-11-17T02:04:45.875",
+ "last_stopped": "2026-11-17T05:25:30.040"
+}

@@ -1,0 +1,100 @@
+{
+ "id": "11840",
+ "public_name": "Проверка рамок бабочек и молей",
+ "public_description": "Посмотрите на фото и рамки и ответьте, верно ли выделены все взрослые бабочки и моли.",
+ "public_instructions": "<p>Проверьте, правильно ли выделены бабочки на фотографии</p>\n<p>Что нужно сделать</p>\n<p>Другой исполнитель должен был найти на фотографии каждую взрослую бабочку или моль и обвести её отдельной прямоугольной рамкой. Его ответ показан на фото. Посмотрите на всю фотографию, в том числе на края и фон, и на каждую рамку. Увеличивайте фотографию, если нужно. Менять рамки не нужно.</p>\n<p>1. Если всё размечено правильно — выберите «Всё верно».</p>\n<p>2. Если есть хотя бы одна ошибка — выберите «Есть ошибка» и отметьте все типы ошибок, которые нашли.</p>\n<p>3. Если фотография не загрузилась или повреждена — выберите «Фото не загрузилось». Не выбирайте в этом случае «Всё верно» или «Есть ошибка».</p>\n<p>Если над фото написано «Ответ исполнителя: бабочек нет», рамок на фото не будет. Проверьте, что взрослых бабочек и молей на фото действительно нет. Нет — «Всё верно». Есть хотя бы одна — «Есть ошибка» и «Пропущена бабочка».</p>\n<p>Какая разметка считается верной</p>\n<p>- У каждой взрослой бабочки или моли своя рамка. Выделяются все взрослые дневные и ночные бабочки, включая молей и толстоголовок, даже маленькие.</p>\n<p>- Рамка плотно охватывает видимые части одной бабочки: крылья, тело, усики, лапки и хвостики на крыльях. Допускается только небольшой неизбежный фон внутри прямоугольника.</p>\n<p>- Тень, лист, цветок, палец или другой объект, на котором сидит бабочка, в рамку намеренно не включается.</p>\n<p>- Рамки разных бабочек могут пересекаться. Две бабочки не объединяются одной рамкой, одна бабочка не делится на рамки по крыльям.</p>\n<p>- Если бабочка частично закрыта или обрезана краем снимка, рамка охватывает только видимую часть; скрытые и обрезанные части не достраиваются.</p>\n<p>- Если две бабочки спариваются или сцеплены, у каждой своя рамка по видимым частям.</p>\n<p>Что не должно быть выделено</p>\n<p>- Другие насекомые, которые не являются взрослыми бабочками или молями.</p>\n<p>- Гусеницы, куколки и яйца, даже если сквозь куколку видны крылья.</p>\n<p>- Рисунки, фотографии бабочек на предметах, игрушки и тени.</p>\n<p>Типы ошибок</p>\n<p>- Пропущена бабочка: на фото есть взрослая бабочка или моль, у которой нет своей рамки.</p>\n<p>- Лишняя рамка: рамка стоит не на взрослой бабочке или моли, а на гусенице, куколке, тени, другом насекомом или пустом месте. Моль — это бабочка, рамка на взрослой моли не лишняя.</p>\n<p>- Неточная граница: рамка заметно шире или уже видимой части бабочки. Усики, лапки и хвостики крыльев должны быть внутри рамки, тень — снаружи. Небольшой неизбежный фон ошибкой не считается.</p>\n<p>Если ошибок несколько, отметьте все типы.</p>\n<p>Примеры</p>\n<p>Верная разметка: две бабочки, у каждой своя плотная рамка, рамки пересекаются. Ответ: «Всё верно».<br /><img src=\"https://imgdb.io/i/wjJQ944.jpg\" width=\"500\" /></p>\n<p>Пропущена бабочка: на фото две бабочки, а рамка только у одной. Ответ: «Есть ошибка» — «Пропущена бабочка».<br /><img src=\"https://imgdb.io/i/lU-BAaY.jpg\" width=\"500\" /></p>\n<p>Лишняя рамка: выделена гусеница, а не взрослая бабочка. Ответ: «Есть ошибка» — «Лишняя рамка». Так же отмечайте рамку на тени, куколке, мухе, пчеле или другом насекомом.<br /><img src=\"https://imgdb.io/i/isrnoc8.jpg\" width=\"400\" /></p>\n<p>Неточная граница: рамка намного шире бабочки. Ответ: «Есть ошибка» — «Неточная граница».<br /><img src=\"https://imgdb.io/i/gHgtRv4.jpg\" width=\"500\" /></p>\n<p>Моль выделена верно: взрослая моль считается бабочкой. Ответ: «Всё верно».<br /><img src=\"https://imgdb.io/i/f9tTD-8.jpg\" width=\"500\" /></p>\n<p>Фото без бабочек: ответ исполнителя «бабочек нет», рамок нет, взрослых бабочек и молей на фото действительно нет. Ответ: «Всё верно».<br /><img src=\"https://imgdb.io/i/sCb0l0Q.jpg\" width=\"500\" /></p>",
+ "public_instructions_price": 0.0,
+ "task_spec": {
+  "input_spec": {
+   "boxes": {
+    "type": "json",
+    "hidden": false,
+    "required": true
+   },
+   "image": {
+    "type": "url",
+    "hidden": false,
+    "required": true
+   },
+   "photo_id": {
+    "type": "string",
+    "hidden": false,
+    "required": true
+   },
+   "bbox_status": {
+    "type": "string",
+    "hidden": false,
+    "required": true,
+    "allowed_values": [
+     "present",
+     "none"
+    ]
+   },
+   "bbox_worker_id": {
+    "type": "string",
+    "hidden": false,
+    "required": true
+   },
+   "bbox_assignment_id": {
+    "type": "string",
+    "hidden": false,
+    "required": true
+   }
+  },
+  "output_spec": {
+   "verdict": {
+    "type": "string",
+    "hidden": false,
+    "required": true,
+    "allowed_values": [
+     "ok",
+     "error",
+     "not_loaded"
+    ]
+   },
+   "err_extra": {
+    "type": "boolean",
+    "hidden": false,
+    "required": false
+   },
+   "err_border": {
+    "type": "boolean",
+    "hidden": false,
+    "required": false
+   },
+   "err_missed": {
+    "type": "boolean",
+    "hidden": false,
+    "required": false
+   }
+  },
+  "view_spec": {
+   "lock": {
+    "core": "1.0.0",
+    "helper.if": "1.0.0",
+    "view.list": "1.0.0",
+    "view.text": "1.0.0",
+    "view.alert": "1.0.0",
+    "condition.any": "1.0.0",
+    "condition.not": "1.0.0",
+    "field.checkbox": "1.0.0",
+    "condition.equals": "1.0.0",
+    "field.radio-group": "1.0.0",
+    "condition.required": "1.0.0",
+    "field.image-annotation": "1.0.0"
+   },
+   "type": "tb",
+   "config": "{\n    \"view\": {\n        \"type\": \"view.list\",\n        \"items\": [\n            {\n                \"type\": \"helper.if\",\n                \"condition\": {\n                    \"type\": \"condition.equals\",\n                    \"data\": {\n                        \"type\": \"data.input\",\n                        \"path\": \"bbox_status\"\n                    },\n                    \"to\": \"none\"\n                },\n                \"then\": {\n                    \"type\": \"view.alert\",\n                    \"theme\": \"warning\",\n                    \"content\": {\n                        \"type\": \"view.text\",\n                        \"content\": \"Ответ исполнителя: бабочек нет, рамок нет. Проверьте, что на фото действительно нет взрослых бабочек и молей.\"\n                    }\n                },\n                \"else\": {\n                    \"type\": \"view.alert\",\n                    \"theme\": \"info\",\n                    \"content\": {\n                        \"type\": \"view.text\",\n                        \"content\": \"Ответ исполнителя: бабочки выделены рамками. Проверьте каждую рамку и поищите бабочек без рамки.\"\n                    }\n                }\n            },\n            {\n                \"type\": \"field.image-annotation\",\n                \"image\": {\n                    \"type\": \"data.input\",\n                    \"path\": \"image\"\n                },\n                \"data\": {\n                    \"type\": \"data.internal\",\n                    \"path\": \"boxes\",\n                    \"default\": {\n                        \"type\": \"data.input\",\n                        \"path\": \"boxes\"\n                    }\n                },\n                \"disabled\": true,\n                \"shapes\": {\n                    \"rectangle\": true\n                }\n            },\n            {\n                \"type\": \"field.radio-group\",\n                \"label\": \"Разметка верная?\",\n                \"data\": {\n                    \"type\": \"data.output\",\n                    \"path\": \"verdict\"\n                },\n                \"options\": [\n                    {\n                        \"value\": \"ok\",\n                        \"label\": \"Всё верно\"\n                    },\n                    {\n                        \"value\": \"error\",\n                        \"label\": \"Есть ошибка\"\n                    },\n                    {\n                        \"value\": \"not_loaded\",\n                        \"label\": \"Фото не загрузилось\"\n                    }\n                ],\n                \"validation\": {\n                    \"type\": \"condition.required\",\n                    \"hint\": \"Выберите ответ\"\n                }\n            },\n            {\n                \"type\": \"helper.if\",\n                \"condition\": {\n                    \"type\": \"condition.equals\",\n                    \"data\": {\n                        \"type\": \"data.output\",\n                        \"path\": \"verdict\"\n                    },\n                    \"to\": \"error\"\n                },\n                \"then\": {\n                    \"type\": \"view.list\",\n                    \"items\": [\n                        {\n                            \"type\": \"field.checkbox\",\n                            \"data\": {\n                                \"type\": \"data.output\",\n                                \"path\": \"err_missed\"\n                            },\n                            \"label\": \"Пропущена бабочка\"\n                        },\n                        {\n                            \"type\": \"field.checkbox\",\n                            \"data\": {\n                                \"type\": \"data.output\",\n                                \"path\": \"err_extra\"\n                            },\n                            \"label\": \"Лишняя рамка\"\n                        },\n                        {\n                            \"type\": \"field.checkbox\",\n                            \"data\": {\n                                \"type\": \"data.output\",\n                                \"path\": \"err_border\"\n                            },\n                            \"label\": \"Неточная граница\"\n                        }\n                    ]\n                }\n            }\n        ],\n        \"validation\": {\n            \"type\": \"condition.any\",\n            \"hint\": \"Отметьте хотя бы один тип ошибки\",\n            \"conditions\": [\n                {\n                    \"type\": \"condition.not\",\n                    \"condition\": {\n                        \"type\": \"condition.equals\",\n                        \"data\": {\n                            \"type\": \"data.output\",\n                            \"path\": \"verdict\"\n                        },\n                        \"to\": \"error\"\n                    }\n                },\n                {\n                    \"type\": \"condition.equals\",\n                    \"data\": {\n                        \"type\": \"data.output\",\n                        \"path\": \"err_missed\"\n                    },\n                    \"to\": true\n                },\n                {\n                    \"type\": \"condition.equals\",\n                    \"data\": {\n                        \"type\": \"data.output\",\n                        \"path\": \"err_extra\"\n                    },\n                    \"to\": true\n                },\n                {\n                    \"type\": \"condition.equals\",\n                    \"data\": {\n                        \"type\": \"data.output\",\n                        \"path\": \"err_border\"\n                    },\n                    \"to\": true\n                }\n            ]\n        }\n    }\n}",
+   "inputExample": null,
+   "inferDataSpec": false,
+   "localizationConfig": null
+  }
+ },
+ "assignments_issuing_type": "AUTOMATED",
+ "assignments_automerge_enabled": false,
+ "service_type": "UNDEFINED",
+ "project_types": [],
+ "content_types": [],
+ "status": "ACTIVE",
+ "created": "2026-11-16T18:54:20.141"
+}

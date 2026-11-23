@@ -1,0 +1,115 @@
+{
+ "id": "6868998",
+ "project_id": "11840",
+ "private_name": "Review 2: 133 фото (W07/W08 17.11, переразметка, пилот)",
+ "private_comment": "Фото, не прошедшие review 6867759: 44 ответа W07/W08 от 17.11, 69 ответов переразметки 6868447, 20 фото пилота 6863867. Настройки, цена и 23 контрольных из 6867759. unavailable_for = автор разметки в каждой задаче.",
+ "may_contain_adult_content": false,
+ "may_contain_nda": false,
+ "will_expire": "2027-11-13T00:00:00",
+ "auto_close_after_complete_delay_seconds": 0,
+ "reward_per_assignment": 0.9,
+ "assignment_max_duration_seconds": 600,
+ "auto_accept_solutions": true,
+ "auto_accept_period_day": 21,
+ "assignments_issuing_config": {
+  "issue_task_suites_in_creation_order": false
+ },
+ "filter": {
+  "and": [
+   {
+    "category": "skill",
+    "key": "21504",
+    "operator": "GTE",
+    "value": 80
+   }
+  ]
+ },
+ "quality_control": {
+  "configs": [
+   {
+    "collector_config": {
+     "type": "GOLDEN_SET",
+     "uuid": "868cb59e-cdb6-4bc9-a53f-3954485aeab6",
+     "parameters": {
+      "history_size": 10
+     }
+    },
+    "rules": [
+     {
+      "conditions": [
+       {
+        "key": "golden_set_answers_count",
+        "operator": "GTE",
+        "value": 5
+       },
+       {
+        "key": "golden_set_correct_answers_rate",
+        "operator": "LT",
+        "value": 60.0
+       }
+      ],
+      "action": {
+       "type": "RESTRICTION_V2",
+       "parameters": {
+        "duration": 7,
+        "private_comment": "review: мало верных контрольных",
+        "scope": "PROJECT",
+        "duration_unit": "DAYS"
+       }
+      }
+     }
+    ]
+   },
+   {
+    "collector_config": {
+     "type": "ASSIGNMENT_SUBMIT_TIME",
+     "uuid": "c18a2672-9fbe-4805-8d20-958c29daf662",
+     "parameters": {
+      "fast_submit_threshold_seconds": 20,
+      "history_size": 5
+     }
+    },
+    "rules": [
+     {
+      "conditions": [
+       {
+        "key": "fast_submitted_count",
+        "operator": "GTE",
+        "value": 2
+       }
+      ],
+      "action": {
+       "type": "RESTRICTION_V2",
+       "parameters": {
+        "duration": 12,
+        "private_comment": "review: слишком быстрые страницы",
+        "scope": "POOL",
+        "duration_unit": "HOURS"
+       }
+      }
+     }
+    ]
+   }
+  ]
+ },
+ "mixer_config": {
+  "real_tasks_count": 9,
+  "golden_tasks_count": 1,
+  "training_tasks_count": 0,
+  "min_real_tasks_count": 1,
+  "min_golden_tasks_count": 1,
+  "force_last_assignment": true,
+  "shuffle_tasks_in_task_suite": true
+ },
+ "defaults": {
+  "default_overlap_for_new_task_suites": 1,
+  "default_overlap_for_new_tasks": 3
+ },
+ "priority": 0,
+ "type": "REGULAR",
+ "status": "CLOSED",
+ "last_close_reason": "COMPLETED",
+ "created": "2026-11-17T22:33:16.830",
+ "last_started": "2026-11-17T22:33:37.299",
+ "last_stopped": "2026-11-17T23:16:30.051"
+}

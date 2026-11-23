@@ -1,0 +1,96 @@
+{
+ "id": "6863867",
+ "project_id": "11746",
+ "private_name": "Пилот: разметка бабочек и молей",
+ "private_comment": "18 обычных + 2 контрольных из пилота; 3+1 на странице; bbox проверяется внешним сервисом по IoU>=0.5; не запускать до реального теста. Два разных контроля могут ограничить исполнителя двумя страницами.",
+ "may_contain_adult_content": true,
+ "may_contain_nda": false,
+ "will_expire": "2027-11-13T00:00:00",
+ "auto_close_after_complete_delay_seconds": 0,
+ "reward_per_assignment": 0.67,
+ "metadata": {},
+ "assignment_max_duration_seconds": 600,
+ "auto_accept_solutions": true,
+ "auto_accept_period_day": 21,
+ "assignments_issuing_config": {
+  "issue_task_suites_in_creation_order": false
+ },
+ "filter": {
+  "or": [
+   {
+    "category": "skill",
+    "key": "21335",
+    "operator": "EQ",
+    "value": null
+   },
+   {
+    "category": "skill",
+    "key": "21335",
+    "operator": "GTE",
+    "value": 1
+   }
+  ]
+ },
+ "quality_control": {
+  "training_requirement": {
+   "training_passing_skill_value": 80,
+   "training_pool_id": "6863787"
+  },
+  "configs": [
+   {
+    "collector_config": {
+     "type": "ASSIGNMENT_SUBMIT_TIME",
+     "uuid": "5c07b13a-92b7-4f55-b89d-7d922f30b0f2",
+     "parameters": {
+      "fast_submit_threshold_seconds": 3,
+      "history_size": 10
+     }
+    },
+    "rules": [
+     {
+      "conditions": [
+       {
+        "key": "fast_submitted_count",
+        "operator": "GTE",
+        "value": 3
+       }
+      ],
+      "action": {
+       "type": "RESTRICTION_V2",
+       "parameters": {
+        "duration": 1,
+        "private_comment": "3 страницы быстрее 8 секунд среди последних 10: временная проверка; порог предварительный",
+        "scope": "POOL",
+        "duration_unit": "HOURS"
+       }
+      }
+     }
+    ]
+   }
+  ]
+ },
+ "mixer_config": {
+  "real_tasks_count": 3,
+  "golden_tasks_count": 1,
+  "training_tasks_count": 0,
+  "min_real_tasks_count": 1,
+  "min_golden_tasks_count": 1,
+  "force_last_assignment": true,
+  "shuffle_tasks_in_task_suite": true
+ },
+ "defaults": {
+  "default_overlap_for_new_task_suites": 1
+ },
+ "priority": 0,
+ "eligible_audience": "ANY",
+ "type": "REGULAR",
+ "status": "CLOSED",
+ "last_close_reason": "COMPLETED",
+ "created": "2026-11-14T11:01:41.403",
+ "last_started": "2026-11-15T11:26:30.386",
+ "last_stopped": "2026-11-15T11:29:30.027",
+ "speed_quality_balance": {
+  "percent": 100,
+  "type": "TOP_PERCENTAGE_BY_QUALITY"
+ }
+}

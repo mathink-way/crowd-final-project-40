@@ -1,0 +1,22 @@
+{
+ "id": "6863630",
+ "project_id": "11746",
+ "private_name": "УСТАРЕЛО: 20 фото пилота — НЕ ЗАПУСКАТЬ",
+ "inherited_instructions": true,
+ "may_contain_adult_content": false,
+ "may_contain_nda": false,
+ "assignment_max_duration_seconds": 600,
+ "mix_tasks_in_creation_order": false,
+ "shuffle_tasks_in_task_suite": true,
+ "training_tasks_in_task_suite_count": 4,
+ "task_suites_required_to_pass": 5,
+ "retry_training_after_days": 1,
+ "price": 0.0,
+ "dependencies": [],
+ "cascade": false,
+ "training_type": "TRAINING",
+ "display_as_regular": false,
+ "status": "ARCHIVED",
+ "created": "2026-11-14T08:25:46.397",
+ "skill_id": 21332
+}
